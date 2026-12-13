@@ -134,6 +134,9 @@ AREA_TP = {
 }
 
 PHOTO_ALT = {
+    "enterprise-hub-warehouse": {
+        "1-racking": "Enterprise Hub B2 warehouse unit with three levels of racking, mesh walkways and stairs",
+    },
     "tanjong-pagar-plaza-office": {
         "1-empty-length": "Tanjong Pagar Plaza office unit, empty, showing its full length with downlights and track lighting",
         "2-empty-from-door": "Empty office unit seen from the glass entrance, with wood-look flooring",
