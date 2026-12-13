@@ -152,10 +152,10 @@ def money(u):
 
 def wa_link(u=None):
     if u:
-        msg = (f"Hi {NAME}, I'm interested in {u['name']} at {money(u)} a month, "
+        msg = (f"Hi, I'm interested in {u['name']} at {money(u)} a month, "
                f"which I saw on dac.com.sg. Is it still available? I plan to use it for: ")
     else:
-        msg = f"Hi {NAME}, I saw your properties on dac.com.sg and would like to ask about: "
+        msg = f"Hi, I saw your properties on dac.com.sg and would like to ask about: "
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(msg)
 
 
@@ -191,7 +191,7 @@ def page(title, desc, path, body, og_image=None, ld=None):
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="/">{BRAND}</a>
-  <a class="btn btn-wa" href="{wa_link()}">WhatsApp {e(NAME)}</a>
+  <a class="btn btn-wa" href="{wa_link()}">WhatsApp {PHONE_DISPLAY}</a>
 </header>
 <main id="main">
 {body}
@@ -199,7 +199,7 @@ def page(title, desc, path, body, og_image=None, ld=None):
 <footer class="foot">
   <p>Properties listed are offered directly by their owners. {BRAND} is not a property agency, and no agent fees or commission are charged.</p>
   <p>Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.</p>
-  <p>Enquiries: {e(NAME)}, WhatsApp or call <a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>. <a href="/privacy/">Privacy</a></p>
+  <p>Enquiries: WhatsApp or call <a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>. <a href="/privacy/">Privacy</a></p>
 </footer>
 <nav class="dock" aria-label="Contact">
   <a class="btn btn-wa" href="{wa_link()}">WhatsApp</a>
@@ -231,7 +231,7 @@ def unit_ld(u):
             "priceCurrency": "SGD",
             "priceSpecification": {"@type": "UnitPriceSpecification", "price": u["rent"], "priceCurrency": "SGD", "unitText": "MONTH", "valueAddedTaxIncluded": False if u["gst"] else True},
             "availability": "https://schema.org/InStock" if u["now"] else "https://schema.org/PreOrder",
-            "seller": {"@type": "Person", "name": NAME, "telephone": f"+{WA}"},
+            "seller": {"@type": "Organization", "name": BRAND, "telephone": f"+{WA}"},
         },
     }
 
@@ -269,7 +269,7 @@ def build_home():
     <h1>Four spaces to lease in Singapore.</h1>
     <p class="tagline" aria-label="DAC: Direct from the owner. Available to view. Commission-free."><span><b>D</b>irect from the owner</span><span><b>A</b>vailable to view</span><span><b>C</b>ommission-free</span></p>
     <p class="lede">A shop and an office at Tanjong Pagar Plaza, a B2 warehouse at Enterprise Hub and a ground-floor home at Lakefront Residences.</p>
-    <p><a class="btn btn-wa big" href="{wa_link()}">WhatsApp {e(NAME)}</a></p>
+    <p><a class="btn btn-wa big" href="{wa_link()}">WhatsApp us</a></p>
   </div>
   <div class="board" role="region" aria-label="Units for lease">
     <p class="board-title">Units for lease</p>
@@ -285,7 +285,7 @@ def build_home():
   <h2>How leasing works here</h2>
   <ol>
     <li><strong>Message on WhatsApp.</strong> Say which unit you want and what you plan to use it for.</li>
-    <li><strong>View the unit.</strong> {e(NAME)} arranges the viewing with you directly.</li>
+    <li><strong>View the unit.</strong> We arrange the viewing with you directly.</li>
     <li><strong>Sign with the landlord.</strong> The tenancy agreement is signed with the owner of the unit, with no agent in between.</li>
   </ol>
 </section>"""
@@ -339,7 +339,7 @@ def build_privacy():
 <h1>Privacy</h1>
 <p>This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp or by phone, we see your name and number and what you write.</p>
 <p>We use these details only to answer your enquiry, arrange viewings and prepare a tenancy. We do not sell or share them for marketing.</p>
-<p>To ask about or delete the details we hold, message """ + e(NAME) + f""" on WhatsApp at {PHONE_DISPLAY}.</p>
+<p>To ask about or delete the details we hold, message us on WhatsApp at {PHONE_DISPLAY}.</p>
 </article>"""
     return page("Privacy | DAC Spaces", "How DAC Spaces handles your contact details.", "/privacy/", body)
 
@@ -366,7 +366,7 @@ def main():
     urls = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n" for p in urls) + "</urlset>\n")
-    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: {NAME}, WhatsApp +{WA}.", "", "## Units for lease", ""]
+    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}.", "", "## Units for lease", ""]
     for u in UNITS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {money(u)} a month, {u['status'].lower()}. {u['summary']}")
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", f"- {BRAND} is not a property agency.", ""]
