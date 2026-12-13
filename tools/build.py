@@ -108,9 +108,12 @@ UNITS = [
             ("Rent", "S$9,500 a month (no GST on residential)"),
             ("Available", "Ask for the date"),
             ("Outdoor space", "Large private enclosed space with a shaded cabana"),
+            ("Layout", "Living room opens straight onto the terrace; open kitchen with island"),
+            ("Flooring", "Tiles in living areas, wood flooring in bedrooms"),
         ],
         "body": [
             "A ground-floor family apartment with four bedrooms and its own large enclosed outdoor space, including a shaded cabana.",
+            "The living room opens through full-height sliding doors onto the terrace, and the open kitchen has an island facing the living area. Bedrooms have wood flooring and curtains, and the master bathroom has a double vanity and glass shower.",
             "Good for families who want a garden-like space without a landed home.",
         ],
         "seo_title": "Lakefront Residences 4-bedroom ground floor for rent, direct landlord",
@@ -135,7 +138,19 @@ AREA_TP = {
 
 PHOTO_ALT = {
     "lakefront-residences": {
-        "1-private-enclosed-space": "Ground-floor private enclosed space at Lakefront Residences, with tiled terrace, shaded cabana and water feature",
+        "01-living-dining": "Lakefront Residences living and dining room with cove lighting and ceiling fan, opening to the private terrace",
+        "02-living-to-terrace": "Sliding doors from the living room straight onto the private enclosed space",
+        "03-kitchen-island": "Open kitchen island facing the living room",
+        "04-kitchen": "Kitchen with full-height fridge and long counter",
+        "05-bedroom-garden-view": "Bedroom with wood flooring and full-height windows to the garden",
+        "06-bedroom": "Bedroom with wood flooring, cove lighting and curtains",
+        "07-bedroom-tv": "Bedroom with wall-mounted TV and window",
+        "08-master-bathroom": "Master bathroom with double vanity and glass shower",
+        "09-bathroom": "Bathroom with glass shower and vanity",
+        "10-private-terrace": "Large tiled private terrace along the unit",
+        "11-cabana": "Shaded cabana on the terrace overlooking the condo garden",
+        "12-garden-view": "View from the terrace over the landscaped condo grounds",
+        "13-private-enclosed-space": "Private enclosed space with tiled terrace, shaded cabana and water feature",
     },
     "enterprise-hub-warehouse": {
         "1-racking": "Enterprise Hub B2 warehouse unit with three levels of racking, mesh walkways and stairs",
@@ -178,6 +193,15 @@ def photos(u):
     if not d.exists():
         return []
     return sorted(p.name for p in d.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"))
+
+
+def orient(u, p):
+    try:
+        from PIL import Image
+        w, h = Image.open(OUT / "images" / u["slug"] / p).size
+        return "portrait" if h > w else "landscape"
+    except Exception:
+        return "landscape"
 
 
 def page(title, desc, path, body, og_image=None, ld=None):
@@ -312,7 +336,7 @@ def build_unit(u):
     ph = photos(u)
     if ph:
         gallery = '<div class="gallery">' + "".join(
-            f'<img src="/images/{u["slug"]}/{p}" alt="{e(PHOTO_ALT.get(u["slug"], {}).get(p.rsplit(".", 1)[0], u["name"] + ", photo " + str(i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
+            f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" alt="{e(PHOTO_ALT.get(u["slug"], {}).get(p.rsplit(".", 1)[0], u["name"] + ", photo " + str(i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
             for i, p in enumerate(ph)) + "</div>"
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(u["kind"])}</span><small>Photos coming soon</small></div></div>'

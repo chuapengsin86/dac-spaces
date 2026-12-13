@@ -126,3 +126,8 @@ img{max-width:100%;display:block}
 .tagline{flex-direction:column;gap:.4rem;margin:0 0 1.25rem}
 .tagline b{margin-right:.06em}
 .gallery img:first-child{aspect-ratio:4/3;object-position:center 40%;max-height:44rem}
+.gallery:has(img.portrait:first-child){grid-template-columns:repeat(auto-fill,minmax(13rem,1fr))}
+.gallery img.portrait{aspect-ratio:9/16;max-height:none}
+.gallery img.portrait:first-child{grid-column:auto;aspect-ratio:9/16}
+.gallery{align-items:start}
+.gallery img.portrait,.gallery img.portrait:first-child{aspect-ratio:auto;height:auto}
