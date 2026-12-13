@@ -134,6 +134,9 @@ AREA_TP = {
 }
 
 PHOTO_ALT = {
+    "lakefront-residences": {
+        "1-private-enclosed-space": "Ground-floor private enclosed space at Lakefront Residences, with tiled terrace, shaded cabana and water feature",
+    },
     "enterprise-hub-warehouse": {
         "1-racking": "Enterprise Hub B2 warehouse unit with three levels of racking, mesh walkways and stairs",
     },
