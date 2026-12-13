@@ -171,6 +171,11 @@ PHOTO_ALT = {
     },
 }
 
+LEASE_TERMS = [
+    ("Minimum lease", "1 year"),
+    ("Deposit", "1 month's rent for each year of the lease"),
+]
+
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">'
 
 e = html.escape
@@ -326,6 +331,7 @@ def build_home():
   <ol>
     <li><strong>Message on WhatsApp.</strong> Say which unit you want and what you plan to use it for.</li>
     <li><strong>View the unit.</strong> We arrange the viewing with you directly.</li>
+    <li><strong>Agree the terms.</strong> Minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease.</li>
     <li><strong>Sign with the landlord.</strong> The tenancy agreement is signed with the owner of the unit, with no agent in between.</li>
   </ol>
 </section>"""
@@ -342,7 +348,7 @@ def build_unit(u):
             for i, p in enumerate(ph)) + "</div>"
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(u["kind"])}</span><small>Photos coming soon</small></div></div>'
-    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in u["facts"])
+    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in list(u["facts"]) + LEASE_TERMS)
     paras = "".join(f"<p>{e(p)}</p>" for p in u["body"])
     area = ""
     if u.get("area") == "TP":
@@ -409,7 +415,7 @@ def main():
     lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}.", "", "## Units for lease", ""]
     for u in UNITS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {money(u)} a month, {u['status'].lower()}. {u['summary']}")
-    lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", f"- {BRAND} is not a property agency.", ""]
+    lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
     write("llms.txt", "\n".join(lines))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     write("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="4" fill="#16392F"/><rect x="7" y="9" width="18" height="3" fill="#F2C230"/><rect x="7" y="15" width="18" height="2" fill="#E9EFEA"/><rect x="7" y="20" width="12" height="2" fill="#E9EFEA"/></svg>')
