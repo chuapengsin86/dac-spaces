@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dac.com.sg/sitemap.xml
