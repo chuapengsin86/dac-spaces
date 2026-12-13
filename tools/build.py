@@ -21,12 +21,13 @@ UNITS = [
         "rent": 3700, "gst": True,
         "status": "Available now", "now": True,
         "location": "Tanjong Pagar Plaza, ground floor",
-        "summary": "Refurbished half shopfront on the ground floor with a glass frontage, white walls, wood-look flooring and track lighting. Vacant and ready for viewing.",
+        "summary": "Refurbished half shopfront on the ground floor with a glass frontage, white walls, wood-look flooring and track lighting. Handed over empty, ready for viewing.",
         "facts": [
             ("Type", "Shop unit (HDB commercial)"),
             ("Floor area", "302 sqft, approximate"),
             ("Rent", "S$3,700 + GST a month"),
             ("Available", "Now, unit is vacant"),
+            ("Handover", "Empty unit, ready for your own fit-out"),
             ("Condition", "Refurbished: white walls, wood-look flooring, track lighting"),
             ("Frontage", "Glass sliding front onto the walkway"),
             ("Last use", "Pancake takeaway"),
@@ -34,7 +35,7 @@ UNITS = [
         ],
         "body": [
             "A half shopfront facing the walkway at Tanjong Pagar Plaza, with the CBD office crowd and the estate's residents passing every day.",
-            "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area and back door.",
+            "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area and back door. It is handed over empty, ready for your own fit-out.",
             "The previous tenant ran a pancake takeaway. Ask about the approved trade for the unit before you plan your fit-out.",
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
