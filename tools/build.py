@@ -97,7 +97,7 @@ UNITS = [
         "name": "Lakefront Residences, 4 bedrooms",
         "short": "Lakefront Residences",
         "kind": "Home",
-        "size": "4 bedrooms",
+        "size": "1,936 sqft",
         "rent": 9500, "gst": False,
         "status": "Ask for date", "now": False,
         "location": "Lakefront Residences, Jurong",
@@ -105,6 +105,7 @@ UNITS = [
         "facts": [
             ("Type", "Condominium apartment, ground floor"),
             ("Bedrooms", "4"),
+            ("Floor area", "1,936 sqft"),
             ("Rent", "S$9,500 a month (no GST on residential)"),
             ("Available", "Ask for the date"),
             ("Outdoor space", "Large private enclosed space with a shaded cabana"),
@@ -117,7 +118,7 @@ UNITS = [
             "The living room opens through full-height sliding doors onto the terrace, and the open kitchen has an island facing the living area. Bedrooms have wood flooring and curtains, and the master bathroom has a double vanity and glass shower.",
             "Good for families who want a garden-like space without a landed home.",
         ],
-        "seo_title": "Lakefront Residences 4-bedroom ground floor for rent, direct landlord",
+        "seo_title": "Lakefront Residences 4-bedroom ground floor, 1,936 sqft, for rent direct from owner",
     },
 ]
 
