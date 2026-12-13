@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the DAC Spaces site (dac.com.sg) into ../site. Run: python3 tools/build.py"""
-import html, os, sys, urllib.parse
+import html, json, os, sys, urllib.parse, datetime
 from pathlib import Path
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "site")
@@ -135,7 +135,7 @@ def photos(u):
     return sorted(p.name for p in d.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"))
 
 
-def page(title, desc, path, body, og_image=None):
+def page(title, desc, path, body, og_image=None, ld=None):
     canon = SITE + path
     og = f'<meta property="og:image" content="{SITE}{og_image}">' if og_image else ""
     return f"""<!DOCTYPE html>
@@ -151,6 +151,7 @@ def page(title, desc, path, body, og_image=None):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
 {og}
+{ld_tag(ld)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {FONT}
 <link rel="stylesheet" href="/style.css">
@@ -176,6 +177,32 @@ def page(title, desc, path, body, og_image=None):
 </body>
 </html>
 """
+
+
+def ld_tag(ld):
+    if not ld:
+        return ""
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def unit_ld(u):
+    return {
+        "@context": "https://schema.org",
+        "@type": "RealEstateListing",
+        "name": u["name"],
+        "description": u["summary"],
+        "url": f"{SITE}/{u['slug']}/",
+        "about": {"@type": "Place", "name": u["name"], "address": {"@type": "PostalAddress", "streetAddress": u["location"], "addressCountry": "SG"}},
+        "offers": {
+            "@type": "Offer",
+            "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+            "price": u["rent"],
+            "priceCurrency": "SGD",
+            "priceSpecification": {"@type": "UnitPriceSpecification", "price": u["rent"], "priceCurrency": "SGD", "unitText": "MONTH", "valueAddedTaxIncluded": False if u["gst"] else True},
+            "availability": "https://schema.org/InStock" if u["now"] else "https://schema.org/PreOrder",
+            "seller": {"@type": "Person", "name": NAME, "telephone": f"+{WA}"},
+        },
+    }
 
 
 def board_rows():
@@ -233,7 +260,7 @@ def build_home():
 </section>"""
     return page("Shops, office, warehouse and home for rent, direct from landlord | DAC Spaces",
                 "Tanjong Pagar Plaza shop and office, Enterprise Hub B2 warehouse and Lakefront Residences 4-bedroom for rent directly from the landlord. No agent fees.",
-                "/", body)
+                "/", body, ld={"@context": "https://schema.org", "@type": "ItemList", "name": "Spaces for lease, direct from the landlord", "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u)} for i, u in enumerate(UNITS)]})
 
 
 def build_unit(u):
@@ -267,7 +294,7 @@ def build_unit(u):
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     return page(f"{u['seo_title']} | DAC Spaces",
                 f"{u['summary']} {money(u)} a month, leased directly by the landlord with no agent fees.",
-                f"/{u['slug']}/", body, og)
+                f"/{u['slug']}/", body, og, ld=unit_ld(u))
 
 
 def build_privacy():
@@ -301,7 +328,12 @@ def main():
     write("404.html", build_404())
     urls = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in urls) + "</urlset>\n")
+          + "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n" for p in urls) + "</urlset>\n")
+    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: {NAME}, WhatsApp +{WA}.", "", "## Units for lease", ""]
+    for u in UNITS:
+        lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {money(u)} a month, {u['status'].lower()}. {u['summary']}")
+    lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", f"- {BRAND} is not a property agency.", ""]
+    write("llms.txt", "\n".join(lines))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     write("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="4" fill="#16392F"/><rect x="7" y="9" width="18" height="3" fill="#F2C230"/><rect x="7" y="15" width="18" height="2" fill="#E9EFEA"/><rect x="7" y="20" width="12" height="2" fill="#E9EFEA"/></svg>')
     print("built", OUT)
