@@ -101,7 +101,7 @@ UNITS = [
         "rent": 9500, "gst": False,
         "status": "Ask for date", "now": False,
         "location": "Lakefront Residences, Jurong",
-        "summary": "Ground-floor 4-bedroom apartment with a large private enclosed space and a shaded cabana.",
+        "summary": "Ground-floor 4-bedroom apartment with a large private enclosed space and a shaded cabana. Partly furnished, with curtains, fridge, TV and air-con included.",
         "facts": [
             ("Type", "Condominium apartment, ground floor"),
             ("Bedrooms", "4"),
@@ -110,6 +110,7 @@ UNITS = [
             ("Outdoor space", "Large private enclosed space with a shaded cabana"),
             ("Layout", "Living room opens straight onto the terrace; open kitchen with island"),
             ("Flooring", "Tiles in living areas, wood flooring in bedrooms"),
+            ("Furnishing", "Partly furnished: curtains, fridge, TV and air-conditioning included"),
         ],
         "body": [
             "A ground-floor family apartment with four bedrooms and its own large enclosed outdoor space, including a shaded cabana.",
