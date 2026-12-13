@@ -34,7 +34,7 @@ UNITS = [
         ],
         "body": [
             "A half shopfront facing the walkway at Tanjong Pagar Plaza, with the CBD office crowd and the estate's residents passing every day.",
-            "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area and back door. Ask which of the furniture in the photos stays.",
+            "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area and back door.",
             "The previous tenant ran a pancake takeaway. Ask about the approved trade for the unit before you plan your fit-out.",
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
@@ -132,12 +132,10 @@ AREA_TP = {
 
 PHOTO_ALT = {
     "tanjong-pagar-plaza-shop": {
-        "1-front": "Tanjong Pagar Plaza shop unit seen from the walkway, with open frontage",
-        "2-glass-front": "Shop unit with glass sliding frontage closed",
-        "3-inside": "Inside the shop: white walls, wood-look flooring and track lighting",
-        "4-inside-wide": "Shop interior with the rear area and lockers",
-        "5-inside-detail": "Feature wall light and wall cabinet inside the shop",
-        "6-back-room": "Rear area of the shop with desks, lockers and back door",
+        "1-glass-front": "Tanjong Pagar Plaza shop unit with glass sliding frontage onto the walkway",
+        "2-rear-room-empty": "Empty rear area of the shop with wood-look flooring and back door",
+        "3-inside-lighting": "Inside the shop: white walls, wood-look flooring, track lighting and wall light",
+        "4-wall-light-cabinet": "Feature wall light and wall cabinet inside the shop",
     },
 }
 
