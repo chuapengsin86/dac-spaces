@@ -267,7 +267,7 @@ def build_home():
     body = f"""<section class="hero">
   <div class="hero-text">
     <h1>Four spaces to lease in Singapore.</h1>
-    <p class="tagline">Direct from the landlord. Available to view. Commission-free.</p>
+    <p class="tagline" aria-label="DAC: Direct from the owner. Available to view. Commission-free."><span><b>D</b>irect from the owner</span><span><b>A</b>vailable to view</span><span><b>C</b>ommission-free</span></p>
     <p class="lede">A shop and an office at Tanjong Pagar Plaza, a B2 warehouse at Enterprise Hub and a ground-floor home at Lakefront Residences.</p>
     <p><a class="btn btn-wa big" href="{wa_link()}">WhatsApp {e(NAME)}</a></p>
   </div>
