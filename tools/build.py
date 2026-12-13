@@ -61,6 +61,7 @@ UNITS = [
         ],
         "body": [
             "A small office that is ready to use: partitions and lighting are already installed, so you can bring your furniture and start work.",
+            "The first photos show the unit empty; the last two show it furnished as an office. Ask what is included at handover.",
             "The unit is tenanted at the moment, so viewings are by appointment. Message to ask when it frees up.",
         ],
         "seo_title": "Tanjong Pagar Plaza office for rent, 302 sqft fitted, direct landlord",
@@ -132,6 +133,12 @@ AREA_TP = {
 }
 
 PHOTO_ALT = {
+    "tanjong-pagar-plaza-office": {
+        "1-empty-length": "Tanjong Pagar Plaza office unit, empty, showing its full length with downlights and track lighting",
+        "2-empty-from-door": "Empty office unit seen from the glass entrance, with wood-look flooring",
+        "3-furnished-front": "The office unit furnished, seen through its glass frontage",
+        "4-furnished-inside": "Inside the office unit when furnished, with workstations and a wall-mounted TV",
+    },
     "tanjong-pagar-plaza-shop": {
         "1-glass-front": "Tanjong Pagar Plaza shop unit with glass sliding frontage onto the walkway",
         "2-rear-room-empty": "Empty rear area of the shop with wood-look flooring and back door",
