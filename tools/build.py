@@ -13,6 +13,7 @@ PHONE_DISPLAY = "8739 9468"
 UNITS = [
     {
         "slug": "tanjong-pagar-plaza-shop",
+        "area": "TP",
         "name": "Tanjong Pagar Plaza shopfront",
         "short": "Tanjong Pagar Plaza, shop",
         "kind": "Shop",
@@ -37,6 +38,7 @@ UNITS = [
     },
     {
         "slug": "tanjong-pagar-plaza-office",
+        "area": "TP",
         "name": "Tanjong Pagar Plaza fitted office",
         "short": "Tanjong Pagar Plaza, office",
         "kind": "Office",
@@ -108,6 +110,22 @@ UNITS = [
         "seo_title": "Lakefront Residences 4-bedroom ground floor for rent, direct landlord",
     },
 ]
+
+AREA_TP = {
+    "title": "Around Tanjong Pagar Plaza",
+    "intro": "The plaza sits in the middle of Tanjong Pagar, between the CBD offices and the Duxton and Bernam homes, so the walkway sees office workers, residents and hotel guests through the day.",
+    "folder": "tanjong-pagar-area",
+    "photos": [
+        ("pinnacle-duxton", "Pinnacle@Duxton and Tanjong Pagar Community Club"),
+        ("hdb-blocks", "HDB blocks nearby, with CBD towers behind"),
+        ("100am", "100AM mall on Tanjong Pagar Road"),
+        ("oasia-carlton", "Oasia Hotel Downtown and Carlton City Hotel"),
+        ("movenpick", "Movenpick hotel and new office towers nearby"),
+        ("one-bernam", "One Bernam condominium"),
+        ("onze", "Onze @ Tanjong Pagar"),
+        ("office-tower", "New office tower nearby"),
+    ],
+}
 
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">'
 
@@ -273,6 +291,11 @@ def build_unit(u):
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(u["kind"])}</span><small>Photos coming soon</small></div></div>'
     facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in u["facts"])
     paras = "".join(f"<p>{e(p)}</p>" for p in u["body"])
+    area = ""
+    if u.get("area") == "TP":
+        a = AREA_TP
+        figs = "".join(f'<figure><img src="/images/{a["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="1200" height="1471"><figcaption>{e(c)}</figcaption></figure>' for f, c in a["photos"])
+        area = f'<section class="area"><h2>{e(a["title"])}</h2><p>{e(a["intro"])}</p><div class="area-grid">{figs}</div></section>'
     others = "".join(f'<li><a href="/{o["slug"]}/">{e(o["name"])}</a>, {e(o["size"])}, {e(money(o))}</li>' for o in UNITS if o is not u)
     body = f"""<nav class="crumb"><a href="/">All units</a></nav>
 <article class="detail">
@@ -290,6 +313,7 @@ def build_unit(u):
     <table class="facts"><tbody>{facts}</tbody></table>
   </div>
 </article>
+{area}
 <section class="others"><h2>Other units</h2><ul>{others}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     return page(f"{u['seo_title']} | DAC Spaces",
