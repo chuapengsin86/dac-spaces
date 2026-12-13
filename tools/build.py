@@ -21,17 +21,20 @@ UNITS = [
         "rent": 3700, "gst": True,
         "status": "Available now", "now": True,
         "location": "Tanjong Pagar Plaza, ground floor",
-        "summary": "Half shopfront on the ground floor, last used as a pancake takeaway. Vacant and ready for viewing.",
+        "summary": "Refurbished half shopfront on the ground floor with a glass frontage, white walls, wood-look flooring and track lighting. Vacant and ready for viewing.",
         "facts": [
             ("Type", "Shop unit (HDB commercial)"),
             ("Floor area", "302 sqft, approximate"),
             ("Rent", "S$3,700 + GST a month"),
             ("Available", "Now, unit is vacant"),
+            ("Condition", "Refurbished: white walls, wood-look flooring, track lighting"),
+            ("Frontage", "Glass sliding front onto the walkway"),
             ("Last use", "Pancake takeaway"),
             ("Use", "Subject to HDB's approved trade for the unit"),
         ],
         "body": [
             "A half shopfront facing the walkway at Tanjong Pagar Plaza, with the CBD office crowd and the estate's residents passing every day.",
+            "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area and back door. Ask which of the furniture in the photos stays.",
             "The previous tenant ran a pancake takeaway. Ask about the approved trade for the unit before you plan your fit-out.",
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
@@ -125,6 +128,17 @@ AREA_TP = {
         ("onze", "Onze @ Tanjong Pagar"),
         ("office-tower", "New office tower nearby"),
     ],
+}
+
+PHOTO_ALT = {
+    "tanjong-pagar-plaza-shop": {
+        "1-front": "Tanjong Pagar Plaza shop unit seen from the walkway, with open frontage",
+        "2-glass-front": "Shop unit with glass sliding frontage closed",
+        "3-inside": "Inside the shop: white walls, wood-look flooring and track lighting",
+        "4-inside-wide": "Shop interior with the rear area and lockers",
+        "5-inside-detail": "Feature wall light and wall cabinet inside the shop",
+        "6-back-room": "Rear area of the shop with desks, lockers and back door",
+    },
 }
 
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">'
@@ -285,7 +299,7 @@ def build_unit(u):
     ph = photos(u)
     if ph:
         gallery = '<div class="gallery">' + "".join(
-            f'<img src="/images/{u["slug"]}/{p}" alt="{e(u["name"])}, photo {i+1}" loading="{"eager" if i == 0 else "lazy"}">'
+            f'<img src="/images/{u["slug"]}/{p}" alt="{e(PHOTO_ALT.get(u["slug"], {}).get(p.rsplit(".", 1)[0], u["name"] + ", photo " + str(i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
             for i, p in enumerate(ph)) + "</div>"
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(u["kind"])}</span><small>Photos coming soon</small></div></div>'
