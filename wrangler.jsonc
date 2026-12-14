@@ -5,5 +5,7 @@
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"
-  }
+  },
+  // Needed for Cloudflare's preview builds of pull requests ("npx wrangler preview")
+  "previews": {}
 }
