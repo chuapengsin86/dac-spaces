@@ -131,3 +131,6 @@ img{max-width:100%;display:block}
 .gallery img.portrait:first-child{grid-column:auto;aspect-ratio:9/16}
 .gallery{align-items:start}
 .gallery img.portrait,.gallery img.portrait:first-child{aspect-ratio:auto;height:auto}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.btn-mail{border:1.5px solid var(--wa);color:var(--wa);background:transparent;padding:.8rem 1.2rem}
+.btn-mail:hover{background:#e6efe9}

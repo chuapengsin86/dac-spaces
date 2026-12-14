@@ -6,6 +6,7 @@ from pathlib import Path
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "site")
 SITE = "https://dac.com.sg"
 BRAND = "DAC Spaces"
+EMAIL = "enquiry@dac.com.sg"
 NAME = "PS Chua"
 WA = "6587399468"
 PHONE_DISPLAY = "8739 9468"
@@ -195,6 +196,11 @@ def wa_link(u=None):
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(msg)
 
 
+def mail_link(u=None):
+    subj = f"Enquiry: {u['name']}" if u else "Enquiry from dac.com.sg"
+    return f"mailto:{EMAIL}?subject=" + urllib.parse.quote(subj)
+
+
 def photos(u):
     d = OUT / "images" / u["slug"]
     if not d.exists():
@@ -244,7 +250,7 @@ def page(title, desc, path, body, og_image=None, ld=None):
 <footer class="foot">
   <p>Properties listed are offered directly by their owners. {BRAND} is not a property agency, and no agent fees or commission are charged.</p>
   <p>Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.</p>
-  <p>Enquiries: WhatsApp or call <a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>. <a href="/privacy/">Privacy</a></p>
+  <p>Enquiries: WhatsApp or call <a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>, or email <a href="{mail_link()}">{EMAIL}</a>. <a href="/privacy/">Privacy</a></p>
 </footer>
 <nav class="dock" aria-label="Contact">
   <a class="btn btn-wa" href="{wa_link()}">WhatsApp</a>
@@ -276,7 +282,7 @@ def unit_ld(u):
             "priceCurrency": "SGD",
             "priceSpecification": {"@type": "UnitPriceSpecification", "price": u["rent"], "priceCurrency": "SGD", "unitText": "MONTH", "valueAddedTaxIncluded": False if u["gst"] else True},
             "availability": "https://schema.org/InStock" if u["now"] else "https://schema.org/PreOrder",
-            "seller": {"@type": "Organization", "name": BRAND, "telephone": f"+{WA}"},
+            "seller": {"@type": "Organization", "name": BRAND, "telephone": f"+{WA}", "email": EMAIL},
         },
     }
 
@@ -367,7 +373,7 @@ def build_unit(u):
   <div class="detail-body">
     <div class="detail-copy">
       {paras}
-      <p><a class="btn btn-wa big" href="{wa_link(u)}">Ask about this unit on WhatsApp</a></p>
+      <p class="cta-row"><a class="btn btn-wa big" href="{wa_link(u)}">Ask about this unit on WhatsApp</a> <a class="btn btn-mail" href="{mail_link(u)}">Email {EMAIL}</a></p>
     </div>
     <table class="facts"><tbody>{facts}</tbody></table>
   </div>
@@ -383,9 +389,9 @@ def build_unit(u):
 def build_privacy():
     body = """<article class="prose">
 <h1>Privacy</h1>
-<p>This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp or by phone, we see your name and number and what you write.</p>
+<p>This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp, by phone or by email, we see your name, number or email address, and what you write.</p>
 <p>We use these details only to answer your enquiry, arrange viewings and prepare a tenancy. We do not sell or share them for marketing.</p>
-<p>To ask about or delete the details we hold, message us on WhatsApp at {PHONE_DISPLAY}.</p>
+<p>To ask about or delete the details we hold, message us on WhatsApp at {PHONE_DISPLAY} or email {EMAIL}.</p>
 </article>"""
     return page("Privacy | DAC Spaces", "How DAC Spaces handles your contact details.", "/privacy/", body)
 
@@ -412,7 +418,7 @@ def main():
     urls = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n" for p in urls) + "</urlset>\n")
-    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}.", "", "## Units for lease", ""]
+    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}.", "", "## Units for lease", ""]
     for u in UNITS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {money(u)} a month, {u['status'].lower()}. {u['summary']}")
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
