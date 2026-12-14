@@ -67,6 +67,16 @@ UNITS = [
             "You can take over the unit within a month. It is in use at the moment, so viewings are by appointment.",
         ],
         "seo_title": "Tanjong Pagar Plaza office for rent, 302 sqft fitted, direct landlord",
+        "video": {
+            "id": "4X22DGuGU3o",
+            "title": "Tanjong Pagar Plaza 302 sqft unit for rent: hair salon virtual staging",
+            "heading": "See it as a hair salon",
+            "caption": "The unit as an office today, then virtually staged as a hair salon. The staging is for illustration only: salon furniture, wash basins, wall-mounted air-con and signage are not included, and the trade must be approved for the unit.",
+            "description": "A 302 sqft unit at Tanjong Pagar Plaza, Singapore, for rent at S$4,994 + GST a month, direct from the owner with no commission. The video shows the unit as an office today, then an AI virtual staging of it as a hair salon. Staging is for illustration only.",
+            "upload_date": "2026-12-14",
+            "duration": "PT12S",
+            "thumb": "/images/videos/tanjong-pagar-plaza-office-hair-salon.jpg",
+        },
     },
     {
         "slug": "enterprise-hub-warehouse",
@@ -287,6 +297,39 @@ def unit_ld(u):
     }
 
 
+def video_ld(u):
+    v = u["video"]
+    return {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": v["title"],
+        "description": v["description"],
+        "thumbnailUrl": SITE + v["thumb"],
+        "uploadDate": v["upload_date"],
+        "duration": v["duration"],
+        "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['id']}",
+        "contentUrl": f"https://www.youtube.com/watch?v={v['id']}",
+        "inLanguage": "en-SG",
+        "contentLocation": {"@type": "Place", "name": "Tanjong Pagar Plaza", "address": {"@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "SG"}},
+    }
+
+
+def video_section(u):
+    v = u.get("video")
+    if not v:
+        return ""
+    # Click-to-play: nothing loads from YouTube until the visitor presses play.
+    return f"""<section class="video">
+  <h2>{e(v['heading'])}</h2>
+  <a class="video-play" href="https://www.youtube.com/watch?v={v['id']}" data-id="{v['id']}" aria-label="Play video: {e(v['title'])}">
+    <img src="{v['thumb']}" alt="{e(v['title'])}" loading="lazy" width="1280" height="720">
+    <span class="play-icon" aria-hidden="true"></span>
+  </a>
+  <p class="video-caption">{e(v['caption'])}</p>
+</section>
+<script>document.querySelectorAll('.video-play').forEach(function(a){{a.addEventListener('click',function(ev){{ev.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.className='video-frame';a.replaceWith(f);}});}});</script>"""
+
+
 def board_rows():
     rows = []
     for u in UNITS:
@@ -378,18 +421,19 @@ def build_unit(u):
     <table class="facts"><tbody>{facts}</tbody></table>
   </div>
 </article>
+{video_section(u)}
 {area}
 <section class="others"><h2>Other units</h2><ul>{others}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     return page(f"{u['seo_title']} | DAC Spaces",
                 f"{u['summary']} {money(u)} a month, leased directly by the landlord with no agent fees.",
-                f"/{u['slug']}/", body, og, ld=unit_ld(u))
+                f"/{u['slug']}/", body, og, ld=[unit_ld(u), video_ld(u)] if u.get("video") else unit_ld(u))
 
 
 def build_privacy():
     body = """<article class="prose">
 <h1>Privacy</h1>
-<p>This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp, by phone or by email, we see your name, number or email address, and what you write.</p>
+<p>This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp, by phone or by email, we see your name, number or email address, and what you write. If you play a video on a unit page, it loads from YouTube in privacy-enhanced mode; nothing loads from YouTube until you press play.</p>
 <p>We use these details only to answer your enquiry, arrange viewings and prepare a tenancy. We do not sell or share them for marketing.</p>
 <p>To ask about or delete the details we hold, message us on WhatsApp at {PHONE_DISPLAY} or email {EMAIL}.</p>
 </article>"""
