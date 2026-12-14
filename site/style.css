@@ -22,6 +22,16 @@ img{max-width:100%;display:block}
 .top{max-width:var(--max);margin:0 auto;padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 .brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:750;font-stretch:115%;font-variation-settings:"wdth" 115;text-decoration:none;font-size:1.125rem;letter-spacing:-.01em}
 .brand img{width:40px;height:40px;flex:none}
+.top-actions{display:flex;align-items:center;gap:.75rem}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;font-weight:650;font-size:.95rem}
+.lang a{text-decoration:none;padding:.5rem .7rem;line-height:1.2;color:var(--muted)}
+.lang a:hover{color:var(--ink);background:#e7ece8}
+.lang a[aria-current]{background:var(--board);color:var(--sign)}
+
+/* Simplified Chinese: Archivo for Latin and figures, then the system's Chinese font */
+:lang(zh){font-family:"Archivo","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",system-ui,sans-serif}
+html:lang(zh) h1,html:lang(zh) h2{letter-spacing:0;line-height:1.25}
+html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
 
 .btn{display:inline-block;text-decoration:none;font-weight:650;border-radius:6px;padding:.6rem 1rem;line-height:1.2}
 .btn-wa{background:var(--wa);color:#fff}
