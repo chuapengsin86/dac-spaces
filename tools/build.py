@@ -6,6 +6,7 @@ from pathlib import Path
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "site")
 SITE = "https://dac.com.sg"
 BRAND = "DAC Spaces"
+LOGO = "/images/brand/dac-logo-800.png"  # yellow circle logo, also the default sharing image
 EMAIL = "enquiry@dac.com.sg"
 NAME = "PS Chua"
 WA = "6587399468"
@@ -239,7 +240,7 @@ def orient(u, p):
 
 def page(title, desc, path, body, og_image=None, ld=None):
     canon = SITE + path
-    og = f'<meta property="og:image" content="{SITE}{og_image}">' if og_image else ""
+    og = f'<meta property="og:image" content="{SITE}{og_image or LOGO}">'
     return f"""<!DOCTYPE html>
 <html lang="en-SG">
 <head>
@@ -254,14 +255,16 @@ def page(title, desc, path, body, og_image=None, ld=None):
 <meta property="og:url" content="{canon}">
 {og}
 {ld_tag(ld)}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {FONT}
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="/">{BRAND}</a>
+  <a class="brand" href="/"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40">{BRAND}</a>
   <a class="btn btn-wa" href="{wa_link()}">WhatsApp {PHONE_DISPLAY}</a>
 </header>
 <main id="main">
@@ -302,7 +305,7 @@ def unit_ld(u):
             "priceCurrency": "SGD",
             "priceSpecification": {"@type": "UnitPriceSpecification", "price": u["rent"], "priceCurrency": "SGD", "unitText": "MONTH", "valueAddedTaxIncluded": False if u["gst"] else True},
             "availability": "https://schema.org/InStock" if u["now"] else "https://schema.org/PreOrder",
-            "seller": {"@type": "Organization", "name": BRAND, "telephone": f"+{WA}", "email": EMAIL},
+            "seller": {"@type": "Organization", "name": BRAND, "logo": SITE + LOGO, "telephone": f"+{WA}", "email": EMAIL},
         },
     }
 
@@ -478,7 +481,7 @@ def main():
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
     write("llms.txt", "\n".join(lines))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    write("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="4" fill="#16392F"/><rect x="7" y="9" width="18" height="3" fill="#F2C230"/><rect x="7" y="15" width="18" height="2" fill="#E9EFEA"/><rect x="7" y="20" width="12" height="2" fill="#E9EFEA"/></svg>')
+    # Icons (favicon.ico, favicon-48.png, apple-touch-icon.png) and images/brand/ are static files in site/.
     print("built", OUT)
 
 
