@@ -41,6 +41,37 @@ UNITS = [
             "The previous tenant ran a pancake takeaway. Ask about the approved trade for the unit before you plan your fit-out.",
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
+        "zh": {
+            "name": "Tanjong Pagar Plaza 底层店面",
+            "short": "Tanjong Pagar Plaza，店面",
+            "kind": "店面",
+            "status": "现在可租",
+            "location": "Tanjong Pagar Plaza，底层",
+            "summary": "位于底层的半间店面，已翻新：玻璃门面、白墙、木纹地板和轨道灯。空铺交付，随时可以预约看铺。",
+            "facts": [
+                ("类型", "店铺单位（HDB 商业单位）"),
+                ("面积", "约 302 平方尺"),
+                ("租金", "每月 S$4,113 + GST"),
+                ("可租日期", "现在，单位空置"),
+                ("交付", "空铺交付，可按自己的需要装修"),
+                ("状况", "已翻新：白墙、木纹地板、轨道灯"),
+                ("门面", "面向走廊的玻璃推拉门"),
+                ("上一用途", "煎饼（pancake）外卖店"),
+                ("用途", "须符合 HDB 批准该单位经营的行业"),
+            ],
+            "body": [
+                "Tanjong Pagar Plaza 面向走廊的半间店面，每天都有 CBD 上班族和附近居民经过。",
+                "单位已重新翻新：白墙、木纹地板、轨道灯和玻璃推拉门面，后面还有后区和后门。空铺交付，可按你自己的品牌装修。",
+                "上一位租户经营煎饼（pancake）外卖。规划装修前，请先询问该单位获批准的行业。",
+            ],
+            "seo_title": "Tanjong Pagar Plaza 店面出租，302 平方尺，业主直租",
+            "video": {
+                "title": "Tanjong Pagar Plaza 302 平方尺店面出租：咖啡馆虚拟布置",
+                "heading": "看看做成咖啡馆的样子",
+                "caption": "店面现在的样子（空铺、已翻新），以及用 AI 虚拟布置成咖啡馆的效果。布置仅供参考：柜台、咖啡设备、家具、招牌和菜单都不包括在内，用途须为 HDB 批准该单位经营的行业。",
+                "description": "新加坡 Tanjong Pagar Plaza 底层 302 平方尺店面出租，每月 S$4,113 + GST，现在可租，业主直租，免佣金。视频展示翻新后的空铺，以及用 AI 虚拟布置成咖啡馆的效果。布置仅供参考。",
+            },
+        },
         "video": {
             "id": "2sbl3O-3VJ4",
             "title": "Tanjong Pagar Plaza 302 sqft shop for rent: café virtual staging",
@@ -78,6 +109,35 @@ UNITS = [
             "You can take over the unit within a month. It is in use at the moment, so viewings are by appointment.",
         ],
         "seo_title": "Tanjong Pagar Plaza office for rent, 302 sqft fitted, direct landlord",
+        "zh": {
+            "name": "Tanjong Pagar Plaza 办公室",
+            "short": "Tanjong Pagar Plaza，办公室",
+            "kind": "办公室",
+            "status": "一个月内可租",
+            "location": "Tanjong Pagar Plaza",
+            "summary": "办公单位，已装好玻璃门面和照明。没有内置冷气；目前使用的移动式冷气可以留给你。",
+            "facts": [
+                ("类型", "办公单位"),
+                ("面积", "约 302 平方尺"),
+                ("租金", "每月 S$4,994 + GST"),
+                ("可租日期", "一个月内"),
+                ("装修", "已装好玻璃门面和照明"),
+                ("冷气", "没有内置冷气。目前使用的移动式冷气，如有需要可以留给你；固定冷气需作为你自己装修的一部分来安装"),
+                ("看房", "需预约"),
+            ],
+            "body": [
+                "小型办公室，玻璃门面和照明都已装好。单位没有内置冷气：目前用的是移动式冷气，如果你需要可以留下。如果想装固定冷气，需要在装修时自行安装，并按一般规定申请批准。",
+                "前几张照片是单位空置时的样子，最后两张是布置成办公室的样子。交付时包括哪些物品，欢迎询问。",
+                "一个月内即可接手。单位目前仍在使用，看房需要预约。",
+            ],
+            "seo_title": "Tanjong Pagar Plaza 办公室出租，302 平方尺，已装修，业主直租",
+            "video": {
+                "title": "Tanjong Pagar Plaza 302 平方尺单位出租：发廊虚拟布置",
+                "heading": "看看做成发廊的样子",
+                "caption": "单位现在作为办公室的样子，以及用 AI 虚拟布置成发廊的效果。布置仅供参考：发廊家具、洗头盆、壁挂冷气和招牌都不包括在内，经营的行业须获批准。",
+                "description": "新加坡 Tanjong Pagar Plaza 302 平方尺单位出租，每月 S$4,994 + GST，业主直租，免佣金。视频展示单位目前作为办公室的样子，以及用 AI 虚拟布置成发廊的效果。布置仅供参考。",
+            },
+        },
         "video": {
             "id": "4X22DGuGU3o",
             "title": "Tanjong Pagar Plaza 302 sqft unit for rent: hair salon virtual staging",
@@ -113,6 +173,28 @@ UNITS = [
             "The mezzanine and furnished office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
         ],
         "seo_title": "Enterprise Hub B2 warehouse for rent, 4,206 sqft, direct landlord",
+        "zh": {
+            "name": "Enterprise Hub B2 仓库",
+            "short": "Enterprise Hub，仓库",
+            "kind": "仓库",
+            "status": "现在可租",
+            "location": "48 Toh Guan Road East, #03-152",
+            "summary": "B2 工业单位，配有三层货架、夹层、带家具的办公室和 100A 三相电。",
+            "facts": [
+                ("类型", "B2 工业单位"),
+                ("面积", "约 4,206 平方尺"),
+                ("租金", "每月 S$7,499 + GST"),
+                ("可租日期", "现在"),
+                ("地址", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
+                ("电力", "100A 三相电"),
+                ("设施", "三层货架、夹层、带家具的办公室"),
+            ],
+            "body": [
+                "位于裕廊东（Jurong East）Enterprise Hub 的大面积 B2 单位，适合仓储和轻工业，三层货架已经装好。",
+                "有夹层和带家具的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
+            ],
+            "seo_title": "Enterprise Hub B2 仓库出租，4,206 平方尺，业主直租",
+        },
     },
     {
         "slug": "lakefront-residences",
@@ -141,66 +223,287 @@ UNITS = [
             "Good for families who want a garden-like space without a landed home.",
         ],
         "seo_title": "Lakefront Residences 4-bedroom ground floor, 1,936 sqft, for rent direct from owner",
+        "zh": {
+            "name": "Lakefront Residences，四房",
+            "short": "Lakefront Residences",
+            "kind": "住宅",
+            "status": "日期请询问",
+            "location": "Lakefront Residences，裕廊（Jurong）",
+            "summary": "底楼四房公寓，带一大片私人围合空间和遮阳凉亭。部分家具，包括窗帘、冰箱、电视和冷气。",
+            "facts": [
+                ("类型", "公寓，底楼"),
+                ("卧室", "4"),
+                ("面积", "1,936 平方尺"),
+                ("租金", "每月 S$9,449（住宅不收 GST）"),
+                ("可租日期", "日期请询问"),
+                ("户外空间", "一大片私人围合空间，带遮阳凉亭"),
+                ("格局", "客厅直通露台；开放式厨房带中岛"),
+                ("地板", "公共区域铺瓷砖，卧室铺木地板"),
+                ("家具", "部分家具：包括窗帘、冰箱、电视和冷气"),
+            ],
+            "body": [
+                "底楼家庭公寓，四间卧室，自带一大片围合的户外空间，还有遮阳凉亭。",
+                "客厅通过落地推拉门直通露台，开放式厨房的中岛面向客厅。卧室铺木地板、配窗帘，主浴室有双洗手台和玻璃淋浴间。",
+                "适合想要花园般的空间、又不必住有地住宅的家庭。",
+            ],
+            "seo_title": "Lakefront Residences 底楼四房出租，1,936 平方尺，业主直租",
+        },
     },
 ]
 
+
+LANGS = ("en", "zh")
+PREFIX = {"en": "", "zh": "/zh"}
+HTML_LANG = {"en": "en-SG", "zh": "zh-Hans-SG"}
+HREFLANG = {"en": "en", "zh": "zh-Hans"}
+
 AREA_TP = {
-    "title": "Around Tanjong Pagar Plaza",
-    "intro": "The plaza sits in the middle of Tanjong Pagar, between the CBD offices and the Duxton and Bernam homes, so the walkway sees office workers, residents and hotel guests through the day.",
     "folder": "tanjong-pagar-area",
-    "photos": [
-        ("pinnacle-duxton", "Pinnacle@Duxton and Tanjong Pagar Community Club"),
-        ("hdb-blocks", "HDB blocks nearby, with CBD towers behind"),
-        ("100am", "100AM mall on Tanjong Pagar Road"),
-        ("oasia-carlton", "Oasia Hotel Downtown and Carlton City Hotel"),
-        ("movenpick", "Movenpick hotel and new office towers nearby"),
-        ("one-bernam", "One Bernam condominium"),
-        ("onze", "Onze @ Tanjong Pagar"),
-        ("office-tower", "New office tower nearby"),
-    ],
+    "en": {
+        "title": "Around Tanjong Pagar Plaza",
+        "intro": "The plaza sits in the middle of Tanjong Pagar, between the CBD offices and the Duxton and Bernam homes, so the walkway sees office workers, residents and hotel guests through the day.",
+        "photos": [
+            ("pinnacle-duxton", "Pinnacle@Duxton and Tanjong Pagar Community Club"),
+            ("hdb-blocks", "HDB blocks nearby, with CBD towers behind"),
+            ("100am", "100AM mall on Tanjong Pagar Road"),
+            ("oasia-carlton", "Oasia Hotel Downtown and Carlton City Hotel"),
+            ("movenpick", "Movenpick hotel and new office towers nearby"),
+            ("one-bernam", "One Bernam condominium"),
+            ("onze", "Onze @ Tanjong Pagar"),
+            ("office-tower", "New office tower nearby"),
+        ],
+    },
+    "zh": {
+        "title": "Tanjong Pagar Plaza 周边",
+        "intro": "广场位于丹戎巴葛（Tanjong Pagar）的中心，介于 CBD 办公楼和 Duxton、Bernam 一带的住宅之间，走廊全天都有上班族、居民和酒店住客经过。",
+        "photos": [
+            ("pinnacle-duxton", "Pinnacle@Duxton 和丹戎巴葛民众俱乐部"),
+            ("hdb-blocks", "附近的组屋，后面是 CBD 高楼"),
+            ("100am", "Tanjong Pagar Road 上的 100AM 商场"),
+            ("oasia-carlton", "Oasia Hotel Downtown 和 Carlton City Hotel"),
+            ("movenpick", "附近的 Movenpick 酒店和新办公楼"),
+            ("one-bernam", "One Bernam 公寓"),
+            ("onze", "Onze @ Tanjong Pagar"),
+            ("office-tower", "附近的新办公楼"),
+        ],
+    },
 }
 
 PHOTO_ALT = {
-    "lakefront-residences": {
-        "01-living-dining": "Lakefront Residences living and dining room with cove lighting and ceiling fan, opening to the private terrace",
-        "02-living-to-terrace": "Sliding doors from the living room straight onto the private enclosed space",
-        "03-kitchen-island": "Open kitchen island facing the living room",
-        "04-kitchen": "Kitchen with full-height fridge and long counter",
-        "05-bedroom-garden-view": "Bedroom with wood flooring and full-height windows to the garden",
-        "06-bedroom": "Bedroom with wood flooring, cove lighting and curtains",
-        "07-bedroom-tv": "Bedroom with wall-mounted TV and window",
-        "08-master-bathroom": "Master bathroom with double vanity and glass shower",
-        "09-bathroom": "Bathroom with glass shower and vanity",
-        "10-private-terrace": "Large tiled private terrace along the unit",
-        "11-cabana": "Shaded cabana on the terrace overlooking the condo garden",
-        "12-garden-view": "View from the terrace over the landscaped condo grounds",
-        "13-private-enclosed-space": "Private enclosed space with tiled terrace, shaded cabana and water feature",
+    "en": {
+        "lakefront-residences": {
+            "01-living-dining": "Lakefront Residences living and dining room with cove lighting and ceiling fan, opening to the private terrace",
+            "02-living-to-terrace": "Sliding doors from the living room straight onto the private enclosed space",
+            "03-kitchen-island": "Open kitchen island facing the living room",
+            "04-kitchen": "Kitchen with full-height fridge and long counter",
+            "05-bedroom-garden-view": "Bedroom with wood flooring and full-height windows to the garden",
+            "06-bedroom": "Bedroom with wood flooring, cove lighting and curtains",
+            "07-bedroom-tv": "Bedroom with wall-mounted TV and window",
+            "08-master-bathroom": "Master bathroom with double vanity and glass shower",
+            "09-bathroom": "Bathroom with glass shower and vanity",
+            "10-private-terrace": "Large tiled private terrace along the unit",
+            "11-cabana": "Shaded cabana on the terrace overlooking the condo garden",
+            "12-garden-view": "View from the terrace over the landscaped condo grounds",
+            "13-private-enclosed-space": "Private enclosed space with tiled terrace, shaded cabana and water feature",
+        },
+        "enterprise-hub-warehouse": {
+            "1-racking": "Enterprise Hub B2 warehouse unit with three levels of racking, mesh walkways and stairs",
+        },
+        "tanjong-pagar-plaza-office": {
+            "1-empty-length": "Tanjong Pagar Plaza office unit, empty, showing its full length with downlights and track lighting",
+            "2-empty-from-door": "Empty office unit seen from the glass entrance, with wood-look flooring",
+            "3-furnished-front": "The office unit furnished, seen through its glass frontage",
+            "4-furnished-inside": "Inside the office unit when furnished, with workstations and a wall-mounted TV",
+        },
+        "tanjong-pagar-plaza-shop": {
+            "1-glass-front": "Tanjong Pagar Plaza shop unit with glass sliding frontage onto the walkway",
+            "2-rear-room-empty": "Empty rear area of the shop with wood-look flooring and back door",
+            "3-inside-lighting": "Inside the shop: white walls, wood-look flooring, track lighting and wall light",
+            "4-wall-light-cabinet": "Feature wall light and wall cabinet inside the shop",
+        },
     },
-    "enterprise-hub-warehouse": {
-        "1-racking": "Enterprise Hub B2 warehouse unit with three levels of racking, mesh walkways and stairs",
-    },
-    "tanjong-pagar-plaza-office": {
-        "1-empty-length": "Tanjong Pagar Plaza office unit, empty, showing its full length with downlights and track lighting",
-        "2-empty-from-door": "Empty office unit seen from the glass entrance, with wood-look flooring",
-        "3-furnished-front": "The office unit furnished, seen through its glass frontage",
-        "4-furnished-inside": "Inside the office unit when furnished, with workstations and a wall-mounted TV",
-    },
-    "tanjong-pagar-plaza-shop": {
-        "1-glass-front": "Tanjong Pagar Plaza shop unit with glass sliding frontage onto the walkway",
-        "2-rear-room-empty": "Empty rear area of the shop with wood-look flooring and back door",
-        "3-inside-lighting": "Inside the shop: white walls, wood-look flooring, track lighting and wall light",
-        "4-wall-light-cabinet": "Feature wall light and wall cabinet inside the shop",
+    "zh": {
+        "lakefront-residences": {
+            "01-living-dining": "Lakefront Residences 客厅和饭厅，带灯槽和吊扇，通向私人露台",
+            "02-living-to-terrace": "从客厅推拉门直接走到私人围合空间",
+            "03-kitchen-island": "开放式厨房的中岛，面向客厅",
+            "04-kitchen": "厨房，配落地大冰箱和长台面",
+            "05-bedroom-garden-view": "卧室铺木地板，落地窗望向花园",
+            "06-bedroom": "卧室铺木地板，带灯槽和窗帘",
+            "07-bedroom-tv": "卧室配壁挂电视和窗户",
+            "08-master-bathroom": "主浴室，双洗手台和玻璃淋浴间",
+            "09-bathroom": "浴室，玻璃淋浴间和洗手台",
+            "10-private-terrace": "沿着单位的大片瓷砖私人露台",
+            "11-cabana": "露台上的遮阳凉亭，俯瞰公寓花园",
+            "12-garden-view": "从露台望向公寓园景",
+            "13-private-enclosed-space": "私人围合空间：瓷砖露台、遮阳凉亭和水景",
+        },
+        "enterprise-hub-warehouse": {
+            "1-racking": "Enterprise Hub B2 仓库单位，三层货架、网格走道和楼梯",
+        },
+        "tanjong-pagar-plaza-office": {
+            "1-empty-length": "Tanjong Pagar Plaza 办公单位（空置），可见整体长度、筒灯和轨道灯",
+            "2-empty-from-door": "从玻璃入口看空置的办公单位，木纹地板",
+            "3-furnished-front": "布置成办公室的单位，从玻璃门面看进去",
+            "4-furnished-inside": "布置成办公室时的内部，有工作台和壁挂电视",
+        },
+        "tanjong-pagar-plaza-shop": {
+            "1-glass-front": "Tanjong Pagar Plaza 店面，玻璃推拉门面向走廊",
+            "2-rear-room-empty": "店面后区（空置），木纹地板和后门",
+            "3-inside-lighting": "店内：白墙、木纹地板、轨道灯和壁灯",
+            "4-wall-light-cabinet": "店内的装饰壁灯和壁柜",
+        },
     },
 }
 
-LEASE_TERMS = [
-    ("Minimum lease", "1 year"),
-    ("Deposit", "1 month's rent for each year of the lease"),
-]
+LEASE_TERMS = {
+    "en": [("Minimum lease", "1 year"), ("Deposit", "1 month's rent for each year of the lease")],
+    "zh": [("最短租期", "1 年"), ("押金", "每一年租期押一个月租金")],
+}
+
+# Interface text in each language. Unit text lives in UNITS (English) and UNITS[i]["zh"] (Chinese).
+T = {
+    "en": {
+        "skip": "Skip to content",
+        "lang_nav": "Language",
+        "wa_head": f"WhatsApp {PHONE_DISPLAY}",
+        "foot1": f"Properties listed are offered directly by their owners. {BRAND} is not a property agency, and no agent fees or commission are charged.",
+        "foot2": "Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.",
+        "foot3": "Enquiries: WhatsApp or call {tel}, or email {mail}. {privacy}",
+        "privacy": "Privacy",
+        "contact": "Contact",
+        "dock_wa": "WhatsApp",
+        "dock_call": f"Call {PHONE_DISPLAY}",
+        "month": "a month",
+        "wa_unit": "Hi, I'm interested in {name} at {money} a month, which I saw on dac.com.sg. Is it still available? I plan to use it for: ",
+        "wa_gen": "Hi, I saw your properties on dac.com.sg and would like to ask about: ",
+        "mail_unit": "Enquiry: {name}",
+        "mail_gen": "Enquiry from dac.com.sg",
+        "play": "Play video: ",
+        "h1": "Four spaces to lease in Singapore.",
+        "tagline_label": "DAC: Direct from the owner. Available to view. Commission-free.",
+        "tagline": [("D", "irect from the owner"), ("A", "vailable to view"), ("C", "ommission-free")],
+        "lede": "A shop and an office at Tanjong Pagar Plaza, a B2 warehouse at Enterprise Hub and a ground-floor home at Lakefront Residences.",
+        "wa_us": "WhatsApp us",
+        "board": "Units for lease",
+        "details": "Details",
+        "card_meta": "{size}, {money} a month. {status}.",
+        "card_more": "Details and photos",
+        "card_ask": "Ask about this unit",
+        "how": "How leasing works here",
+        "steps": [
+            ("Message on WhatsApp.", "Say which unit you want and what you plan to use it for."),
+            ("View the unit.", "We arrange the viewing with you directly."),
+            ("Agree the terms.", "Minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease."),
+            ("Sign with the landlord.", "The tenancy agreement is signed with the owner of the unit, with no agent in between."),
+        ],
+        "home_title": "Shops, office, warehouse and home for rent, direct from landlord | DAC Spaces",
+        "home_desc": "Tanjong Pagar Plaza shop and office, Enterprise Hub B2 warehouse and Lakefront Residences 4-bedroom for rent directly from the landlord. No agent fees.",
+        "list_name": "Spaces for lease, direct from the landlord",
+        "all_units": "All units",
+        "photo_n": "{name}, photo {n}",
+        "soon": "Photos coming soon",
+        "ask_wa": "Ask about this unit on WhatsApp",
+        "email": "Email {email}",
+        "others": "Other units",
+        "other_row": ", {size}, {money}",
+        "unit_desc": "{summary} {money} a month, leased directly by the landlord with no agent fees.",
+        "privacy_title": "Privacy | DAC Spaces",
+        "privacy_desc": "How DAC Spaces handles your contact details.",
+        "privacy_body": [
+            "This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp, by phone or by email, we see your name, number or email address, and what you write. If you play a video on a unit page, it loads from YouTube in privacy-enhanced mode; nothing loads from YouTube until you press play.",
+            "We use these details only to answer your enquiry, arrange viewings and prepare a tenancy. We do not sell or share them for marketing.",
+            f"To ask about or delete the details we hold, message us on WhatsApp at {PHONE_DISPLAY} or email {EMAIL}.",
+        ],
+        "nf_title": "Page not found | DAC Spaces",
+        "nf_desc": "Page not found.",
+        "nf_h1": "This page isn't here",
+        "nf_body": "The unit may have been leased, or the link has changed. <a href=\"/\">See all units for lease</a>.",
+    },
+    "zh": {
+        "skip": "跳到正文",
+        "lang_nav": "语言",
+        "wa_head": f"WhatsApp {PHONE_DISPLAY}",
+        "foot1": f"本网站所列物业均由业主直接出租。{BRAND} 不是房地产中介，不收取任何中介费或佣金。",
+        "foot2": "租金按月计算。商业和工业单位租金不含 GST。面积为约数。",
+        "foot3": "咨询：WhatsApp 或致电 {tel}，或发邮件至 {mail}。{privacy}",
+        "privacy": "隐私",
+        "contact": "联系",
+        "dock_wa": "WhatsApp",
+        "dock_call": f"致电 {PHONE_DISPLAY}",
+        "month": "每月",
+        "wa_unit": "你好，我在 dac.com.sg 上看到 {name}（每月 {money}），想问还可以租吗？我打算用作：",
+        "wa_gen": "你好，我在 dac.com.sg 上看到你们的物业，想咨询：",
+        "mail_unit": "咨询：{name}",
+        "mail_gen": "来自 dac.com.sg 的咨询",
+        "play": "播放视频：",
+        "h1": "新加坡四个空间出租",
+        "tagline_label": "DAC：业主直租，可预约看房，免佣金。",
+        "tagline": [("D", " 业主直租"), ("A", " 可预约看房"), ("C", " 免佣金")],
+        "lede": "Tanjong Pagar Plaza 的店面和办公室、Enterprise Hub 的 B2 仓库，以及 Lakefront Residences 的底楼住宅。",
+        "wa_us": "WhatsApp 联系我们",
+        "board": "出租单位",
+        "details": "单位详情",
+        "card_meta": "{size}，每月 {money}。{status}。",
+        "card_more": "详情和照片",
+        "card_ask": "询问这个单位",
+        "how": "租赁流程",
+        "steps": [
+            ("WhatsApp 留言。", "告诉我们你想租哪个单位，以及打算做什么用途。"),
+            ("看房。", "我们直接和你约看房时间。"),
+            ("商定条款。", "最短租期 1 年，押金为每一年租期押一个月租金。"),
+            ("与业主签约。", "租约直接与单位业主签订，中间没有中介。"),
+        ],
+        "home_title": "店面、办公室、仓库和住宅出租，业主直租 | DAC Spaces",
+        "home_desc": "Tanjong Pagar Plaza 店面和办公室、Enterprise Hub B2 仓库、Lakefront Residences 底楼四房出租，业主直租，免中介费。",
+        "list_name": "业主直租的出租空间",
+        "all_units": "全部单位",
+        "photo_n": "{name}，照片 {n}",
+        "soon": "照片即将上传",
+        "ask_wa": "在 WhatsApp 询问这个单位",
+        "email": "发邮件至 {email}",
+        "others": "其他单位",
+        "other_row": "，{size}，{money}",
+        "unit_desc": "{summary} 每月 {money}，业主直租，免中介费。",
+        "privacy_title": "隐私 | DAC Spaces",
+        "privacy_desc": "DAC Spaces 如何处理你的联系资料。",
+        "privacy_body": [
+            "本网站不使用表单、追踪或广告 cookie，也没有用户账户。当你通过 WhatsApp、电话或电子邮件联系我们时，我们会看到你的名字、号码或电邮地址，以及你写的内容。如果你在单位页面播放视频，视频会以 YouTube 隐私增强模式加载；在你按下播放之前，不会从 YouTube 加载任何内容。",
+            "我们只会用这些资料回复你的咨询、安排看房和准备租约，不会出售或分享给他人做营销。",
+            f"如需查询或删除我们持有的资料，请 WhatsApp {PHONE_DISPLAY} 或发邮件至 {EMAIL}。",
+        ],
+        "nf_title": "找不到页面 | DAC Spaces",
+        "nf_desc": "找不到页面。",
+        "nf_h1": "找不到这个页面",
+        "nf_body": "单位可能已经租出，或链接已更改。<a href=\"/zh/\">查看全部出租单位</a>。",
+    },
+}
 
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">'
 
 e = html.escape
+
+
+def tx(u, key, lang):
+    """A unit's text in the given language, falling back to English."""
+    if lang != "en" and key in u.get(lang, {}):
+        return u[lang][key]
+    return u[key]
+
+
+def video(u, lang):
+    v = dict(u["video"])
+    if lang != "en":
+        v.update(u.get(lang, {}).get("video", {}))
+    return v
+
+
+def size(u, lang):
+    return u["size"].replace("sqft", "平方尺") if lang == "zh" else u["size"]
+
+
+def url(path, lang):
+    return PREFIX[lang] + path
 
 
 def money(u):
@@ -208,17 +511,15 @@ def money(u):
     return s + (" + GST" if u["gst"] else "")
 
 
-def wa_link(u=None):
-    if u:
-        msg = (f"Hi, I'm interested in {u['name']} at {money(u)} a month, "
-               f"which I saw on dac.com.sg. Is it still available? I plan to use it for: ")
-    else:
-        msg = f"Hi, I saw your properties on dac.com.sg and would like to ask about: "
+def wa_link(lang, u=None):
+    t = T[lang]
+    msg = t["wa_unit"].format(name=tx(u, "name", lang), money=money(u)) if u else t["wa_gen"]
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(msg)
 
 
-def mail_link(u=None):
-    subj = f"Enquiry: {u['name']}" if u else "Enquiry from dac.com.sg"
+def mail_link(lang, u=None):
+    t = T[lang]
+    subj = t["mail_unit"].format(name=tx(u, "name", lang)) if u else t["mail_gen"]
     return f"mailto:{EMAIL}?subject=" + urllib.parse.quote(subj)
 
 
@@ -238,18 +539,37 @@ def orient(u, p):
         return "landscape"
 
 
-def page(title, desc, path, body, og_image=None, ld=None):
-    canon = SITE + path
+def lang_switch(path, lang, alternates):
+    links = []
+    for l, label in (("en", "EN"), ("zh", "中文")):
+        href = url(path, l) if alternates else url("/", l)
+        cur = ' aria-current="true"' if l == lang else ""
+        links.append(f'<a href="{href}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{label}</a>')
+    return f'<nav class="lang" aria-label="{T[lang]["lang_nav"]}">' + "".join(links) + "</nav>"
+
+
+def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True):
+    """path is the page's path without the language prefix, e.g. "/privacy/"."""
+    t = T[lang]
+    canon = SITE + url(path, lang)
     og = f'<meta property="og:image" content="{SITE}{og_image or LOGO}">'
+    alt = ""
+    if alternates:
+        alt = "".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{url(path, l)}">\n' for l in LANGS)
+        alt += f'<link rel="alternate" hreflang="x-default" href="{SITE}{path}">\n'
+    home = url("/", lang)
+    privacy = f'<a href="{url("/privacy/", lang)}">{t["privacy"]}</a>'
+    foot3 = t["foot3"].format(tel=f'<a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>', mail=f'<a href="{mail_link(lang)}">{EMAIL}</a>', privacy=privacy)
     return f"""<!DOCTYPE html>
-<html lang="en-SG">
+<html lang="{HTML_LANG[lang]}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canon}">
-<meta property="og:type" content="website">
+{alt}<meta property="og:type" content="website">
+<meta property="og:locale" content="{'zh_CN' if lang == 'zh' else 'en_SG'}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
@@ -262,22 +582,25 @@ def page(title, desc, path, body, og_image=None, ld=None):
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{t['skip']}</a>
 <header class="top">
-  <a class="brand" href="/"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40">{BRAND}</a>
-  <a class="btn btn-wa" href="{wa_link()}">WhatsApp {PHONE_DISPLAY}</a>
+  <a class="brand" href="{home}"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40">{BRAND}</a>
+  <div class="top-actions">
+    {lang_switch(path, lang, alternates)}
+    <a class="btn btn-wa" href="{wa_link(lang)}">{t['wa_head']}</a>
+  </div>
 </header>
 <main id="main">
 {body}
 </main>
 <footer class="foot">
-  <p>Properties listed are offered directly by their owners. {BRAND} is not a property agency, and no agent fees or commission are charged.</p>
-  <p>Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.</p>
-  <p>Enquiries: WhatsApp or call <a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>, or email <a href="{mail_link()}">{EMAIL}</a>. <a href="/privacy/">Privacy</a></p>
+  <p>{t['foot1']}</p>
+  <p>{t['foot2']}</p>
+  <p>{foot3}</p>
 </footer>
-<nav class="dock" aria-label="Contact">
-  <a class="btn btn-wa" href="{wa_link()}">WhatsApp</a>
-  <a class="btn btn-call" href="tel:+65{WA[2:]}">Call {PHONE_DISPLAY}</a>
+<nav class="dock" aria-label="{t['contact']}">
+  <a class="btn btn-wa" href="{wa_link(lang)}">{t['dock_wa']}</a>
+  <a class="btn btn-call" href="tel:+65{WA[2:]}">{t['dock_call']}</a>
 </nav>
 </body>
 </html>
@@ -290,14 +613,16 @@ def ld_tag(ld):
     return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
-def unit_ld(u):
+def unit_ld(u, lang):
+    name = tx(u, "name", lang)
     return {
         "@context": "https://schema.org",
         "@type": "RealEstateListing",
-        "name": u["name"],
-        "description": u["summary"],
-        "url": f"{SITE}/{u['slug']}/",
-        "about": {"@type": "Place", "name": u["name"], "address": {"@type": "PostalAddress", "streetAddress": u["location"], "addressCountry": "SG"}},
+        "name": name,
+        "description": tx(u, "summary", lang),
+        "url": f"{SITE}{url('/' + u['slug'] + '/', lang)}",
+        "inLanguage": HREFLANG[lang],
+        "about": {"@type": "Place", "name": name, "address": {"@type": "PostalAddress", "streetAddress": u["location"], "addressCountry": "SG"}},
         "offers": {
             "@type": "Offer",
             "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
@@ -310,8 +635,8 @@ def unit_ld(u):
     }
 
 
-def video_ld(u):
-    v = u["video"]
+def video_ld(u, lang):
+    v = video(u, lang)
     return {
         "@context": "https://schema.org",
         "@type": "VideoObject",
@@ -327,14 +652,14 @@ def video_ld(u):
     }
 
 
-def video_section(u):
-    v = u.get("video")
-    if not v:
+def video_section(u, lang):
+    if not u.get("video"):
         return ""
+    v = video(u, lang)
     # Click-to-play: nothing loads from YouTube until the visitor presses play.
     return f"""<section class="video">
   <h2>{e(v['heading'])}</h2>
-  <a class="video-play" href="https://www.youtube.com/watch?v={v['id']}" data-id="{v['id']}" aria-label="Play video: {e(v['title'])}">
+  <a class="video-play" href="https://www.youtube.com/watch?v={v['id']}" data-id="{v['id']}" aria-label="{e(T[lang]['play'] + v['title'])}">
     <img src="{v['thumb']}" alt="{e(v['title'])}" loading="lazy" width="1280" height="720">
     <span class="play-icon" aria-hidden="true"></span>
   </a>
@@ -343,119 +668,126 @@ def video_section(u):
 <script>document.querySelectorAll('.video-play').forEach(function(a){{a.addEventListener('click',function(ev){{ev.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.className='video-frame';a.replaceWith(f);}});}});</script>"""
 
 
-def board_rows():
+def board_rows(lang):
     rows = []
     for u in UNITS:
         cls = "row now" if u["now"] else "row"
-        rows.append(f"""<li><a class="{cls}" href="/{u['slug']}/">
-  <span class="r-name">{e(u['short'])}</span>
-  <span class="r-size">{e(u['size'])}</span>
+        rows.append(f"""<li><a class="{cls}" href="{url('/' + u['slug'] + '/', lang)}">
+  <span class="r-name">{e(tx(u, 'short', lang))}</span>
+  <span class="r-size">{e(size(u, lang))}</span>
   <span class="r-rent">{e(money(u))}</span>
-  <span class="r-status">{e(u['status'])}</span>
+  <span class="r-status">{e(tx(u, 'status', lang))}</span>
 </a></li>""")
     return "\n".join(rows)
 
 
-def build_home():
+def build_home(lang):
+    t = T[lang]
     cards = []
     for u in UNITS:
         ph = photos(u)
-        img = (f'<img src="/images/{u["slug"]}/{ph[0]}" alt="{e(u["name"])}" loading="lazy">' if ph
-               else f'<div class="ph" aria-hidden="true"><span>{e(u["kind"])}</span></div>')
+        href = url("/" + u["slug"] + "/", lang)
+        name = tx(u, "name", lang)
+        img = (f'<img src="/images/{u["slug"]}/{ph[0]}" alt="{e(name)}" loading="lazy">' if ph
+               else f'<div class="ph" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span></div>')
+        meta = t["card_meta"].format(size=size(u, lang), money=money(u), status=tx(u, "status", lang))
         cards.append(f"""<article class="unit">
-  <a class="unit-img" href="/{u['slug']}/" tabindex="-1">{img}</a>
+  <a class="unit-img" href="{href}" tabindex="-1">{img}</a>
   <div class="unit-text">
-    <h3><a href="/{u['slug']}/">{e(u['name'])}</a></h3>
-    <p class="unit-meta">{e(u['size'])}, {e(money(u))} a month. {e(u['status'])}.</p>
-    <p>{e(u['summary'])}</p>
-    <p class="unit-links"><a href="/{u['slug']}/">Details and photos</a> <a class="btn btn-wa small" href="{wa_link(u)}">Ask about this unit</a></p>
+    <h3><a href="{href}">{e(name)}</a></h3>
+    <p class="unit-meta">{e(meta)}</p>
+    <p>{e(tx(u, 'summary', lang))}</p>
+    <p class="unit-links"><a href="{href}">{t['card_more']}</a> <a class="btn btn-wa small" href="{wa_link(lang, u)}">{t['card_ask']}</a></p>
   </div>
 </article>""")
+    tagline = "".join(f"<span><b>{a}</b>{e(rest)}</span>" for a, rest in t["tagline"])
+    steps = "\n".join(f"    <li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["steps"])
     body = f"""<section class="hero">
   <div class="hero-text">
-    <h1>Four spaces to lease in Singapore.</h1>
-    <p class="tagline" aria-label="DAC: Direct from the owner. Available to view. Commission-free."><span><b>D</b>irect from the owner</span><span><b>A</b>vailable to view</span><span><b>C</b>ommission-free</span></p>
-    <p class="lede">A shop and an office at Tanjong Pagar Plaza, a B2 warehouse at Enterprise Hub and a ground-floor home at Lakefront Residences.</p>
-    <p><a class="btn btn-wa big" href="{wa_link()}">WhatsApp us</a></p>
+    <h1>{e(t['h1'])}</h1>
+    <p class="tagline" aria-label="{e(t['tagline_label'])}">{tagline}</p>
+    <p class="lede">{e(t['lede'])}</p>
+    <p><a class="btn btn-wa big" href="{wa_link(lang)}">{t['wa_us']}</a></p>
   </div>
-  <div class="board" role="region" aria-label="Units for lease">
-    <p class="board-title">Units for lease</p>
+  <div class="board" role="region" aria-label="{t['board']}">
+    <p class="board-title">{t['board']}</p>
     <ul>
-{board_rows()}
+{board_rows(lang)}
     </ul>
   </div>
 </section>
-<section class="units" aria-label="Details">
+<section class="units" aria-label="{t['details']}">
 {''.join(cards)}
 </section>
 <section class="how">
-  <h2>How leasing works here</h2>
+  <h2>{t['how']}</h2>
   <ol>
-    <li><strong>Message on WhatsApp.</strong> Say which unit you want and what you plan to use it for.</li>
-    <li><strong>View the unit.</strong> We arrange the viewing with you directly.</li>
-    <li><strong>Agree the terms.</strong> Minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease.</li>
-    <li><strong>Sign with the landlord.</strong> The tenancy agreement is signed with the owner of the unit, with no agent in between.</li>
+{steps}
   </ol>
 </section>"""
-    return page("Shops, office, warehouse and home for rent, direct from landlord | DAC Spaces",
-                "Tanjong Pagar Plaza shop and office, Enterprise Hub B2 warehouse and Lakefront Residences 4-bedroom for rent directly from the landlord. No agent fees.",
-                "/", body, ld={"@context": "https://schema.org", "@type": "ItemList", "name": "Spaces for lease, direct from the landlord", "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u)} for i, u in enumerate(UNITS)]})
+    return page(lang, t["home_title"], t["home_desc"], "/", body,
+                ld={"@context": "https://schema.org", "@type": "ItemList", "name": t["list_name"], "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u, lang)} for i, u in enumerate(UNITS)]})
 
 
-def build_unit(u):
+def build_unit(u, lang):
+    t = T[lang]
+    name = tx(u, "name", lang)
     ph = photos(u)
+    alts = PHOTO_ALT[lang].get(u["slug"], {})
     if ph:
         gallery = '<div class="gallery">' + "".join(
-            f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" alt="{e(PHOTO_ALT.get(u["slug"], {}).get(p.rsplit(".", 1)[0], u["name"] + ", photo " + str(i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
+            f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" alt="{e(alts.get(p.rsplit(".", 1)[0], t["photo_n"].format(name=name, n=i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
             for i, p in enumerate(ph)) + "</div>"
     else:
-        gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(u["kind"])}</span><small>Photos coming soon</small></div></div>'
-    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in list(u["facts"]) + LEASE_TERMS)
-    paras = "".join(f"<p>{e(p)}</p>" for p in u["body"])
+        gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span><small>{t["soon"]}</small></div></div>'
+    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in list(tx(u, "facts", lang)) + LEASE_TERMS[lang])
+    paras = "".join(f"<p>{e(p)}</p>" for p in tx(u, "body", lang))
     area = ""
     if u.get("area") == "TP":
-        a = AREA_TP
-        figs = "".join(f'<figure><img src="/images/{a["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="1200" height="1471"><figcaption>{e(c)}</figcaption></figure>' for f, c in a["photos"])
+        a = AREA_TP[lang]
+        figs = "".join(f'<figure><img src="/images/{AREA_TP["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="1200" height="1471"><figcaption>{e(c)}</figcaption></figure>' for f, c in a["photos"])
         area = f'<section class="area"><h2>{e(a["title"])}</h2><p>{e(a["intro"])}</p><div class="area-grid">{figs}</div></section>'
-    others = "".join(f'<li><a href="/{o["slug"]}/">{e(o["name"])}</a>, {e(o["size"])}, {e(money(o))}</li>' for o in UNITS if o is not u)
-    body = f"""<nav class="crumb"><a href="/">All units</a></nav>
+    others = "".join(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{e(tx(o, "name", lang))}</a>{e(t["other_row"].format(size=size(o, lang), money=money(o)))}</li>' for o in UNITS if o is not u)
+    body = f"""<nav class="crumb"><a href="{url('/', lang)}">{t['all_units']}</a></nav>
 <article class="detail">
   <header class="detail-head">
-    <h1>{e(u['name'])}</h1>
-    <p class="detail-sub">{e(u['location'])}</p>
-    <p class="price">{e(money(u))} <span>a month</span></p>
+    <h1>{e(name)}</h1>
+    <p class="detail-sub">{e(tx(u, 'location', lang))}</p>
+    <p class="price">{e(money(u))} <span>{t['month']}</span></p>
   </header>
   {gallery}
   <div class="detail-body">
     <div class="detail-copy">
       {paras}
-      <p class="cta-row"><a class="btn btn-wa big" href="{wa_link(u)}">Ask about this unit on WhatsApp</a> <a class="btn btn-mail" href="{mail_link(u)}">Email {EMAIL}</a></p>
+      <p class="cta-row"><a class="btn btn-wa big" href="{wa_link(lang, u)}">{t['ask_wa']}</a> <a class="btn btn-mail" href="{mail_link(lang, u)}">{t['email'].format(email=EMAIL)}</a></p>
     </div>
     <table class="facts"><tbody>{facts}</tbody></table>
   </div>
 </article>
-{video_section(u)}
+{video_section(u, lang)}
 {area}
-<section class="others"><h2>Other units</h2><ul>{others}</ul></section>"""
+<section class="others"><h2>{t['others']}</h2><ul>{others}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
-    return page(f"{u['seo_title']} | DAC Spaces",
-                f"{u['summary']} {money(u)} a month, leased directly by the landlord with no agent fees.",
-                f"/{u['slug']}/", body, og, ld=[unit_ld(u), video_ld(u)] if u.get("video") else unit_ld(u))
+    ld = [unit_ld(u, lang), video_ld(u, lang)] if u.get("video") else unit_ld(u, lang)
+    return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
+                t["unit_desc"].format(summary=tx(u, "summary", lang), money=money(u)),
+                f"/{u['slug']}/", body, og, ld=ld)
 
 
-def build_privacy():
-    body = """<article class="prose">
-<h1>Privacy</h1>
-<p>This website does not use forms, cookies for tracking or advertising, or user accounts. When you contact us on WhatsApp, by phone or by email, we see your name, number or email address, and what you write. If you play a video on a unit page, it loads from YouTube in privacy-enhanced mode; nothing loads from YouTube until you press play.</p>
-<p>We use these details only to answer your enquiry, arrange viewings and prepare a tenancy. We do not sell or share them for marketing.</p>
-<p>To ask about or delete the details we hold, message us on WhatsApp at {PHONE_DISPLAY} or email {EMAIL}.</p>
+def build_privacy(lang):
+    t = T[lang]
+    paras = "\n".join(f"<p>{e(p)}</p>" for p in t["privacy_body"])
+    body = f"""<article class="prose">
+<h1>{t['privacy']}</h1>
+{paras}
 </article>"""
-    return page("Privacy | DAC Spaces", "How DAC Spaces handles your contact details.", "/privacy/", body)
+    return page(lang, t["privacy_title"], t["privacy_desc"], "/privacy/", body)
 
 
-def build_404():
-    body = """<article class="prose"><h1>This page isn't here</h1><p>The unit may have been leased, or the link has changed. <a href="/">See all units for lease</a>.</p></article>"""
-    return page("Page not found | DAC Spaces", "Page not found.", "/404", body)
+def build_404(lang):
+    t = T[lang]
+    body = f"""<article class="prose"><h1>{t['nf_h1']}</h1><p>{t['nf_body']}</p></article>"""
+    return page(lang, t["nf_title"], t["nf_desc"], "/404", body, alternates=False)
 
 
 def write(rel, text):
@@ -466,19 +798,33 @@ def write(rel, text):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    write("index.html", build_home())
-    for u in UNITS:
-        write(f"{u['slug']}/index.html", build_unit(u))
-        (OUT / "images" / u["slug"]).mkdir(parents=True, exist_ok=True)
-    write("privacy/index.html", build_privacy())
-    write("404.html", build_404())
-    urls = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
-    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          + "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n" for p in urls) + "</urlset>\n")
-    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}.", "", "## Units for lease", ""]
+    for lang in LANGS:
+        d = PREFIX[lang].lstrip("/")
+        d = d + "/" if d else ""
+        write(f"{d}index.html", build_home(lang))
+        for u in UNITS:
+            write(f"{d}{u['slug']}/index.html", build_unit(u, lang))
+            (OUT / "images" / u["slug"]).mkdir(parents=True, exist_ok=True)
+        write(f"{d}privacy/index.html", build_privacy(lang))
+        write(f"{d}404.html", build_404(lang))  # Cloudflare serves the nearest 404.html, so /zh/ gets the Chinese one
+    today = datetime.date.today().isoformat()
+    paths = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
+    entries = []
+    for p in paths:
+        alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{url(p, l)}"/>\n' for l in LANGS)
+        alts += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p}"/>\n'
+        for lang in LANGS:
+            entries.append(f"  <url>\n    <loc>{SITE}{url(p, lang)}</loc>\n    <lastmod>{today}</lastmod>\n{alts}  </url>\n")
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+          + "".join(entries) + "</urlset>\n")
+    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
     for u in UNITS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {money(u)} a month, {u['status'].lower()}. {u['summary']}")
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
+    lines += ["## 中文（简体）", "", f"> 新加坡出租空间，业主直租，免中介费、免佣金。咨询：WhatsApp +{WA}，或发邮件至 {EMAIL}。", ""]
+    for u in UNITS:
+        lines.append(f"- [{tx(u, 'name', 'zh')}]({SITE}/zh/{u['slug']}/)：{size(u, 'zh')}，每月 {money(u)}，{tx(u, 'status', 'zh')}。{tx(u, 'summary', 'zh')}")
+    lines += ["", "- 租金按月计算。商业和工业单位租金不含 GST。面积为约数。", "- 最短租期 1 年。押金为每一年租期押一个月租金。", f"- {BRAND} 不是房地产中介。", ""]
     write("llms.txt", "\n".join(lines))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     # Icons (favicon.ico, favicon-48.png, apple-touch-icon.png) and images/brand/ are static files in site/.
