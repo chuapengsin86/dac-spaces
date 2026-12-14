@@ -20,7 +20,8 @@ img{max-width:100%;display:block}
 .skip:focus{left:1rem}
 
 .top{max-width:var(--max);margin:0 auto;padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.brand{font-weight:750;font-stretch:115%;font-variation-settings:"wdth" 115;text-decoration:none;font-size:1.125rem;letter-spacing:-.01em}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:750;font-stretch:115%;font-variation-settings:"wdth" 115;text-decoration:none;font-size:1.125rem;letter-spacing:-.01em}
+.brand img{width:40px;height:40px;flex:none}
 
 .btn{display:inline-block;text-decoration:none;font-weight:650;border-radius:6px;padding:.6rem 1rem;line-height:1.2}
 .btn-wa{background:var(--wa);color:#fff}
