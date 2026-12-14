@@ -40,6 +40,16 @@ UNITS = [
             "The previous tenant ran a pancake takeaway. Ask about the approved trade for the unit before you plan your fit-out.",
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
+        "video": {
+            "id": "2sbl3O-3VJ4",
+            "title": "Tanjong Pagar Plaza 302 sqft shop for rent: café virtual staging",
+            "heading": "See it as a café",
+            "caption": "The shop as it is today, empty and refurbished, then virtually staged as a café. The staging is for illustration only: the counter, coffee equipment, furniture, signs and menu are not included, and the use must be an HDB-approved trade for the unit.",
+            "description": "A 302 sqft ground-floor shop at Tanjong Pagar Plaza, Singapore, for rent at S$4,113 + GST a month, available now and direct from the owner with no commission. The video shows the empty, refurbished shop, then an AI virtual staging of it as a café. Staging is for illustration only.",
+            "upload_date": "2026-12-14",
+            "duration": "PT10S",
+            "thumb": "/images/videos/tanjong-pagar-plaza-shop-cafe.jpg",
+        },
     },
     {
         "slug": "tanjong-pagar-plaza-office",
