@@ -158,7 +158,7 @@ UNITS = [
         "rent": 7499, "gst": True,
         "status": "Available now", "now": True,
         "location": "48 Toh Guan Road East, #03-152",
-        "summary": "B2 industrial unit with three levels of racking, a mezzanine, a furnished office and a 100A three-phase power supply.",
+        "summary": "B2 industrial unit with three levels of racking, a mezzanine, an air-conditioned office and a 100A three-phase power supply.",
         "facts": [
             ("Type", "B2 industrial unit"),
             ("Floor area", "4,206 sqft, approximate"),
@@ -166,11 +166,12 @@ UNITS = [
             ("Available", "Now"),
             ("Address", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
             ("Power", "100A three-phase supply"),
-            ("Fittings", "Three levels of racking, mezzanine, furnished office"),
+            ("Fittings", "Three levels of racking, mezzanine, air-conditioned office"),
         ],
         "body": [
             "A large B2 unit at Enterprise Hub in Jurong East, set up for storage and light industrial work, with racking already installed on three levels.",
-            "The mezzanine and furnished office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
+            "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
+            "The office photos show it with the current furniture and decor, which are not included.",
         ],
         "seo_title": "Enterprise Hub B2 warehouse for rent, 4,206 sqft, direct landlord",
         "zh": {
@@ -179,7 +180,7 @@ UNITS = [
             "kind": "仓库",
             "status": "现在可租",
             "location": "48 Toh Guan Road East, #03-152",
-            "summary": "B2 工业单位，配有三层货架、夹层、带家具的办公室和 100A 三相电。",
+            "summary": "B2 工业单位，配有三层货架、夹层、有冷气的办公室和 100A 三相电。",
             "facts": [
                 ("类型", "B2 工业单位"),
                 ("面积", "约 4,206 平方尺"),
@@ -187,11 +188,12 @@ UNITS = [
                 ("可租日期", "现在"),
                 ("地址", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
                 ("电力", "100A 三相电"),
-                ("设施", "三层货架、夹层、带家具的办公室"),
+                ("设施", "三层货架、夹层、有冷气的办公室"),
             ],
             "body": [
                 "位于裕廊东（Jurong East）Enterprise Hub 的大面积 B2 单位，适合仓储和轻工业，三层货架已经装好。",
-                "有夹层和带家具的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
+                "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
+                "办公室照片里的家具和摆设是目前的布置，不包括在内。",
             ],
             "seo_title": "Enterprise Hub B2 仓库出租，4,206 平方尺，业主直租",
         },
@@ -308,6 +310,11 @@ PHOTO_ALT = {
         },
         "enterprise-hub-warehouse": {
             "1-racking": "Enterprise Hub B2 warehouse unit with three levels of racking, mesh walkways and stairs",
+            "2-racking-aisles": "Rows of racking on several levels with mesh walkways and a staircase up to the top level",
+            "3-walkway-between-racks": "Mesh walkway running between the racks on the upper level",
+            "5-loading-bay": "Loading area inside the roller shutter, with a door to the stairwell",
+            "6-office": "The air-conditioned office inside the unit, shown with the current furniture and decor (not included)",
+            "7-office-meeting-corner": "Another view of the office with track lighting and wood-look flooring; furniture and decor not included",
         },
         "tanjong-pagar-plaza-office": {
             "1-empty-length": "Tanjong Pagar Plaza office unit, empty, showing its full length with downlights and track lighting",
@@ -340,6 +347,11 @@ PHOTO_ALT = {
         },
         "enterprise-hub-warehouse": {
             "1-racking": "Enterprise Hub B2 仓库单位，三层货架、网格走道和楼梯",
+            "2-racking-aisles": "多层货架排列整齐，有网格走道和通往顶层的楼梯",
+            "3-walkway-between-racks": "上层货架之间的网格走道",
+            "5-loading-bay": "卷帘门内的装卸区，旁边有门通往楼梯间",
+            "6-office": "单位内有冷气的办公室，照片中是目前的家具和摆设（不包括在内）",
+            "7-office-meeting-corner": "办公室另一角，有轨道灯和木纹地板；家具和摆设不包括在内",
         },
         "tanjong-pagar-plaza-office": {
             "1-empty-length": "Tanjong Pagar Plaza 办公单位（空置），可见整体长度、筒灯和轨道灯",
