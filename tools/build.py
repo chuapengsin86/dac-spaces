@@ -530,6 +530,14 @@ def photos(u):
     return sorted(p.name for p in d.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"))
 
 
+def img_size(u, p):
+    try:
+        from PIL import Image
+        return Image.open(OUT / "images" / u["slug"] / p).size
+    except Exception:
+        return (1600, 1200)
+
+
 def orient(u, p):
     try:
         from PIL import Image
@@ -736,7 +744,7 @@ def build_unit(u, lang):
     alts = PHOTO_ALT[lang].get(u["slug"], {})
     if ph:
         gallery = '<div class="gallery">' + "".join(
-            f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" alt="{e(alts.get(p.rsplit(".", 1)[0], t["photo_n"].format(name=name, n=i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
+            f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" width="{img_size(u, p)[0]}" height="{img_size(u, p)[1]}" alt="{e(alts.get(p.rsplit(".", 1)[0], t["photo_n"].format(name=name, n=i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
             for i, p in enumerate(ph)) + "</div>"
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span><small>{t["soon"]}</small></div></div>'
