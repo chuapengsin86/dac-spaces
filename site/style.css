@@ -59,9 +59,14 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
 .row.now .r-status{color:var(--sign)}
 
 /* unit list */
-.units{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
-.unit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2rem;padding:2.25rem 0;border-top:1px solid var(--line);align-items:start}
-.unit-img img,.ph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+/* desktop: two-column card grid, photo on top; phone: one column (see media query) */
+.units{max-width:var(--max);margin:0 auto;padding:2.25rem 1.25rem 1rem;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem 2rem;align-items:stretch}
+.unit{display:flex;flex-direction:column;gap:1.1rem}
+.unit-img{display:block}
+/* height:auto overrides the img height attribute, so the 4:3 crop applies */
+.unit-img img,.ph{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.unit-text{display:flex;flex-direction:column;flex:1}
+.unit-text .unit-links{margin-top:auto;padding-top:.25rem}
 .ph{background:repeating-linear-gradient(135deg,#dde4e0 0 14px,#e6ece8 14px 28px);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--muted);gap:.25rem}
 .ph span{font-weight:700;font-variation-settings:"wdth" 70;font-size:2.2rem;color:#8a9a93}
 .ph small{font-size:.95rem}
@@ -110,7 +115,8 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
 
 @media (max-width:52rem){
   .hero{grid-template-columns:1fr;gap:2rem;padding-top:1.25rem}
-  .unit{grid-template-columns:1fr;gap:1rem}
+  .units{display:block;border-top:0;padding-top:0}
+  .unit{gap:1rem;padding:2.25rem 0;border-top:1px solid var(--line)}
   .detail-body{grid-template-columns:1fr;gap:1.5rem}
   .detail-head{grid-template-columns:1fr}
   .price{grid-column:1;grid-row:auto;text-align:left;margin-top:.5rem}
