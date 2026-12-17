@@ -1,0 +1,50 @@
+{
+ "/": {
+  "date": "2026-12-17",
+  "hash": "abf9a5852e38cfcb6c4de6d0795f90c34ba3916f25a34651f6b7fa518227d0a7"
+ },
+ "/enterprise-hub-warehouse/": {
+  "date": "2026-12-17",
+  "hash": "b5494e364906fcdb42a94c157a704eab590118b6e6ed71177ebeac487bdcf78c"
+ },
+ "/lakefront-residences/": {
+  "date": "2026-12-17",
+  "hash": "d28dfdcfaf80e577ee4cb713801a5bdd92b3c7607856efa1a158e871e9053454"
+ },
+ "/privacy/": {
+  "date": "2026-12-16",
+  "hash": "13897802eceb01550f065f287e1bdcbf460d98b1f63c8243ea68ad1047e8c3bf"
+ },
+ "/tanjong-pagar-plaza-office/": {
+  "date": "2026-12-17",
+  "hash": "0baec70f8fc217e40e2091e3758c283e9e958feaeadb8947fc6d2efba4856fb2"
+ },
+ "/tanjong-pagar-plaza-shop/": {
+  "date": "2026-12-17",
+  "hash": "6d110df68ad2f93438bd6dc5f3c6a70bc4f33fcb6163f5e077839dac40353efe"
+ },
+ "/zh/": {
+  "date": "2026-12-17",
+  "hash": "6202f19d1929fad53c713e299c7963f14e8e03c09c7df075f3059dfc7c630c01"
+ },
+ "/zh/enterprise-hub-warehouse/": {
+  "date": "2026-12-17",
+  "hash": "db0fca653ce5752f8e2248d3091fbdffaae733fea4c85eeb7645d85bd05d77c1"
+ },
+ "/zh/lakefront-residences/": {
+  "date": "2026-12-17",
+  "hash": "7ef54c26cdcfb2896fcafcd3eeac08f2f1da8a72e99fac5a2d3b91c5126496a3"
+ },
+ "/zh/privacy/": {
+  "date": "2026-12-16",
+  "hash": "3801483fa45c56e0ca04269b31526b0d204fc35607eb937b4a7a64adeb27bbd1"
+ },
+ "/zh/tanjong-pagar-plaza-office/": {
+  "date": "2026-12-17",
+  "hash": "40ec0069407061af814745566951092e3a4798fcc9b61beede49898c20ef2e77"
+ },
+ "/zh/tanjong-pagar-plaza-shop/": {
+  "date": "2026-12-17",
+  "hash": "2c4b1f5bbe3135011ff4895b8d659dd7f7d47c69a26fd777b3823a913960e3a5"
+ }
+}
