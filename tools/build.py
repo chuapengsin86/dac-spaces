@@ -10,6 +10,9 @@ LOGO = "/images/brand/dac-logo-800.png"  # yellow circle logo, also the default 
 EMAIL = "enquiry@dac.com.sg"
 NAME = "PS Chua"
 WA = "6587399468"
+# Cloudflare Web Analytics site token (Cloudflare dashboard > Web Analytics > dac.com.sg > Manage site > JS snippet).
+# Leave empty if Cloudflare injects the beacon automatically; set it to add the snippet to every page.
+CF_BEACON_TOKEN = ""
 PHONE_DISPLAY = "8739 9468"
 
 UNITS = [
@@ -420,6 +423,7 @@ T = {
         "others": "Other units",
         "other_row": ", {size}, {money}",
         "unit_desc": "{summary} {money} a month, leased directly by the landlord with no agent fees.",
+        "privacy_stats": "We count visits with Cloudflare Web Analytics, which sets no cookies and does not identify you. It shows us totals such as page views and which pages are read.",
         "privacy_title": "Privacy | DAC Spaces",
         "privacy_desc": "How DAC Spaces handles your contact details.",
         "privacy_body": [
@@ -477,6 +481,7 @@ T = {
         "others": "其他单位",
         "other_row": "，{size}，{money}",
         "unit_desc": "{summary} 每月 {money}，业主直租，免中介费。",
+        "privacy_stats": "我们使用 Cloudflare Web Analytics 统计访问量。它不设置 cookie，也不会识别你的身份，只让我们看到浏览次数、哪些页面被阅读等总数。",
         "privacy_title": "隐私 | DAC Spaces",
         "privacy_desc": "DAC Spaces 如何处理你的联系资料。",
         "privacy_body": [
@@ -568,10 +573,12 @@ def lang_switch(path, lang, alternates):
     return f'<nav class="lang" aria-label="{T[lang]["lang_nav"]}">' + "".join(links) + "</nav>"
 
 
-def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True, index=True):
+def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True, index=True, unit=None):
     """path is the page's path without the language prefix, e.g. "/privacy/".
-    index=False is for pages that must stay out of search (the 404 page): noindex and no canonical."""
+    index=False is for pages that must stay out of search (the 404 page): noindex and no canonical.
+    On a unit page, pass unit so every WhatsApp button pre-fills that unit's name."""
     t = T[lang]
+    wa = wa_link(lang, unit)
     canon = SITE + url(path, lang)
     head_index = f'<link rel="canonical" href="{canon}">' if index else '<meta name="robots" content="noindex">'
     og = f'<meta property="og:image" content="{SITE}{og_image or LOGO}">'
@@ -602,14 +609,14 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {FONT}
 <link rel="stylesheet" href="/style.css">
-</head>
+{beacon()}</head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
 <header class="top">
   <a class="brand" href="{home}"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40">{BRAND}</a>
   <div class="top-actions">
     {lang_switch(path, lang, alternates)}
-    <a class="btn btn-wa" href="{wa_link(lang)}">{t['wa_head']}</a>
+    <a class="btn btn-wa" href="{wa}">{t['wa_head']}</a>
   </div>
 </header>
 <main id="main">
@@ -621,12 +628,20 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
   <p>{foot3}</p>
 </footer>
 <nav class="dock" aria-label="{t['contact']}">
-  <a class="btn btn-wa" href="{wa_link(lang)}">{t['dock_wa']}</a>
+  <a class="btn btn-wa" href="{wa}">{t['dock_wa']}</a>
   <a class="btn btn-call" href="tel:+65{WA[2:]}">{t['dock_call']}</a>
 </nav>
 </body>
 </html>
 """
+
+
+def beacon():
+    """Cloudflare Web Analytics (no cookies). Empty until CF_BEACON_TOKEN is set."""
+    if not CF_BEACON_TOKEN:
+        return ""
+    return ("<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+            f"data-cf-beacon='{{\"token\": \"{CF_BEACON_TOKEN}\"}}'></script>\n")
 
 
 def ld_tag(ld):
@@ -808,12 +823,15 @@ def build_unit(u, lang):
     ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else [])
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
                 t["unit_desc"].format(summary=tx(u, "summary", lang), money=money(u)),
-                f"/{u['slug']}/", body, og, ld=ld)
+                f"/{u['slug']}/", body, og, ld=ld, unit=u)
 
 
 def build_privacy(lang):
     t = T[lang]
-    paras = "\n".join(f"<p>{e(p)}</p>" for p in t["privacy_body"])
+    body_paras = list(t["privacy_body"])
+    if CF_BEACON_TOKEN:
+        body_paras.insert(1, t["privacy_stats"])
+    paras = "\n".join(f"<p>{e(p)}</p>" for p in body_paras)
     body = f"""<article class="prose">
 <h1>{t['privacy']}</h1>
 {paras}
