@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the DAC Spaces site (dac.com.sg) into ../site. Run: python3 tools/build.py"""
-import html, json, os, sys, urllib.parse, datetime
+import html, json, os, sys, urllib.parse, datetime, hashlib
 from pathlib import Path
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "site")
@@ -568,10 +568,12 @@ def lang_switch(path, lang, alternates):
     return f'<nav class="lang" aria-label="{T[lang]["lang_nav"]}">' + "".join(links) + "</nav>"
 
 
-def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True):
-    """path is the page's path without the language prefix, e.g. "/privacy/"."""
+def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True, index=True):
+    """path is the page's path without the language prefix, e.g. "/privacy/".
+    index=False is for pages that must stay out of search (the 404 page): noindex and no canonical."""
     t = T[lang]
     canon = SITE + url(path, lang)
+    head_index = f'<link rel="canonical" href="{canon}">' if index else '<meta name="robots" content="noindex">'
     og = f'<meta property="og:image" content="{SITE}{og_image or LOGO}">'
     alt = ""
     if alternates:
@@ -587,7 +589,7 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True)
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{canon}">
+{head_index}
 {alt}<meta property="og:type" content="website">
 <meta property="og:locale" content="{'zh_CN' if lang == 'zh' else 'en_SG'}">
 <meta property="og:title" content="{e(title)}">
@@ -635,7 +637,8 @@ def ld_tag(ld):
 
 def unit_ld(u, lang):
     name = tx(u, "name", lang)
-    return {
+    ph = photos(u)
+    ld = {
         "@context": "https://schema.org",
         "@type": "RealEstateListing",
         "name": name,
@@ -652,6 +655,20 @@ def unit_ld(u, lang):
             "availability": "https://schema.org/InStock" if u["now"] else "https://schema.org/PreOrder",
             "seller": {"@type": "Organization", "name": BRAND, "logo": SITE + LOGO, "telephone": f"+{WA}", "email": EMAIL},
         },
+    }
+    if ph:
+        ld["image"] = [f"{SITE}/images/{u['slug']}/{p}" for p in ph]
+    return ld
+
+
+def breadcrumb_ld(u, lang):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": T[lang]["all_units"], "item": SITE + url("/", lang)},
+            {"@type": "ListItem", "position": 2, "name": tx(u, "name", lang), "item": SITE + url("/" + u["slug"] + "/", lang)},
+        ],
     }
 
 
@@ -708,7 +725,7 @@ def build_home(lang):
         ph = photos(u)
         href = url("/" + u["slug"] + "/", lang)
         name = tx(u, "name", lang)
-        img = (f'<img src="/images/{u["slug"]}/{ph[0]}" alt="{e(name)}" loading="lazy">' if ph
+        img = (f'<img src="/images/{u["slug"]}/{ph[0]}" alt="{e(name)}" width="{img_size(u, ph[0])[0]}" height="{img_size(u, ph[0])[1]}" loading="lazy">' if ph
                else f'<div class="ph" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span></div>')
         meta = t["card_meta"].format(size=size(u, lang), money=money(u), status=tx(u, "status", lang))
         cards.append(f"""<article class="unit">
@@ -788,7 +805,7 @@ def build_unit(u, lang):
 {area}
 <section class="others"><h2>{t['others']}</h2><ul>{others}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
-    ld = [unit_ld(u, lang), video_ld(u, lang)] if u.get("video") else unit_ld(u, lang)
+    ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else [])
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
                 t["unit_desc"].format(summary=tx(u, "summary", lang), money=money(u)),
                 f"/{u['slug']}/", body, og, ld=ld)
@@ -807,7 +824,7 @@ def build_privacy(lang):
 def build_404(lang):
     t = T[lang]
     body = f"""<article class="prose"><h1>{t['nf_h1']}</h1><p>{t['nf_body']}</p></article>"""
-    return page(lang, t["nf_title"], t["nf_desc"], "/404", body, alternates=False)
+    return page(lang, t["nf_title"], t["nf_desc"], "/404", body, alternates=False, index=False)
 
 
 def write(rel, text):
@@ -827,14 +844,23 @@ def main():
             (OUT / "images" / u["slug"]).mkdir(parents=True, exist_ok=True)
         write(f"{d}privacy/index.html", build_privacy(lang))
         write(f"{d}404.html", build_404(lang))  # Cloudflare serves the nearest 404.html, so /zh/ gets the Chinese one
+    # lastmod changes only when a page's HTML actually changes, so Google can trust it.
+    # tools/lastmod.json keeps each page's content hash and the date it last changed.
     today = datetime.date.today().isoformat()
+    state_file = Path(__file__).resolve().parent / "lastmod.json"
+    state = json.loads(state_file.read_text()) if state_file.exists() else {}
     paths = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
     entries = []
     for p in paths:
         alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{url(p, l)}"/>\n' for l in LANGS)
         alts += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p}"/>\n'
         for lang in LANGS:
-            entries.append(f"  <url>\n    <loc>{SITE}{url(p, lang)}</loc>\n    <lastmod>{today}</lastmod>\n{alts}  </url>\n")
+            loc = url(p, lang)
+            digest = hashlib.sha256((OUT / loc.lstrip("/") / "index.html").read_bytes()).hexdigest()
+            if state.get(loc, {}).get("hash") != digest:
+                state[loc] = {"hash": digest, "date": today}
+            entries.append(f"  <url>\n    <loc>{SITE}{loc}</loc>\n    <lastmod>{state[loc]['date']}</lastmod>\n{alts}  </url>\n")
+    state_file.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "".join(entries) + "</urlset>\n")
     lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
