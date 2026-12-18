@@ -384,7 +384,6 @@ T = {
         "wa_head": f"WhatsApp {PHONE_DISPLAY}",
         "foot1": f"Properties listed are offered directly by their owners. {BRAND} is not a property agency, and no agent fees or commission are charged.",
         "foot2": "Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.",
-        "foot3": "Enquiries: WhatsApp or call {tel}, or email {mail}. {privacy}",
         "privacy": "Privacy",
         "contact": "Contact",
         "dock_wa": "WhatsApp",
@@ -435,6 +434,33 @@ T = {
         "nf_desc": "Page not found.",
         "nf_h1": "This page isn't here",
         "nf_body": "The unit may have been leased, or the link has changed. <a href=\"/\">See all units for lease</a>.",
+        "trust_label": "Why rent here",
+        "trust": [
+            ("No commission", "Tenants pay no agent fees or commission."),
+            ("Owner-listed", "Every unit is listed by its owner, not an agent."),
+            ("Real photos", "Photos are of the actual unit, not stock images."),
+            ("Sign with the landlord", "Your tenancy agreement is with the owner directly."),
+        ],
+        "photos_n": "{n} photos",
+        "per_month": "/ month",
+        "swipe": "{n} photos · swipe to see more →",
+        "from_owner": "Direct from owner",
+        "faq": "Common questions",
+        "faqs": [
+            ("Do I pay any agent fee or commission?", "No. The units are leased directly by their owners, and tenants pay no agent fees or commission."),
+            ("Who signs the tenancy agreement?", "The owner of the unit. There is no agent in between."),
+            ("What are the lease terms?", "The minimum lease is 1 year. The deposit is 1 month's rent for each year of the lease, so a 2-year lease has a 2-month deposit."),
+            ("Is GST included in the rent?", "Commercial and industrial rents are quoted before GST, which is added on top. Residential rent has no GST."),
+            ("How do I arrange a viewing?", f"Message us on WhatsApp at {PHONE_DISPLAY} with the unit you want to see and the times that suit you. Units that are still in use are viewed by appointment."),
+            ("Can I run any business in the shop?", "HDB shop units can only be used for the trades HDB approves for the unit. Ask us about the approved trade before you plan your fit-out."),
+        ],
+        "enq_title": "Ask the owner",
+        "enq_points": ["No agent fees or commission", "Sign directly with the owner", "Minimum lease 1 year"],
+        "enq_call": f"Call {PHONE_DISPLAY}",
+        "enq_mail": "Email us",
+        "foot_tag": "Direct from the owner. Available to view. Commission-free.",
+        "foot_contact": "Contact",
+        "foot_units": "Units",
     },
     "zh": {
         "skip": "跳到正文",
@@ -442,7 +468,6 @@ T = {
         "wa_head": f"WhatsApp {PHONE_DISPLAY}",
         "foot1": f"本网站所列物业均由业主直接出租。{BRAND} 不是房地产中介，不收取任何中介费或佣金。",
         "foot2": "租金按月计算。商业和工业单位租金不含 GST。面积为约数。",
-        "foot3": "咨询：WhatsApp 或致电 {tel}，或发邮件至 {mail}。{privacy}",
         "privacy": "隐私",
         "contact": "联系",
         "dock_wa": "WhatsApp",
@@ -493,12 +518,44 @@ T = {
         "nf_desc": "找不到页面。",
         "nf_h1": "找不到这个页面",
         "nf_body": "单位可能已经租出，或链接已更改。<a href=\"/zh/\">查看全部出租单位</a>。",
+        "trust_label": "为什么在这里租",
+        "trust": [
+            ("免佣金", "租客无需支付任何中介费或佣金。"),
+            ("业主直租", "每个单位都由业主自己放租，不经中介。"),
+            ("实拍照片", "照片都是单位实景，不是图库图片。"),
+            ("与业主签约", "租约直接与业主签订。"),
+        ],
+        "photos_n": "{n} 张照片",
+        "per_month": "/ 月",
+        "swipe": "共 {n} 张照片 · 左右滑动查看 →",
+        "from_owner": "业主直租",
+        "faq": "常见问题",
+        "faqs": [
+            ("需要付中介费或佣金吗？", "不需要。所有单位都由业主直接出租，租客无需支付任何中介费或佣金。"),
+            ("租约和谁签？", "直接和单位业主签，中间没有中介。"),
+            ("租赁条款是什么？", "最短租期 1 年。押金为每一年租期押一个月租金，例如租 2 年押 2 个月。"),
+            ("租金含 GST 吗？", "商业和工业单位的租金不含 GST，GST 另计。住宅租金不收 GST。"),
+            ("怎样预约看房？", f"WhatsApp {PHONE_DISPLAY}，告诉我们想看哪个单位和方便的时间。仍在使用中的单位需要预约看房。"),
+            ("店面可以做任何生意吗？", "HDB 店铺单位只能经营 HDB 批准该单位的行业。规划装修前，请先向我们询问获批准的行业。"),
+        ],
+        "enq_title": "直接询问业主",
+        "enq_points": ["免中介费、免佣金", "直接与业主签约", "最短租期 1 年"],
+        "enq_call": f"致电 {PHONE_DISPLAY}",
+        "enq_mail": "发邮件",
+        "foot_tag": "业主直租 · 可预约看房 · 免佣金",
+        "foot_contact": "联系",
+        "foot_units": "单位",
     },
 }
 
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">'
 
 e = html.escape
+
+# Small inline icons (decorative; the text next to them carries the meaning)
+CHECK = '<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+WA_ICON = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path fill="currentColor" d="M9.2 8.2c.3-.3.7-.3.9 0l.9 1.3c.2.3.2.6 0 .9l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.4c.3-.2.6-.2.9 0l1.3.9c.3.2.3.6 0 .9l-.6.6c-.6.6-1.6.7-2.4.2a9 9 0 0 1-4-4c-.5-.8-.4-1.8.2-2.4z"/></svg>'
+PHONE_ICON = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>'
 
 
 def tx(u, key, lang):
@@ -588,7 +645,7 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
         alt += f'<link rel="alternate" hreflang="x-default" href="{SITE}{path}">\n'
     home = url("/", lang)
     privacy = f'<a href="{url("/privacy/", lang)}">{t["privacy"]}</a>'
-    foot3 = t["foot3"].format(tel=f'<a href="tel:+65{WA[2:]}">{PHONE_DISPLAY}</a>', mail=f'<a href="{mail_link(lang)}">{EMAIL}</a>', privacy=privacy)
+    foot_units = "".join(f'<li><a href="{url("/" + u["slug"] + "/", lang)}">{e(tx(u, "name", lang))}</a></li>' for u in UNITS)
     return f"""<!DOCTYPE html>
 <html lang="{HTML_LANG[lang]}">
 <head>
@@ -612,23 +669,43 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
 {beacon()}</head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
-<header class="top">
-  <a class="brand" href="{home}"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40">{BRAND}</a>
+<div class="topbar"><header class="top">
+  <a class="brand" href="{home}"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40"><span>{BRAND}<small>{t['from_owner']}</small></span></a>
   <div class="top-actions">
     {lang_switch(path, lang, alternates)}
-    <a class="btn btn-wa" href="{wa}">{t['wa_head']}</a>
+    <a class="btn btn-wa" href="{wa}">{WA_ICON}{t['wa_head']}</a>
   </div>
-</header>
+</header></div>
 <main id="main">
 {body}
 </main>
-<footer class="foot">
-  <p>{t['foot1']}</p>
-  <p>{t['foot2']}</p>
-  <p>{foot3}</p>
-</footer>
+<footer class="foot"><div class="foot-in">
+  <div class="foot-cols">
+    <div class="foot-brand">
+      <p class="foot-name"><img src="/images/brand/dac-mark-96.png" alt="" width="36" height="36" loading="lazy">{BRAND}</p>
+      <p>{t['foot_tag']}</p>
+    </div>
+    <div>
+      <p class="foot-h">{t['foot_units']}</p>
+      <ul>{foot_units}</ul>
+    </div>
+    <div>
+      <p class="foot-h">{t['foot_contact']}</p>
+      <ul>
+        <li><a href="{wa_link(lang)}">WhatsApp {PHONE_DISPLAY}</a></li>
+        <li><a href="tel:+65{WA[2:]}">{t['dock_call']}</a></li>
+        <li><a href="{mail_link(lang)}">{EMAIL}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-small">
+    <p>{t['foot1']}</p>
+    <p>{t['foot2']}</p>
+    <p>{privacy}</p>
+  </div>
+</div></footer>
 <nav class="dock" aria-label="{t['contact']}">
-  <a class="btn btn-wa" href="{wa}">{t['dock_wa']}</a>
+  <a class="btn btn-wa" href="{wa}">{WA_ICON}{t['dock_wa']}</a>
   <a class="btn btn-call" href="tel:+65{WA[2:]}">{t['dock_call']}</a>
 </nav>
 </body>
@@ -733,6 +810,11 @@ def board_rows(lang):
     return "\n".join(rows)
 
 
+def badge(u, lang):
+    cls = "badge now" if u["now"] else "badge later"
+    return f'<span class="{cls}">{e(tx(u, "status", lang))}</span>'
+
+
 def build_home(lang):
     t = T[lang]
     cards = []
@@ -742,24 +824,27 @@ def build_home(lang):
         name = tx(u, "name", lang)
         img = (f'<img src="/images/{u["slug"]}/{ph[0]}" alt="{e(name)}" width="{img_size(u, ph[0])[0]}" height="{img_size(u, ph[0])[1]}" loading="lazy">' if ph
                else f'<div class="ph" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span></div>')
-        meta = t["card_meta"].format(size=size(u, lang), money=money(u), status=tx(u, "status", lang))
+        count = f'<span class="count">{t["photos_n"].format(n=len(ph))}</span>' if ph else ""
         cards.append(f"""<article class="unit">
-  <a class="unit-img" href="{href}" tabindex="-1">{img}</a>
+  <a class="unit-img" href="{href}" tabindex="-1">{img}{badge(u, lang)}{count}</a>
   <div class="unit-text">
+    <p class="unit-kind">{e(tx(u, 'kind', lang))} · {e(size(u, lang))}</p>
     <h3><a href="{href}">{e(name)}</a></h3>
-    <p class="unit-meta">{e(meta)}</p>
-    <p>{e(tx(u, 'summary', lang))}</p>
-    <p class="unit-links"><a href="{href}">{t['card_more']}</a> <a class="btn btn-wa small" href="{wa_link(lang, u)}">{t['card_ask']}</a></p>
+    <p class="unit-price"><strong>{e(money(u))}</strong> {t['per_month']}</p>
+    <p class="unit-sum">{e(tx(u, 'summary', lang))}</p>
+    <p class="unit-links"><a class="btn btn-ghost small" href="{href}">{t['card_more']}</a> <a class="btn btn-wa small" href="{wa_link(lang, u)}">{WA_ICON}{t['card_ask']}</a></p>
   </div>
 </article>""")
     tagline = "".join(f"<span><b>{a}</b>{e(rest)}</span>" for a, rest in t["tagline"])
-    steps = "\n".join(f"    <li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["steps"])
+    trust = "".join(f'<li>{CHECK}<div><strong>{e(a)}</strong><span>{e(b)}</span></div></li>' for a, b in t["trust"])
+    steps = "\n".join(f'    <li><span class="step-n" aria-hidden="true">{i + 1}</span><strong>{e(a)}</strong><span>{e(b)}</span></li>' for i, (a, b) in enumerate(t["steps"]))
+    faqs = "\n".join(f"<details><summary>{e(q)}</summary><p>{e(ans)}</p></details>" for q, ans in t["faqs"])
     body = f"""<section class="hero">
   <div class="hero-text">
     <h1>{e(t['h1'])}</h1>
     <p class="tagline" aria-label="{e(t['tagline_label'])}">{tagline}</p>
     <p class="lede">{e(t['lede'])}</p>
-    <p><a class="btn btn-wa big" href="{wa_link(lang)}">{t['wa_us']}</a></p>
+    <p class="cta-row"><a class="btn btn-wa big" href="{wa_link(lang)}">{WA_ICON}{t['wa_us']}</a> <a class="btn btn-ghost big" href="tel:+65{WA[2:]}">{PHONE_ICON}{PHONE_DISPLAY}</a></p>
   </div>
   <div class="board" role="region" aria-label="{t['board']}">
     <p class="board-title">{t['board']}</p>
@@ -768,17 +853,26 @@ def build_home(lang):
     </ul>
   </div>
 </section>
+<section class="trust" aria-label="{e(t['trust_label'])}"><ul>{trust}</ul></section>
 <section class="units" aria-label="{t['details']}">
 {''.join(cards)}
 </section>
 <section class="how">
   <h2>{t['how']}</h2>
-  <ol>
+  <ol class="steps">
 {steps}
   </ol>
+</section>
+<section class="faq">
+  <h2>{t['faq']}</h2>
+  <div class="faq-list">
+{faqs}
+  </div>
 </section>"""
-    return page(lang, t["home_title"], t["home_desc"], "/", body,
-                ld={"@context": "https://schema.org", "@type": "ItemList", "name": t["list_name"], "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u, lang)} for i, u in enumerate(UNITS)]})
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faqs"]]}
+    list_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["list_name"], "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u, lang)} for i, u in enumerate(UNITS)]}
+    return page(lang, t["home_title"], t["home_desc"], "/", body, ld=[list_ld, faq_ld])
 
 
 def build_unit(u, lang):
@@ -790,6 +884,8 @@ def build_unit(u, lang):
         gallery = '<div class="gallery">' + "".join(
             f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" width="{img_size(u, p)[0]}" height="{img_size(u, p)[1]}" alt="{e(alts.get(p.rsplit(".", 1)[0], t["photo_n"].format(name=name, n=i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
             for i, p in enumerate(ph)) + "</div>"
+        if len(ph) > 1:
+            gallery += f'<p class="swipe-hint" aria-hidden="true">{t["swipe"].format(n=len(ph))}</p>'
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span><small>{t["soon"]}</small></div></div>'
     facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in list(tx(u, "facts", lang)) + LEASE_TERMS[lang])
@@ -799,26 +895,40 @@ def build_unit(u, lang):
         a = AREA_TP[lang]
         figs = "".join(f'<figure><img src="/images/{AREA_TP["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="1200" height="1471"><figcaption>{e(c)}</figcaption></figure>' for f, c in a["photos"])
         area = f'<section class="area"><h2>{e(a["title"])}</h2><p>{e(a["intro"])}</p><div class="area-grid">{figs}</div></section>'
-    others = "".join(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{e(tx(o, "name", lang))}</a>{e(t["other_row"].format(size=size(o, lang), money=money(o)))}</li>' for o in UNITS if o is not u)
+    others = []
+    for o in UNITS:
+        if o is u:
+            continue
+        oph = photos(o)
+        oimg = f'<img src="/images/{o["slug"]}/{oph[0]}" alt="" width="{img_size(o, oph[0])[0]}" height="{img_size(o, oph[0])[1]}" loading="lazy">' if oph else '<div class="ph" aria-hidden="true"></div>'
+        others.append(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{oimg}<span class="o-text"><span class="o-name">{e(tx(o, "name", lang))}</span><span class="o-meta">{e(size(o, lang))} · {e(money(o))} {t["per_month"]}</span></span></a></li>')
+    points = "".join(f"<li>{CHECK}{e(x)}</li>" for x in t["enq_points"])
     body = f"""<nav class="crumb"><a href="{url('/', lang)}">{t['all_units']}</a></nav>
 <article class="detail">
   <header class="detail-head">
+    <p class="unit-kind">{e(tx(u, 'kind', lang))} · {e(size(u, lang))}</p>
     <h1>{e(name)}</h1>
     <p class="detail-sub">{e(tx(u, 'location', lang))}</p>
-    <p class="price">{e(money(u))} <span>{t['month']}</span></p>
   </header>
   {gallery}
   <div class="detail-body">
-    <div class="detail-copy">
-      {paras}
-      <p class="cta-row"><a class="btn btn-wa big" href="{wa_link(lang, u)}">{t['ask_wa']}</a> <a class="btn btn-mail" href="{mail_link(lang, u)}">{t['email'].format(email=EMAIL)}</a></p>
+    <aside class="enquire" aria-label="{e(t['enq_title'])}">
+      {badge(u, lang)}
+      <p class="price">{e(money(u))} <span>{t['per_month']}</span></p>
+      <p class="enq-size">{e(size(u, lang))} · {e(tx(u, 'kind', lang))}</p>
+      <a class="btn btn-wa big" href="{wa_link(lang, u)}">{WA_ICON}{t['ask_wa']}</a>
+      <div class="enq-alt"><a class="btn btn-ghost" href="tel:+65{WA[2:]}">{PHONE_ICON}{t['enq_call']}</a> <a class="btn btn-ghost" href="{mail_link(lang, u)}">{t['enq_mail']}</a></div>
+      <ul class="enq-points">{points}</ul>
+    </aside>
+    <div class="detail-main">
+      <div class="detail-copy">{paras}</div>
+      <table class="facts"><tbody>{facts}</tbody></table>
     </div>
-    <table class="facts"><tbody>{facts}</tbody></table>
   </div>
 </article>
 {video_section(u, lang)}
 {area}
-<section class="others"><h2>{t['others']}</h2><ul>{others}</ul></section>"""
+<section class="others"><h2>{t['others']}</h2><ul>{''.join(others)}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else [])
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
