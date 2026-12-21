@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-19",
-  "hash": "8b13875cf9b4c1d746dc93b4ca50fbca44ea60404e3c88699e02bf9aa12f9b6d"
+  "date": "2026-12-21",
+  "hash": "8f3cbe9e98fccdf5a90ff9c2637791165870b9f6b313b83290ae775f53bd8505"
  },
  "/enterprise-hub-warehouse/": {
   "date": "2026-12-19",
@@ -16,16 +16,16 @@
   "hash": "63d447f8eaf1e95f572e8a4ce9089d695c70a74fd5e32c708fd0e3ebf39bb855"
  },
  "/tanjong-pagar-plaza-office/": {
-  "date": "2026-12-19",
-  "hash": "937b39c9a53926d9e4fef4f7dc8da8e6e7a6164c25568aca319f522145b1eaed"
+  "date": "2026-12-21",
+  "hash": "dc41855b3ebb4198eb492b5720c3f7365f4b2220e56ab6f26f826b667af49ead"
  },
  "/tanjong-pagar-plaza-shop/": {
-  "date": "2026-12-19",
-  "hash": "1b497cde10edfa4cdd69d1e13c4d732156a5fe983f4a7a006368430214fc4719"
+  "date": "2026-12-21",
+  "hash": "9969d633d38a8198a753bdd1396531580bb54d3f9088e1d460ab7ac5ffe445e5"
  },
  "/zh/": {
-  "date": "2026-12-19",
-  "hash": "bf20b7dfd6230aef378bc7b0cda6ab3a0c41b7f9f78592127eed1baf3e8b26a4"
+  "date": "2026-12-21",
+  "hash": "4f4da90f7f025127bd9ca8bd2c21b6061ec5f62ae8fbfcb96b9d94571ee5364a"
  },
  "/zh/enterprise-hub-warehouse/": {
   "date": "2026-12-19",
@@ -40,11 +40,11 @@
   "hash": "242f04d52630d23e90262a9327e074daa939dc101f29f928feac000a625f691b"
  },
  "/zh/tanjong-pagar-plaza-office/": {
-  "date": "2026-12-19",
-  "hash": "3d49d93b24946fa9019e1cb30e4a027ebeff5597ae1edef46f174b6d7fdf290b"
+  "date": "2026-12-21",
+  "hash": "85bb570aceafee7a0e5593a1ef296d5e6144fa0ebfb3167191a9b2eb5d771822"
  },
  "/zh/tanjong-pagar-plaza-shop/": {
-  "date": "2026-12-19",
-  "hash": "a2574aed3df5e44b4b08d04be1f65cc5515d1847cf12bba6e5c869330454e664"
+  "date": "2026-12-21",
+  "hash": "8aa7e87723bd693ed5737f923b7ec64eb5ba04e84bf98eea31e344c7e656e908"
  }
 }

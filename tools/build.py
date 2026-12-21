@@ -294,6 +294,36 @@ AREA_TP = {
     },
 }
 
+# Photos of the plaza around the two Tanjong Pagar Plaza units, shown on both unit pages.
+# Faces are blurred where they are clear, and signage that names a company is removed.
+PLAZA_TP = {
+    "folder": "tanjong-pagar-plaza-walkway",
+    "en": {
+        "title": "Inside Tanjong Pagar Plaza",
+        "intro": "The ground-floor walkway around the units, with neighbouring shops, the garden courtyard and the letterbox lobby.",
+        "photos": [
+            ("showroom-walkway-crowd", "Lunchtime crowd on the covered walkway outside the showroom"),
+            ("walkway-to-lobby", "The showroom's glass front on the covered walkway"),
+            ("showroom-frontage", "Neighbouring shops along the ground-floor walkway"),
+            ("garden-walkway", "Shaded walkway beside the garden courtyard"),
+            ("atrium", "Garden courtyard in the middle of the plaza, with shops on two levels"),
+            ("mailbox-lobby", "Letterbox lobby off the walkway"),
+        ],
+    },
+    "zh": {
+        "title": "Tanjong Pagar Plaza 内部",
+        "intro": "单位周围的底层走廊，有邻近的商店、花园中庭和信箱大厅。",
+        "photos": [
+            ("showroom-walkway-crowd", "午餐时间展示厅外有盖走廊上的人流"),
+            ("walkway-to-lobby", "展示厅面向有盖走廊的玻璃门面"),
+            ("showroom-frontage", "底层走廊旁的邻近商店"),
+            ("garden-walkway", "花园中庭旁有遮荫的走廊"),
+            ("atrium", "广场中央的花园中庭，上下两层都有商店"),
+            ("mailbox-lobby", "走廊旁的信箱大厅"),
+        ],
+    },
+}
+
 PHOTO_ALT = {
     "en": {
         "lakefront-residences": {
@@ -329,7 +359,6 @@ PHOTO_ALT = {
             "1-glass-front": "Tanjong Pagar Plaza shop unit with glass sliding frontage onto the walkway",
             "2-rear-room-empty": "Empty rear area of the shop with wood-look flooring and back door",
             "3-inside-lighting": "Inside the shop: white walls, wood-look flooring, track lighting and wall light",
-            "4-wall-light-cabinet": "Feature wall light and wall cabinet inside the shop",
         },
     },
     "zh": {
@@ -366,7 +395,6 @@ PHOTO_ALT = {
             "1-glass-front": "Tanjong Pagar Plaza 店面，玻璃推拉门面向走廊",
             "2-rear-room-empty": "店面后区（空置），木纹地板和后门",
             "3-inside-lighting": "店内：白墙、木纹地板、轨道灯和壁灯",
-            "4-wall-light-cabinet": "店内的装饰壁灯和壁柜",
         },
     },
 }
@@ -610,6 +638,14 @@ def img_size(u, p):
         return Image.open(OUT / "images" / u["slug"] / p).size
     except Exception:
         return (1600, 1200)
+
+
+def plaza_size(f):
+    try:
+        from PIL import Image
+        return Image.open(OUT / "images" / PLAZA_TP["folder"] / f"{f}.jpg").size
+    except Exception:
+        return (1413, 1060)
 
 
 def orient(u, p):
@@ -895,6 +931,10 @@ def build_unit(u, lang):
         a = AREA_TP[lang]
         figs = "".join(f'<figure><img src="/images/{AREA_TP["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="1200" height="1471"><figcaption>{e(c)}</figcaption></figure>' for f, c in a["photos"])
         area = f'<section class="area"><h2>{e(a["title"])}</h2><p>{e(a["intro"])}</p><div class="area-grid">{figs}</div></section>'
+        pz = PLAZA_TP[lang]
+        pfigs = "".join(f'<figure><img src="/images/{PLAZA_TP["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="{w}" height="{h}"><figcaption>{e(c)}</figcaption></figure>'
+                        for f, c in pz["photos"] for w, h in [plaza_size(f)])
+        area = f'<section class="area plaza"><h2>{e(pz["title"])}</h2><p>{e(pz["intro"])}</p><div class="area-grid">{pfigs}</div></section>' + area
     others = []
     for o in UNITS:
         if o is u:
