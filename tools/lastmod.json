@@ -17,11 +17,11 @@
  },
  "/tanjong-pagar-plaza-office/": {
   "date": "2026-12-21",
-  "hash": "91123044af9348218876e0fa0161b138f5d8af57a23e0354c97af11ba3b2b438"
+  "hash": "dc41855b3ebb4198eb492b5720c3f7365f4b2220e56ab6f26f826b667af49ead"
  },
  "/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-21",
-  "hash": "ab77aae9ae72216eee0fef67b1156da5a0db2764ee0d912bb60d8065fbaf9477"
+  "hash": "9969d633d38a8198a753bdd1396531580bb54d3f9088e1d460ab7ac5ffe445e5"
  },
  "/zh/": {
   "date": "2026-12-21",
@@ -41,10 +41,10 @@
  },
  "/zh/tanjong-pagar-plaza-office/": {
   "date": "2026-12-21",
-  "hash": "92aec961033b331cd843539006eece2c09eb1106a46bd13f18a2a14fa5565e97"
+  "hash": "85bb570aceafee7a0e5593a1ef296d5e6144fa0ebfb3167191a9b2eb5d771822"
  },
  "/zh/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-21",
-  "hash": "ea2e5c846022a1c8fd98c1876f88d48a5094c1f7ca7dd66be42f5fb72e4ac2f2"
+  "hash": "8aa7e87723bd693ed5737f923b7ec64eb5ba04e84bf98eea31e344c7e656e908"
  }
 }

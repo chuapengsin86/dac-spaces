@@ -295,13 +295,14 @@ AREA_TP = {
 }
 
 # Photos of the plaza around the two Tanjong Pagar Plaza units, shown on both unit pages.
-# People are blurred and signage that names a company is removed.
+# Faces are blurred where they are clear, and signage that names a company is removed.
 PLAZA_TP = {
     "folder": "tanjong-pagar-plaza-walkway",
     "en": {
         "title": "Inside Tanjong Pagar Plaza",
         "intro": "The ground-floor walkway around the units, with neighbouring shops, the garden courtyard and the letterbox lobby.",
         "photos": [
+            ("showroom-walkway-crowd", "Lunchtime crowd on the covered walkway outside the showroom"),
             ("walkway-to-lobby", "The showroom's glass front on the covered walkway"),
             ("showroom-frontage", "Neighbouring shops along the ground-floor walkway"),
             ("garden-walkway", "Shaded walkway beside the garden courtyard"),
@@ -313,6 +314,7 @@ PLAZA_TP = {
         "title": "Tanjong Pagar Plaza 内部",
         "intro": "单位周围的底层走廊，有邻近的商店、花园中庭和信箱大厅。",
         "photos": [
+            ("showroom-walkway-crowd", "午餐时间展示厅外有盖走廊上的人流"),
             ("walkway-to-lobby", "展示厅面向有盖走廊的玻璃门面"),
             ("showroom-frontage", "底层走廊旁的邻近商店"),
             ("garden-walkway", "花园中庭旁有遮荫的走廊"),
