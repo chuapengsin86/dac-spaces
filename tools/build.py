@@ -157,14 +157,14 @@ UNITS = [
         "name": "Enterprise Hub B2 warehouse",
         "short": "Enterprise Hub, warehouse",
         "kind": "Warehouse",
-        "size": "4,206 sqft",
+        "size": "4,026 sqft",
         "rent": 7499, "gst": True,
         "status": "Available now", "now": True,
         "location": "48 Toh Guan Road East, #03-152",
         "summary": "B2 industrial unit with three levels of racking, a mezzanine, an air-conditioned office and a 100A three-phase power supply.",
         "facts": [
             ("Type", "B2 industrial unit"),
-            ("Floor area", "4,206 sqft, approximate"),
+            ("Floor area", "4,026 sqft, approximate"),
             ("Rent", "S$7,499 + GST a month"),
             ("Available", "Now"),
             ("Address", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
@@ -176,7 +176,7 @@ UNITS = [
             "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
             "The office photos show it with the current furniture and decor, which are not included.",
         ],
-        "seo_title": "Enterprise Hub B2 warehouse for rent, 4,206 sqft, direct landlord",
+        "seo_title": "Enterprise Hub B2 warehouse for rent, 4,026 sqft, direct landlord",
         "zh": {
             "name": "Enterprise Hub B2 仓库",
             "short": "Enterprise Hub，仓库",
@@ -186,7 +186,7 @@ UNITS = [
             "summary": "B2 工业单位，配有三层货架、夹层、有冷气的办公室和 100A 三相电。",
             "facts": [
                 ("类型", "B2 工业单位"),
-                ("面积", "约 4,206 平方尺"),
+                ("面积", "约 4,026 平方尺"),
                 ("租金", "每月 S$7,499 + GST"),
                 ("可租日期", "现在"),
                 ("地址", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
@@ -198,7 +198,7 @@ UNITS = [
                 "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
                 "办公室照片里的家具和摆设是目前的布置，不包括在内。",
             ],
-            "seo_title": "Enterprise Hub B2 仓库出租，4,206 平方尺，业主直租",
+            "seo_title": "Enterprise Hub B2 仓库出租，4,026 平方尺，业主直租",
         },
     },
     {
