@@ -5,7 +5,7 @@
  },
  "/enterprise-hub-warehouse/": {
   "date": "2026-12-24",
-  "hash": "8e0a4b6e04c7498ffe39bd28658ac1e8c99eb88c7f9ecf68218225c8f6ff3014"
+  "hash": "19381b200c5f66ba1930e5cb705d1137f015d83f08a3a2b07a5ce2a358c996fa"
  },
  "/lakefront-residences/": {
   "date": "2026-12-24",
@@ -21,7 +21,7 @@
  },
  "/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-24",
-  "hash": "a4f49d01e2beb3b27ecb13ec13f9f9ceff4df5f2c713c20e6ee8246fda239c23"
+  "hash": "ed6cee29b24ad49b3c1365ef8dce28f65ac68b2399eba6304210227a90c6b3ef"
  },
  "/zh/": {
   "date": "2026-12-24",
@@ -29,7 +29,7 @@
  },
  "/zh/enterprise-hub-warehouse/": {
   "date": "2026-12-24",
-  "hash": "4137ac77cb5b66fd78efc5ace03a1a0c63cb7032615ec8749da981486edfdaa4"
+  "hash": "d5e0963c38533e4f5f88926173efe824d51a79a85148b3376196d08522107789"
  },
  "/zh/lakefront-residences/": {
   "date": "2026-12-24",
@@ -45,6 +45,6 @@
  },
  "/zh/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-24",
-  "hash": "4de2b4c60e95c9d238d3785dea674c6efc313e929148ba5db3619bf8a67c45cd"
+  "hash": "4209a9039c92d447d50121bf4d3d01bf5f9d2b9b7195efbf523ad979558a4f03"
  }
 }
