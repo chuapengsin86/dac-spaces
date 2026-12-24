@@ -18,6 +18,7 @@ PHONE_DISPLAY = "8739 9468"
 UNITS = [
     {
         "slug": "tanjong-pagar-plaza-shop",
+        "map": "Tanjong Pagar Plaza, Singapore",
         "area": "TP",
         "name": "Tanjong Pagar Plaza shopfront",
         "short": "Tanjong Pagar Plaza, shop",
@@ -36,12 +37,12 @@ UNITS = [
             ("Condition", "Refurbished: white walls, wood-look flooring, track lighting"),
             ("Frontage", "Glass sliding front onto the walkway"),
             ("Last use", "Pancake takeaway"),
-            ("Use", "Subject to HDB's approved trade for the unit"),
+            ("Use", "Subject to HDB's approval. See [[HDB's examples of allowable trades]]"),
         ],
         "body": [
             "A half shopfront facing the walkway at Tanjong Pagar Plaza, with the CBD office crowd and the estate's residents passing every day.",
             "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area and back door. It is handed over empty, ready for your own fit-out.",
-            "The previous tenant ran a pancake takeaway. Ask about the approved trade for the unit before you plan your fit-out.",
+            "The previous tenant ran a pancake takeaway. Check your trade against [[HDB's examples of allowable trades]] and message us before you plan your fit-out.",
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
         "zh": {
@@ -60,26 +61,26 @@ UNITS = [
                 ("状况", "已翻新：白墙、木纹地板、轨道灯"),
                 ("门面", "面向走廊的玻璃推拉门"),
                 ("上一用途", "煎饼（pancake）外卖店"),
-                ("用途", "须符合 HDB 批准该单位经营的行业"),
+                ("用途", "须获 HDB 批准。可参考 [[HDB 列出的可经营行业例子]]"),
             ],
             "body": [
                 "Tanjong Pagar Plaza 面向走廊的半间店面，每天都有 CBD 上班族和附近居民经过。",
                 "单位已重新翻新：白墙、木纹地板、轨道灯和玻璃推拉门面，后面还有后区和后门。空铺交付，可按你自己的品牌装修。",
-                "上一位租户经营煎饼（pancake）外卖。规划装修前，请先询问该单位获批准的行业。",
+                "上一位租户经营煎饼（pancake）外卖。规划装修前，请先对照 [[HDB 列出的可经营行业例子]]，再联系我们确认。",
             ],
             "seo_title": "Tanjong Pagar Plaza 店面出租，302 平方尺，业主直租",
             "video": {
                 "title": "Tanjong Pagar Plaza 302 平方尺店面出租：咖啡馆虚拟布置",
-                "heading": "看看做成咖啡馆的样子",
-                "caption": "店面现在的样子（空铺、已翻新），以及用 AI 虚拟布置成咖啡馆的效果。布置仅供参考：柜台、咖啡设备、家具、招牌和菜单都不包括在内，用途须为 HDB 批准该单位经营的行业。",
+                "heading": "看看做成外卖咖啡店的样子",
+                "caption": "店面现在的样子（空铺、已翻新），以及用 AI 虚拟布置成外卖咖啡店的效果。布置仅供参考：柜台、咖啡设备、家具、招牌和菜单都不包括在内，用途须为 HDB 批准该单位经营的行业。",
                 "description": "新加坡 Tanjong Pagar Plaza 底层 302 平方尺店面出租，每月 S$4,113 + GST，现在可租，业主直租，免佣金。视频展示翻新后的空铺，以及用 AI 虚拟布置成咖啡馆的效果。布置仅供参考。",
             },
         },
         "video": {
             "id": "2sbl3O-3VJ4",
             "title": "Tanjong Pagar Plaza 302 sqft shop for rent: café virtual staging",
-            "heading": "See it as a café",
-            "caption": "The shop as it is today, empty and refurbished, then virtually staged as a café. The staging is for illustration only: the counter, coffee equipment, furniture, signs and menu are not included, and the use must be an HDB-approved trade for the unit.",
+            "heading": "See it as a takeaway coffee counter",
+            "caption": "The shop as it is today, empty and refurbished, then virtually staged as a takeaway coffee counter. The staging is for illustration only: the counter, coffee equipment, furniture, signs and menu are not included, and the use must be an HDB-approved trade for the unit.",
             "description": "A 302 sqft ground-floor shop at Tanjong Pagar Plaza, Singapore, for rent at S$4,113 + GST a month, available now and direct from the owner with no commission. The video shows the empty, refurbished shop, then an AI virtual staging of it as a café. Staging is for illustration only.",
             "upload_date": "2026-12-14T15:00:00+08:00",
             "duration": "PT10S",
@@ -88,6 +89,7 @@ UNITS = [
     },
     {
         "slug": "tanjong-pagar-plaza-office",
+        "map": "Tanjong Pagar Plaza, Singapore",
         "area": "TP",
         "name": "Tanjong Pagar Plaza showroom",
         "short": "Tanjong Pagar Plaza, showroom",
@@ -154,6 +156,7 @@ UNITS = [
     },
     {
         "slug": "enterprise-hub-warehouse",
+        "map": "Enterprise Hub, 48 Toh Guan Road East, Singapore",
         "name": "Enterprise Hub B2 warehouse",
         "short": "Enterprise Hub, warehouse",
         "kind": "Warehouse",
@@ -168,11 +171,19 @@ UNITS = [
             ("Rent", "S$7,499 + GST a month"),
             ("Available", "Now"),
             ("Address", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
+            ("Floor level", "Level 3, a low floor in a ramp-up building"),
+            ("Vehicle access", "Ramp-up, with 40-foot container access to the building"),
+            ("Loading", "Roller shutter into the unit"),
+            ("Toilet", "Own toilet"),
+            ("Ceiling height", "About 8 m"),
+            ("Floor loading", "15 kN/m²"),
             ("Power", "100A three-phase supply"),
             ("Fittings", "Three levels of racking, mezzanine, air-conditioned office"),
         ],
         "body": [
-            "A large B2 unit at Enterprise Hub in Jurong East, set up for storage and light industrial work, with racking already installed on three levels.",
+            "Suits online sellers, distributors and importers who store and pick goods in cartons. Three levels of racking, with walkways and stairs between them, are already installed and included in the rent.",
+            "Need an open floor for a workshop or production? Tell us your trade and we can discuss the racking.",
+            "This is a large B2 unit at Enterprise Hub in Jurong East. It is on a low floor of a ramp-up building, so vehicles can drive up.",
             "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
             "The office photos show it with the current furniture and decor, which are not included.",
         ],
@@ -190,11 +201,19 @@ UNITS = [
                 ("租金", "每月 S$7,499 + GST"),
                 ("可租日期", "现在"),
                 ("地址", "48 Toh Guan Road East, #03-152, Enterprise Hub"),
+                ("楼层", "3 楼，低楼层，车辆坡道可上楼"),
+                ("车辆进出", "坡道直上，40 尺货柜车可进入大楼"),
+                ("装卸", "单位设有卷帘门"),
+                ("洗手间", "单位自带洗手间"),
+                ("天花高度", "约 8 米"),
+                ("楼板承重", "15 kN/m²"),
                 ("电力", "100A 三相电"),
                 ("设施", "三层货架、夹层、有冷气的办公室"),
             ],
             "body": [
-                "位于裕廊东（Jurong East）Enterprise Hub 的大面积 B2 单位，适合仓储和轻工业，三层货架已经装好。",
+                "适合网店卖家、分销商和进口商存放和拣取箱装货物。三层货架连走道和楼梯已经装好，包含在租金内。",
+                "需要空旷的场地做车间或生产？告诉我们你的行业，货架可以商量。",
+                "位于裕廊东（Jurong East）Enterprise Hub 的大面积 B2 单位。位于低楼层，车辆可沿坡道直接上楼。",
                 "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
                 "办公室照片里的家具和摆设是目前的布置，不包括在内。",
             ],
@@ -203,11 +222,12 @@ UNITS = [
     },
     {
         "slug": "lakefront-residences",
+        "map": "The Lakefront Residences, Lakeside Drive, Singapore",
         "name": "Lakefront Residences, 4 bedrooms",
         "short": "Lakefront Residences",
         "kind": "Home",
         "size": "1,936 sqft",
-        "rent": 9449, "gst": False,
+        "rent": None, "gst": False,  # None = shown as "Rent on request" everywhere
         "status": "Ask for date", "now": False,
         "location": "Lakefront Residences, Jurong",
         "summary": "Ground-floor 4-bedroom apartment with a large private enclosed space and a shaded cabana. Partly furnished, with curtains, fridge, TV and air-con included.",
@@ -215,7 +235,7 @@ UNITS = [
             ("Type", "Condominium apartment, ground floor"),
             ("Bedrooms", "4"),
             ("Floor area", "1,936 sqft"),
-            ("Rent", "S$9,449 a month (no GST on residential)"),
+            ("Rent", "On request (no GST on residential)"),
             ("Available", "Ask for the date"),
             ("Outdoor space", "Large private enclosed space with a shaded cabana"),
             ("Layout", "Living room opens straight onto the terrace; open kitchen with island"),
@@ -239,7 +259,7 @@ UNITS = [
                 ("类型", "公寓，底楼"),
                 ("卧室", "4"),
                 ("面积", "1,936 平方尺"),
-                ("租金", "每月 S$9,449（住宅不收 GST）"),
+                ("租金", "请询问（住宅不收 GST）"),
                 ("可租日期", "日期请询问"),
                 ("户外空间", "一大片私人围合空间，带遮阳凉亭"),
                 ("格局", "客厅直通露台；开放式厨房带中岛"),
@@ -449,7 +469,9 @@ T = {
         "email": "Email {email}",
         "others": "Other units",
         "other_row": ", {size}, {money}",
-        "unit_desc": "{summary} {money} a month, leased directly by the landlord with no agent fees.",
+        "rent_ask": "Rent on request",
+        "wa_unit_ask": "Hi, I'm interested in {name}, which I saw on dac.com.sg. Is it still available, and what is the rent? I plan to use it for: ",
+        "unit_desc": "{summary} {money}, leased directly by the landlord with no agent fees.",
         "privacy_stats": "We count visits with Cloudflare Web Analytics, which sets no cookies and does not identify you. It shows us totals such as page views and which pages are read.",
         "privacy_title": "Privacy | DAC Spaces",
         "privacy_desc": "How DAC Spaces handles your contact details.",
@@ -465,13 +487,15 @@ T = {
         "trust_label": "Why rent here",
         "trust": [
             ("No commission", "Tenants pay no agent fees or commission."),
-            ("Owner-listed", "Every unit is listed by its owner, not an agent."),
+            ("Owner-direct", "Deal directly with the owner."),
             ("Real photos", "Photos are of the actual unit, not stock images."),
             ("Sign with the landlord", "Your tenancy agreement is with the owner directly."),
         ],
         "photos_n": "{n} photos",
         "per_month": "/ month",
-        "swipe": "{n} photos · swipe to see more →",
+        "swipe": "{n} photos · swipe for more, tap to enlarge",
+        "map": "View map",
+        "lb": {"label": "Photos", "close": "Close", "prev": "Previous photo", "next": "Next photo"},
         "from_owner": "Direct from owner",
         "faq": "Common questions",
         "faqs": [
@@ -480,10 +504,10 @@ T = {
             ("What are the lease terms?", "The minimum lease is 1 year. The deposit is 1 month's rent for each year of the lease, so a 2-year lease has a 2-month deposit."),
             ("Is GST included in the rent?", "Commercial and industrial rents are quoted before GST, which is added on top. Residential rent has no GST."),
             ("How do I arrange a viewing?", f"Message us on WhatsApp at {PHONE_DISPLAY} with the unit you want to see and the times that suit you. Units that are still in use are viewed by appointment."),
-            ("Can I run any business in the shop?", "HDB shop units can only be used for the trades HDB approves for the unit. Ask us about the approved trade before you plan your fit-out."),
+            ("Can I run any business in the shop?", "HDB shop units can only be used for the trades HDB approves for the unit. Check [[HDB's examples of allowable trades]], then message us before you plan your fit-out."),
         ],
         "enq_title": "Ask the owner",
-        "enq_points": ["No agent fees or commission", "Sign directly with the owner", "Minimum lease 1 year"],
+        "enq_points": ["No agent fees or commission", "Sign directly with the owner", "Proof of ownership available on request at viewing", "Minimum lease 1 year"],
         "enq_call": f"Call {PHONE_DISPLAY}",
         "enq_mail": "Email us",
         "foot_tag": "Direct from the owner. Available to view. Commission-free.",
@@ -533,7 +557,9 @@ T = {
         "email": "发邮件至 {email}",
         "others": "其他单位",
         "other_row": "，{size}，{money}",
-        "unit_desc": "{summary} 每月 {money}，业主直租，免中介费。",
+        "rent_ask": "租金请询问",
+        "wa_unit_ask": "你好，我在 dac.com.sg 上看到 {name}，想问还可以租吗？租金是多少？我打算用作：",
+        "unit_desc": "{summary} {money}，业主直租，免中介费。",
         "privacy_stats": "我们使用 Cloudflare Web Analytics 统计访问量。它不设置 cookie，也不会识别你的身份，只让我们看到浏览次数、哪些页面被阅读等总数。",
         "privacy_title": "隐私 | DAC Spaces",
         "privacy_desc": "DAC Spaces 如何处理你的联系资料。",
@@ -549,13 +575,15 @@ T = {
         "trust_label": "为什么在这里租",
         "trust": [
             ("免佣金", "租客无需支付任何中介费或佣金。"),
-            ("业主直租", "每个单位都由业主自己放租，不经中介。"),
+            ("业主直租", "直接与业主洽谈。"),
             ("实拍照片", "照片都是单位实景，不是图库图片。"),
             ("与业主签约", "租约直接与业主签订。"),
         ],
         "photos_n": "{n} 张照片",
         "per_month": "/ 月",
-        "swipe": "共 {n} 张照片 · 左右滑动查看 →",
+        "swipe": "共 {n} 张照片 · 左右滑动，点按放大",
+        "map": "查看地图",
+        "lb": {"label": "照片", "close": "关闭", "prev": "上一张", "next": "下一张"},
         "from_owner": "业主直租",
         "faq": "常见问题",
         "faqs": [
@@ -564,10 +592,10 @@ T = {
             ("租赁条款是什么？", "最短租期 1 年。押金为每一年租期押一个月租金，例如租 2 年押 2 个月。"),
             ("租金含 GST 吗？", "商业和工业单位的租金不含 GST，GST 另计。住宅租金不收 GST。"),
             ("怎样预约看房？", f"WhatsApp {PHONE_DISPLAY}，告诉我们想看哪个单位和方便的时间。仍在使用中的单位需要预约看房。"),
-            ("店面可以做任何生意吗？", "HDB 店铺单位只能经营 HDB 批准该单位的行业。规划装修前，请先向我们询问获批准的行业。"),
+            ("店面可以做任何生意吗？", "HDB 店铺单位只能经营 HDB 批准该单位的行业。规划装修前，请先对照 [[HDB 列出的可经营行业例子]]，再联系我们确认。"),
         ],
         "enq_title": "直接询问业主",
-        "enq_points": ["免中介费、免佣金", "直接与业主签约", "最短租期 1 年"],
+        "enq_points": ["免中介费、免佣金", "直接与业主签约", "看房时可要求出示业权证明", "最短租期 1 年"],
         "enq_call": f"致电 {PHONE_DISPLAY}",
         "enq_mail": "发邮件",
         "foot_tag": "业主直租 · 可预约看房 · 免佣金",
@@ -579,6 +607,17 @@ T = {
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">'
 
 e = html.escape
+
+HDB_TRADES = "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/permissible-trades"
+
+
+def rich(s):
+    """Escape text, turning [[words]] into a link to HDB's allowable trades page."""
+    return e(s).replace("[[", f'<a href="{HDB_TRADES}" target="_blank" rel="noopener">').replace("]]", "</a>")
+
+
+def plain(s):
+    return s.replace("[[", "").replace("]]", "")
 
 # Small inline icons (decorative; the text next to them carries the meaning)
 CHECK = '<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -608,14 +647,28 @@ def url(path, lang):
     return PREFIX[lang] + path
 
 
-def money(u):
+def money(u, lang="en"):
+    if u["rent"] is None:
+        return T[lang]["rent_ask"]
     s = f"S${u['rent']:,}"
     return s + (" + GST" if u["gst"] else "")
 
 
+def per_month(u, lang):
+    """"/ month" after a rent, or nothing when the rent is on request."""
+    return T[lang]["per_month"] if u["rent"] is not None else ""
+
+
+def rent_text(u, lang):
+    """The rent in a sentence: "S$4,113 + GST a month" or "Rent on request"."""
+    if u["rent"] is None:
+        return money(u, lang)
+    return f"{money(u)} a month" if lang == "en" else f"每月 {money(u)}"
+
+
 def wa_link(lang, u=None):
     t = T[lang]
-    msg = t["wa_unit"].format(name=tx(u, "name", lang), money=money(u)) if u else t["wa_gen"]
+    msg = t["wa_unit" if u["rent"] is not None else "wa_unit_ask"].format(name=tx(u, "name", lang), money=money(u)) if u else t["wa_gen"]
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(msg)
 
 
@@ -623,6 +676,11 @@ def mail_link(lang, u=None):
     t = T[lang]
     subj = t["mail_unit"].format(name=tx(u, "name", lang)) if u else t["mail_gen"]
     return f"mailto:{EMAIL}?subject=" + urllib.parse.quote(subj)
+
+
+def map_link(u):
+    """Google Maps search for the building (never the unit number)."""
+    return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(u["map"])
 
 
 def photos(u):
@@ -784,6 +842,8 @@ def unit_ld(u, lang):
             "seller": {"@type": "Organization", "name": BRAND, "logo": SITE + LOGO, "telephone": f"+{WA}", "email": EMAIL},
         },
     }
+    if u["rent"] is None:
+        del ld["offers"]["price"], ld["offers"]["priceCurrency"], ld["offers"]["priceSpecification"]
     if ph:
         ld["image"] = [f"{SITE}/images/{u['slug']}/{p}" for p in ph]
     return ld
@@ -840,7 +900,7 @@ def board_rows(lang):
         rows.append(f"""<li><a class="{cls}" href="{url('/' + u['slug'] + '/', lang)}">
   <span class="r-name">{e(tx(u, 'short', lang))}</span>
   <span class="r-size">{e(size(u, lang))}</span>
-  <span class="r-rent">{e(money(u))}</span>
+  <span class="r-rent">{e(money(u, lang))}</span>
   <span class="r-status">{e(tx(u, 'status', lang))}</span>
 </a></li>""")
     return "\n".join(rows)
@@ -866,7 +926,7 @@ def build_home(lang):
   <div class="unit-text">
     <p class="unit-kind">{e(tx(u, 'kind', lang))} · {e(size(u, lang))}</p>
     <h3><a href="{href}">{e(name)}</a></h3>
-    <p class="unit-price"><strong>{e(money(u))}</strong> {t['per_month']}</p>
+    <p class="unit-price"><strong>{e(money(u, lang))}</strong> {per_month(u, lang)}</p>
     <p class="unit-sum">{e(tx(u, 'summary', lang))}</p>
     <p class="unit-links"><a class="btn btn-ghost small" href="{href}">{t['card_more']}</a> <a class="btn btn-wa small" href="{wa_link(lang, u)}">{WA_ICON}{t['card_ask']}</a></p>
   </div>
@@ -874,7 +934,7 @@ def build_home(lang):
     tagline = "".join(f"<span><b>{a}</b>{e(rest)}</span>" for a, rest in t["tagline"])
     trust = "".join(f'<li>{CHECK}<div><strong>{e(a)}</strong><span>{e(b)}</span></div></li>' for a, b in t["trust"])
     steps = "\n".join(f'    <li><span class="step-n" aria-hidden="true">{i + 1}</span><strong>{e(a)}</strong><span>{e(b)}</span></li>' for i, (a, b) in enumerate(t["steps"]))
-    faqs = "\n".join(f"<details><summary>{e(q)}</summary><p>{e(ans)}</p></details>" for q, ans in t["faqs"])
+    faqs = "\n".join(f"<details><summary>{e(q)}</summary><p>{rich(ans)}</p></details>" for q, ans in t["faqs"])
     body = f"""<section class="hero">
   <div class="hero-text">
     <h1>{e(t['h1'])}</h1>
@@ -906,9 +966,37 @@ def build_home(lang):
   </div>
 </section>"""
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faqs"]]}
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(ans)}} for q, ans in t["faqs"]]}
     list_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["list_name"], "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u, lang)} for i, u in enumerate(UNITS)]}
     return page(lang, t["home_title"], t["home_desc"], "/", body, ld=[list_ld, faq_ld])
+
+
+def lightbox(lang):
+    """Full-screen photo viewer. Without JavaScript the photo links simply open the image."""
+    b = T[lang]["lb"]
+    return f"""<dialog class="lb" aria-label="{b['label']}">
+  <img alt="">
+  <p class="lb-n" aria-live="polite"></p>
+  <button type="button" class="lb-x" aria-label="{b['close']}">&times;</button>
+  <button type="button" class="lb-p" aria-label="{b['prev']}">&lsaquo;</button>
+  <button type="button" class="lb-f" aria-label="{b['next']}">&rsaquo;</button>
+</dialog>
+""" + LIGHTBOX_JS
+
+
+LIGHTBOX_JS = """<script>(function(){
+var d=document.querySelector('.lb'),a=[].slice.call(document.querySelectorAll('.gallery a')),im=d.querySelector('img'),n=d.querySelector('.lb-n'),i=0,x=null;
+if(!d.showModal)return;
+function show(k){i=(k+a.length)%a.length;im.removeAttribute('src');im.src=a[i].href;im.alt=a[i].querySelector('img').alt;n.textContent=(i+1)+' / '+a.length;}
+a.forEach(function(l,k){l.addEventListener('click',function(ev){if(ev.ctrlKey||ev.metaKey||ev.shiftKey)return;ev.preventDefault();show(k);d.showModal();});});
+d.querySelector('.lb-x').onclick=function(){d.close();};
+d.querySelector('.lb-p').onclick=function(){show(i-1);};
+d.querySelector('.lb-f').onclick=function(){show(i+1);};
+d.addEventListener('click',function(ev){if(ev.target===d)d.close();});
+d.addEventListener('keydown',function(ev){if(ev.key==='ArrowLeft')show(i-1);if(ev.key==='ArrowRight')show(i+1);});
+d.addEventListener('touchstart',function(ev){x=ev.touches.length===1?ev.touches[0].clientX:null;},{passive:true});
+d.addEventListener('touchend',function(ev){if(x===null)return;var m=ev.changedTouches[0].clientX-x;x=null;if(Math.abs(m)>50)show(m<0?i+1:i-1);});
+})();</script>"""
 
 
 def build_unit(u, lang):
@@ -918,14 +1006,14 @@ def build_unit(u, lang):
     alts = PHOTO_ALT[lang].get(u["slug"], {})
     if ph:
         gallery = '<div class="gallery">' + "".join(
-            f'<img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" width="{img_size(u, p)[0]}" height="{img_size(u, p)[1]}" alt="{e(alts.get(p.rsplit(".", 1)[0], t["photo_n"].format(name=name, n=i + 1)))}" loading="{"eager" if i == 0 else "lazy"}">'
+            f'<a href="/images/{u["slug"]}/{p}"><img class="{orient(u, p)}" src="/images/{u["slug"]}/{p}" width="{img_size(u, p)[0]}" height="{img_size(u, p)[1]}" alt="{e(alts.get(p.rsplit(".", 1)[0], t["photo_n"].format(name=name, n=i + 1)))}" loading="{"eager" if i == 0 else "lazy"}"></a>'
             for i, p in enumerate(ph)) + "</div>"
         if len(ph) > 1:
             gallery += f'<p class="swipe-hint" aria-hidden="true">{t["swipe"].format(n=len(ph))}</p>'
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span><small>{t["soon"]}</small></div></div>'
-    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in list(tx(u, "facts", lang)) + LEASE_TERMS[lang])
-    paras = "".join(f"<p>{e(p)}</p>" for p in tx(u, "body", lang))
+    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{rich(v)}</td></tr>" for k, v in list(tx(u, "facts", lang)) + LEASE_TERMS[lang])
+    paras = "".join(f"<p>{rich(p)}</p>" for p in tx(u, "body", lang))
     area = ""
     if u.get("area") == "TP":
         a = AREA_TP[lang]
@@ -941,20 +1029,20 @@ def build_unit(u, lang):
             continue
         oph = photos(o)
         oimg = f'<img src="/images/{o["slug"]}/{oph[0]}" alt="" width="{img_size(o, oph[0])[0]}" height="{img_size(o, oph[0])[1]}" loading="lazy">' if oph else '<div class="ph" aria-hidden="true"></div>'
-        others.append(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{oimg}<span class="o-text"><span class="o-name">{e(tx(o, "name", lang))}</span><span class="o-meta">{e(size(o, lang))} · {e(money(o))} {t["per_month"]}</span></span></a></li>')
+        others.append(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{oimg}<span class="o-text"><span class="o-name">{e(tx(o, "name", lang))}</span><span class="o-meta">{e(size(o, lang))} · {e(money(o, lang))} {per_month(o, lang)}</span></span></a></li>')
     points = "".join(f"<li>{CHECK}{e(x)}</li>" for x in t["enq_points"])
     body = f"""<nav class="crumb"><a href="{url('/', lang)}">{t['all_units']}</a></nav>
 <article class="detail">
   <header class="detail-head">
     <p class="unit-kind">{e(tx(u, 'kind', lang))} · {e(size(u, lang))}</p>
     <h1>{e(name)}</h1>
-    <p class="detail-sub">{e(tx(u, 'location', lang))}</p>
+    <p class="detail-sub">{e(tx(u, 'location', lang))} · <a href="{e(map_link(u))}" target="_blank" rel="noopener">{t['map']}</a></p>
   </header>
-  {gallery}
   <div class="detail-body">
+    <div class="detail-photos">{gallery}</div>
     <aside class="enquire" aria-label="{e(t['enq_title'])}">
       {badge(u, lang)}
-      <p class="price">{e(money(u))} <span>{t['per_month']}</span></p>
+      <p class="price">{e(money(u, lang))} <span>{per_month(u, lang)}</span></p>
       <p class="enq-size">{e(size(u, lang))} · {e(tx(u, 'kind', lang))}</p>
       <a class="btn btn-wa big" href="{wa_link(lang, u)}">{WA_ICON}{t['ask_wa']}</a>
       <div class="enq-alt"><a class="btn btn-ghost" href="tel:+65{WA[2:]}">{PHONE_ICON}{t['enq_call']}</a> <a class="btn btn-ghost" href="{mail_link(lang, u)}">{t['enq_mail']}</a></div>
@@ -966,13 +1054,14 @@ def build_unit(u, lang):
     </div>
   </div>
 </article>
+{lightbox(lang) if ph else ""}
 {video_section(u, lang)}
 {area}
 <section class="others"><h2>{t['others']}</h2><ul>{''.join(others)}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else [])
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
-                t["unit_desc"].format(summary=tx(u, "summary", lang), money=money(u)),
+                t["unit_desc"].format(summary=tx(u, "summary", lang), money=rent_text(u, lang)),
                 f"/{u['slug']}/", body, og, ld=ld, unit=u)
 
 
@@ -1033,11 +1122,11 @@ def main():
           + "".join(entries) + "</urlset>\n")
     lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
     for u in UNITS:
-        lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {money(u)} a month, {u['status'].lower()}. {u['summary']}")
+        lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {rent_text(u, 'en') if u['rent'] else 'rent on request'}, {u['status'].lower()}. {u['summary']}")
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
     lines += ["## 中文（简体）", "", f"> 新加坡出租空间，业主直租，免中介费、免佣金。咨询：WhatsApp +{WA}，或发邮件至 {EMAIL}。", ""]
     for u in UNITS:
-        lines.append(f"- [{tx(u, 'name', 'zh')}]({SITE}/zh/{u['slug']}/)：{size(u, 'zh')}，每月 {money(u)}，{tx(u, 'status', 'zh')}。{tx(u, 'summary', 'zh')}")
+        lines.append(f"- [{tx(u, 'name', 'zh')}]({SITE}/zh/{u['slug']}/)：{size(u, 'zh')}，{rent_text(u, 'zh')}，{tx(u, 'status', 'zh')}。{tx(u, 'summary', 'zh')}")
     lines += ["", "- 租金按月计算。商业和工业单位租金不含 GST。面积为约数。", "- 最短租期 1 年。押金为每一年租期押一个月租金。", f"- {BRAND} 不是房地产中介。", ""]
     write("llms.txt", "\n".join(lines))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

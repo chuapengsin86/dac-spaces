@@ -147,14 +147,17 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
 .detail h1{font-size:clamp(2rem,4.5vw,3.25rem);line-height:1.04;font-variation-settings:"wdth" 75;font-weight:780;margin:0 0 .3rem}
 .detail-sub{color:var(--muted);margin:0}
 .gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:.75rem}
-.gallery img{height:clamp(16rem,52vh,28rem);width:auto;max-width:100%;object-fit:contain;border-radius:8px;background:#e6ece8}
+.gallery a{display:block;max-width:100%;border-radius:8px;cursor:zoom-in}
+.gallery img{height:clamp(13rem,36vh,19rem);width:auto;max-width:100%;object-fit:contain;border-radius:8px;background:#e6ece8}
 .swipe-hint{display:none;margin:.5rem 0 0;font-size:.9rem;color:var(--muted);text-align:center}
 .ph.big{width:100%;aspect-ratio:16/7;border-radius:8px}
-.detail-body{display:grid;grid-template-columns:minmax(0,1fr) 22rem;grid-template-areas:"main side";gap:2.5rem;margin-top:2rem;align-items:start}
+.detail-body{display:grid;grid-template-columns:minmax(0,1fr) 22rem;grid-template-areas:"photos side" "main side";grid-template-rows:auto 1fr;gap:2rem 2.5rem;align-items:start}
+.detail-photos{grid-area:photos;min-width:0}
 .detail-main{grid-area:main}
 .detail-copy p{max-width:40rem;margin:0 0 1rem}
 .enquire{grid-area:side;position:sticky;top:5.5rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:1.4rem;display:flex;flex-direction:column;gap:.75rem;align-items:stretch}
 .enquire .badge{align-self:flex-start}
+.price span:empty{display:none}
 .price{margin:.25rem 0 0;font-size:2rem;font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1}
 .price span{font-size:1rem;font-weight:500;color:var(--muted)}
 .enq-size{margin:0;color:var(--muted)}
@@ -227,7 +230,7 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
   .hero{grid-template-columns:1fr;gap:2rem;padding-top:1.5rem}
   .units{grid-template-columns:1fr;gap:1.5rem;padding-top:1.5rem}
   .faq-list{grid-template-columns:1fr}
-  .detail-body{grid-template-columns:1fr;grid-template-areas:"side" "main";gap:1.5rem;margin-top:1.25rem}
+  .detail-body{grid-template-columns:1fr;grid-template-areas:"photos" "side" "main";grid-template-rows:none;gap:1.25rem}
   .enquire{position:static}
   .facts th{width:8.5rem}
   .others ul{grid-template-columns:1fr}
@@ -240,7 +243,8 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
   .dock{display:flex}
   /* phone: swipe through the photos sideways so the price and contact card stay near the top */
   .gallery{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:.5rem;padding:.5rem;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-  .gallery img{height:17rem;width:auto;max-width:none;flex:none;scroll-snap-align:center}
+  .gallery a{flex:none;max-width:none;scroll-snap-align:center}
+  .gallery img{height:17rem;width:auto;max-width:none}
   .swipe-hint{display:block}
   .area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .foot-cols{grid-template-columns:1fr 1fr}
@@ -260,3 +264,15 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
 .plaza .area-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .plaza img{aspect-ratio:4/3}
 @media (max-width:640px){.plaza .area-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* full-screen photo viewer */
+.lb{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(12,18,16,.95);overflow:hidden}
+.lb[open]{display:grid;place-items:center}
+.lb::backdrop{background:rgba(12,18,16,.6)}
+.lb img{max-width:100vw;max-height:100vh;max-height:100dvh;object-fit:contain}
+.lb button{position:absolute;width:3rem;height:3rem;border:0;border-radius:50%;background:rgba(12,18,16,.7);color:#fff;font:500 1.9rem/1 "Archivo",system-ui,sans-serif;cursor:pointer}
+.lb button:hover{background:var(--wa)}
+.lb-x{top:1rem;right:1rem}
+.lb-p{left:1rem;top:calc(50% - 1.5rem)}
+.lb-f{right:1rem;top:calc(50% - 1.5rem)}
+.lb-n{position:absolute;top:1rem;left:1rem;margin:0;padding:.6rem .9rem;border-radius:999px;background:rgba(12,18,16,.7);color:#fff;line-height:1.2;font-variant-numeric:tabular-nums}
