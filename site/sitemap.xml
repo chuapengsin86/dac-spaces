@@ -71,15 +71,85 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/lakefront-residences/"/>
   </url>
   <url>
+    <loc>https://dac.com.sg/blog/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/zh/blog/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/blog/hdb-shop-takeaway-approval/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/hdb-shop-takeaway-approval/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/hdb-shop-takeaway-approval/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/hdb-shop-takeaway-approval/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/zh/blog/hdb-shop-takeaway-approval/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/hdb-shop-takeaway-approval/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/hdb-shop-takeaway-approval/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/hdb-shop-takeaway-approval/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/blog/upfront-cost-renting-shop-warehouse-singapore/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/upfront-cost-renting-shop-warehouse-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/upfront-cost-renting-shop-warehouse-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/upfront-cost-renting-shop-warehouse-singapore/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/zh/blog/upfront-cost-renting-shop-warehouse-singapore/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/upfront-cost-renting-shop-warehouse-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/upfront-cost-renting-shop-warehouse-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/upfront-cost-renting-shop-warehouse-singapore/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/blog/b1-vs-b2-warehouse-checklist/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/b1-vs-b2-warehouse-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/b1-vs-b2-warehouse-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/b1-vs-b2-warehouse-checklist/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/zh/blog/b1-vs-b2-warehouse-checklist/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/b1-vs-b2-warehouse-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/b1-vs-b2-warehouse-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/b1-vs-b2-warehouse-checklist/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/blog/rent-direct-from-owner-singapore/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/rent-direct-from-owner-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/rent-direct-from-owner-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/rent-direct-from-owner-singapore/"/>
+  </url>
+  <url>
+    <loc>https://dac.com.sg/zh/blog/rent-direct-from-owner-singapore/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/blog/rent-direct-from-owner-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/blog/rent-direct-from-owner-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/blog/rent-direct-from-owner-singapore/"/>
+  </url>
+  <url>
     <loc>https://dac.com.sg/privacy/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/privacy/"/>
   </url>
   <url>
     <loc>https://dac.com.sg/zh/privacy/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dac.com.sg/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dac.com.sg/zh/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dac.com.sg/privacy/"/>

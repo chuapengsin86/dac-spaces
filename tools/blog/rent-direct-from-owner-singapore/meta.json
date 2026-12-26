@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-26",
+ "order": 1,
+ "image": "/images/lakefront-residences/01-living-dining.jpg",
+ "units": [
+  "lakefront-residences",
+  "tanjong-pagar-plaza-shop",
+  "enterprise-hub-warehouse"
+ ],
+ "en": {
+  "title": "How to rent directly from an owner in Singapore, safely",
+  "seo_title": "How to rent directly from an owner in Singapore, safely",
+  "desc": "How to check that a landlord really owns the property, what to pay and when, and the warning signs of a rental scam in Singapore.",
+  "image_alt": "Living and dining room at Lakefront Residences opening to a private terrace",
+  "short": "You can rent straight from an owner without an agent. View the unit in person first, check the registered owner through the Singapore Land Authority's INLIS service, make sure the same name is on the tenancy agreement, and pay only that owner by a traceable method. Never pay to secure a viewing.",
+  "faq": [
+   [
+    "Is it legal to rent without a property agent in Singapore?",
+    "Yes. An owner can rent out their own property and you can deal with them directly. Anyone acting as an agent for someone else must be registered with the Council for Estate Agencies (CEA)."
+   ],
+   [
+    "How do I check who owns a private property?",
+    "Search the address in INLIS, the Singapore Land Authority's online service, using Property Ownership Information. There is a small fee."
+   ],
+   [
+    "What is the shortest lease for a condo?",
+    "Three consecutive months. Daily and weekly rentals of private homes are not allowed. Many owners, including us, ask for at least one year."
+   ],
+   [
+    "Should I pay a deposit to reserve a viewing?",
+    "No. CEA's advice is not to make any payment before viewing the property."
+   ]
+  ],
+  "sources": [
+   [
+    "CEA: rental scams",
+    "https://www.cea.gov.sg/consumers/rental-scams/"
+   ],
+   [
+    "CEA: tips on rental transactions (PDF)",
+    "https://www.cea.gov.sg/docs/default-source/default-document-library/tips-on-rental-transactions.pdf"
+   ],
+   [
+    "SLA: finding the owner of a private property",
+    "https://ask.gov.sg/sla/questions/cmbt7ovwe00ats5f6tt0cy2rv"
+   ],
+   [
+    "SLA: land titles search",
+    "https://www.sla.gov.sg/regulatory/property-ownership/land-titles-search/"
+   ],
+   [
+    "URA: renting out private homes",
+    "https://www.ura.gov.sg/guidelines/property-and-business-owners/property/renting-property/"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "在新加坡怎样安全地直接向业主租房",
+  "seo_title": "在新加坡怎样安全地直接向业主租房",
+  "desc": "怎样核实房东真的是业主、什么时候付什么钱，以及新加坡租房骗局的常见迹象。",
+  "image_alt": "Lakefront Residences 的客厅和饭厅，通向私人露台",
+  "short": "可以不经中介，直接向业主租。先亲自看房，再用新加坡土地管理局（SLA）的 INLIS 服务查登记业主，确认租约上是同一个名字，并只用有记录的方式付款给这位业主。绝对不要为了预约看房先付钱。",
+  "faq": [
+   [
+    "在新加坡不经中介租房合法吗？",
+    "合法。业主可以出租自己的房产，你可以直接和业主谈。替别人做中介的人，则必须在房地产代理理事会（CEA）注册。"
+   ],
+   [
+    "怎样查私人房产的业主是谁？",
+    "在 SLA 的网上服务 INLIS 输入地址，查询 Property Ownership Information，需付少许费用。"
+   ],
+   [
+    "公寓最短可以租多久？",
+    "连续三个月。私人住宅不可按日或按周出租。很多业主，包括我们，要求至少租一年。"
+   ],
+   [
+    "看房前要先付订金吗？",
+    "不要。CEA 的建议是看房之前不要付任何款项。"
+   ]
+  ],
+  "sources": [
+   [
+    "CEA：租房骗局（英文）",
+    "https://www.cea.gov.sg/consumers/rental-scams/"
+   ],
+   [
+    "CEA：租赁须知（PDF，英文）",
+    "https://www.cea.gov.sg/docs/default-source/default-document-library/tips-on-rental-transactions.pdf"
+   ],
+   [
+    "SLA：查询私人房产业主（英文）",
+    "https://ask.gov.sg/sla/questions/cmbt7ovwe00ats5f6tt0cy2rv"
+   ],
+   [
+    "SLA：地契查询（英文）",
+    "https://www.sla.gov.sg/regulatory/property-ownership/land-titles-search/"
+   ],
+   [
+    "URA：出租私人住宅（英文）",
+    "https://www.ura.gov.sg/guidelines/property-and-business-owners/property/renting-property/"
+   ]
+  ]
+ }
+}

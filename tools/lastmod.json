@@ -1,50 +1,90 @@
 {
  "/": {
   "date": "2026-12-26",
-  "hash": "1cac0267ec5526283df460a759b7c17338c47d47a05d86585181ccd094a08100"
+  "hash": "73d73fab74bfabe1e0f82c0e57c717db4ecd886c815af6896057fe273f214fdd"
+ },
+ "/blog/": {
+  "date": "2026-12-26",
+  "hash": "47aee590972f184f087ec210ef4ba4997e1bc9ab49d9899231fad8d152545ad6"
+ },
+ "/blog/b1-vs-b2-warehouse-checklist/": {
+  "date": "2026-12-26",
+  "hash": "6ccc53cf7dbfa0651e109c59c3bf7d43bce147b8513202baaccc4d0320ecd7bd"
+ },
+ "/blog/hdb-shop-takeaway-approval/": {
+  "date": "2026-12-26",
+  "hash": "1be4decf892497d252d1e289e6838f130ac564eea965aec509e65f39730f45b1"
+ },
+ "/blog/rent-direct-from-owner-singapore/": {
+  "date": "2026-12-26",
+  "hash": "e77a0d3a4075e87c7daf1d33cbd493e6d394f298fe7c2d47eecaf8bd51021985"
+ },
+ "/blog/upfront-cost-renting-shop-warehouse-singapore/": {
+  "date": "2026-12-26",
+  "hash": "c5e420ede91d47c10679865bef21e1ed13805979fb478e575d4b45356fda1acf"
  },
  "/enterprise-hub-warehouse/": {
   "date": "2026-12-26",
-  "hash": "60c41d1aacc900e18fe1ec27299b32cd0e4d80d374586eadc2a711d5417e31e2"
+  "hash": "5c046d9dd9ecb44f455ffaa4e569aa8f0878d4b93a64421c4ec187bbb3de4b7f"
  },
  "/lakefront-residences/": {
   "date": "2026-12-26",
-  "hash": "4685f3cab89c33c3b37d6a4b76e34c89497d89c49c8acbedb819a181fcae6510"
+  "hash": "8619ad57478e4b49106a05b759a270a6e0f491295201a64885be9a871f19766e"
  },
  "/privacy/": {
-  "date": "2026-12-19",
-  "hash": "63d447f8eaf1e95f572e8a4ce9089d695c70a74fd5e32c708fd0e3ebf39bb855"
+  "date": "2026-12-26",
+  "hash": "934ea9783e85361834c87195566b962fd0913d097ed02f3bcfb0eb449785169f"
  },
  "/tanjong-pagar-plaza-office/": {
   "date": "2026-12-26",
-  "hash": "1d46a0ee5e20f7fe680edc90b8edabafe876295700e69a46d0f6fc4a50080e04"
+  "hash": "17bde4faee8b1014776bf1508f8613fba71a0073fe47a1b365e52aaad4d966f6"
  },
  "/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-26",
-  "hash": "0964060567d7a33191bcbae89aa41940efc1215dbc675a69b84bbee39829e81e"
+  "hash": "7ff5ced4f4f7f34b49c50f0885344fe614aea41a8e383a1cc023d685e6778d88"
  },
  "/zh/": {
   "date": "2026-12-26",
-  "hash": "fe525f01a196967c0c880b67397fb6cdff479286e9dfc676a7e38a7016fcfb48"
+  "hash": "ea5e179b4c9b92e0cee1a242045b9a4970ef55c3a9dc29b9f01c293817a87cac"
+ },
+ "/zh/blog/": {
+  "date": "2026-12-26",
+  "hash": "4e3198d9f23bdc93eeb65772200b4a752f9f3a6ea4e78a3b00d998da0ec0ea7d"
+ },
+ "/zh/blog/b1-vs-b2-warehouse-checklist/": {
+  "date": "2026-12-26",
+  "hash": "27f318d142450d1d63a12b4bda5fdaca847399c2626ce4db13eea42f2fd00bed"
+ },
+ "/zh/blog/hdb-shop-takeaway-approval/": {
+  "date": "2026-12-26",
+  "hash": "6d9fd49ee96fb3cb4586bc3020277a46c5e8a116b0f7bd3af8be5bb0eb676c70"
+ },
+ "/zh/blog/rent-direct-from-owner-singapore/": {
+  "date": "2026-12-26",
+  "hash": "b85232b875ace55b306a8578249c597ee54bc67e7949502960f6c43f5577e7e5"
+ },
+ "/zh/blog/upfront-cost-renting-shop-warehouse-singapore/": {
+  "date": "2026-12-26",
+  "hash": "469296b14281ca081ffb9af57c9d88f7ba9747ba19e08062decf692ca561a179"
  },
  "/zh/enterprise-hub-warehouse/": {
   "date": "2026-12-26",
-  "hash": "400179f136e0458d3c62b08d71c6ff4eaa285cafa5ac70486ad4f46069aca75c"
+  "hash": "82acbe055acfb237c142171886b9a6ad46be5f0999c1e58070cf761df94b1097"
  },
  "/zh/lakefront-residences/": {
   "date": "2026-12-26",
-  "hash": "dc9f27878a7c31c2d45ac007ede331c726ae859feb2cbfd2075a874513bdb1c0"
+  "hash": "f3920db75434099ef9d2028239714a699d94bf0ef8e59ee26cd8acfc20e26cde"
  },
  "/zh/privacy/": {
-  "date": "2026-12-19",
-  "hash": "242f04d52630d23e90262a9327e074daa939dc101f29f928feac000a625f691b"
+  "date": "2026-12-26",
+  "hash": "dab3a96f370f9c6eac0ebe472b0416951fdda904415ab810f208c6de4f4298bf"
  },
  "/zh/tanjong-pagar-plaza-office/": {
   "date": "2026-12-26",
-  "hash": "7b7a043fd4db3f0e873dd1ecbdf85bdc9c3db86136cb6b1703ec9f9c81224c1a"
+  "hash": "34ddde6951c58262aad4e998bbb8267f927eeae6ef78958ce1139348a4b21cf9"
  },
  "/zh/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-26",
-  "hash": "696f6c249dd4dc19b679482abb33a4b460d74e098b974161d4ce5719ef78dd88"
+  "hash": "42ef554f9a1ae7b34d3eb02d527fae61e7d4fdee719d9f10765ae77e453f3843"
  }
 }
