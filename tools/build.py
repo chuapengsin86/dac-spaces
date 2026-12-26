@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the DAC Spaces site (dac.com.sg) into ../site. Run: python3 tools/build.py"""
-import html, json, os, sys, urllib.parse, datetime, hashlib
+import html, json, os, re, sys, urllib.parse, datetime, hashlib
 from pathlib import Path
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "site")
@@ -466,6 +466,23 @@ T = {
         "home_title": "Shop, showroom, warehouse and home for rent, direct from landlord | DAC Spaces",
         "home_desc": "Tanjong Pagar Plaza shop and showroom, Enterprise Hub B2 warehouse and Lakefront Residences 4-bedroom for rent directly from the landlord. No agent fees.",
         "list_name": "Spaces for lease, direct from the landlord",
+        "blog": "Blog",
+        "blog_h1": "Renting guides, from the owner's side",
+        "blog_intro": "Plain answers to the questions tenants ask us about renting shops, warehouses and homes in Singapore, with the official rules linked so you can check them.",
+        "blog_title": "Blog: guides to renting shops, warehouses and homes in Singapore | DAC Spaces",
+        "blog_desc": "Practical guides from a Singapore landlord: HDB shop approvals, B2 warehouse checks, upfront costs and how to rent safely without an agent.",
+        "blog_home": "Renting guides",
+        "blog_all": "See all guides",
+        "blog_related": "Guides for this unit",
+        "blog_more": "More guides",
+        "blog_by": "By DAC Spaces",
+        "blog_date": "Published {date}",
+        "blog_updated": "Updated {date}",
+        "blog_short": "The short answer",
+        "blog_faq": "Common questions",
+        "blog_sources": "Sources",
+        "blog_note": "This is general information, checked on {date}. It is not legal or tax advice, and rules change, so confirm your own case with the agency concerned.",
+        "blog_units": "Units mentioned in this guide",
         "all_units": "All units",
         "photo_n": "{name}, photo {n}",
         "soon": "Photos coming soon",
@@ -554,6 +571,23 @@ T = {
         "home_title": "店面、展示厅、仓库和住宅出租，业主直租 | DAC Spaces",
         "home_desc": "Tanjong Pagar Plaza 店面和展示厅、Enterprise Hub B2 仓库、Lakefront Residences 底楼四房出租，业主直租，免中介费。",
         "list_name": "业主直租的出租空间",
+        "blog": "租赁指南",
+        "blog_h1": "业主写的租赁指南",
+        "blog_intro": "租客常问我们的问题：在新加坡租店面、仓库和住宅要注意什么。答案写得直接，并附上官方规定的链接，方便你自己核对。",
+        "blog_title": "租赁指南：在新加坡租店面、仓库和住宅 | DAC Spaces",
+        "blog_desc": "新加坡业主写的实用指南：HDB 店铺用途审批、B2 仓库看房要点、签约前要准备多少钱，以及不经中介怎样安全租房。",
+        "blog_home": "租赁指南",
+        "blog_all": "查看全部指南",
+        "blog_related": "与这个单位有关的指南",
+        "blog_more": "更多指南",
+        "blog_by": "作者：DAC Spaces",
+        "blog_date": "发布于 {date}",
+        "blog_updated": "更新于 {date}",
+        "blog_short": "简短回答",
+        "blog_faq": "常见问题",
+        "blog_sources": "资料来源",
+        "blog_note": "以上为一般信息，核对日期为 {date}，不构成法律或税务意见。规定可能更改，请向有关机构确认你的具体情况。",
+        "blog_units": "文中提到的单位",
         "all_units": "全部单位",
         "photo_n": "{name}，照片 {n}",
         "soon": "照片即将上传",
@@ -728,7 +762,7 @@ def lang_switch(path, lang, alternates):
     return f'<nav class="lang" aria-label="{T[lang]["lang_nav"]}">' + "".join(links) + "</nav>"
 
 
-def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True, index=True, unit=None):
+def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True, index=True, unit=None, og_type="website"):
     """path is the page's path without the language prefix, e.g. "/privacy/".
     index=False is for pages that must stay out of search (the 404 page): noindex and no canonical.
     On a unit page, pass unit so every WhatsApp button pre-fills that unit's name."""
@@ -752,7 +786,7 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {head_index}
-{alt}<meta property="og:type" content="website">
+{alt}<meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="{'zh_CN' if lang == 'zh' else 'en_SG'}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -770,6 +804,7 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
 <div class="topbar"><header class="top">
   <a class="brand" href="{home}"><img src="/images/brand/dac-mark-96.png" alt="" width="40" height="40"><span>{BRAND}<small>{t['from_owner']}</small></span></a>
   <div class="top-actions">
+    <a class="top-link" href="{url('/blog/', lang)}">{t['blog']}</a>
     {lang_switch(path, lang, alternates)}
     <a class="btn btn-wa" href="{wa}">{WA_ICON}{t['wa_head']}</a>
   </div>
@@ -799,7 +834,7 @@ def page(lang, title, desc, path, body, og_image=None, ld=None, alternates=True,
   <div class="foot-small">
     <p>{t['foot1']}</p>
     <p>{t['foot2']}</p>
-    <p>{privacy}</p>
+    <p><a href="{url('/blog/', lang)}">{t['blog']}</a> · {privacy}</p>
   </div>
 </div></footer>
 <nav class="dock" aria-label="{t['contact']}">
@@ -957,6 +992,7 @@ def build_home(lang):
 <section class="units" aria-label="{t['details']}">
 {''.join(cards)}
 </section>
+{blog_strip(lang, POSTS[:3], t['blog_home'], more=True)}
 <section class="how">
   <h2>{t['how']}</h2>
   <ol class="steps">
@@ -1061,12 +1097,165 @@ def build_unit(u, lang):
 {lightbox(lang) if ph else ""}
 {video_section(u, lang)}
 {area}
+{blog_strip(lang, [p for p in POSTS if u["slug"] in p["units"]][:3], t["blog_related"])}
 <section class="others"><h2>{t['others']}</h2><ul>{''.join(others)}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else [])
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
                 t["unit_desc"].format(summary=tx(u, "summary", lang), money=rent_text(u, lang)),
                 f"/{u['slug']}/", body, og, ld=ld, unit=u)
+
+
+# ---- Blog ----
+# Each article is a folder tools/blog/<slug>/ with meta.json (dates, photo, units, and per language: title, description,
+# short answer, questions, sources) and en.html / zh.html for the body. Bodies may use:
+#   {{rent:<unit-slug>}}   the unit's rent from UNITS, so an article never shows an old rent
+#   {{unit:<unit-slug>}}   a link to the unit's page, with its name
+#   {{costs}}              the upfront cost table, worked out from UNITS
+BLOG = Path(__file__).resolve().parent / "blog"
+GST_RATE = 0.09
+LEASE_DUTY = 0.004  # IRAS lease duty for leases of 4 years or less
+
+
+def load_posts():
+    posts = []
+    for f in BLOG.glob("*/meta.json"):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        p["slug"] = f.parent.name
+        p.setdefault("updated", p["date"])
+        p["body"] = {l: (f.parent / f"{l}.html").read_text(encoding="utf-8") for l in LANGS}
+        posts.append(p)
+    return sorted(posts, key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
+
+
+POSTS = load_posts()
+
+
+def post_path(p):
+    return f"/blog/{p['slug']}/"
+
+
+def nice_date(iso, lang):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.year} 年 {d.month} 月 {d.day} 日" if lang == "zh" else f"{d.day} {d:%B %Y}"
+
+
+def image_size(src):
+    from PIL import Image
+    with Image.open(OUT / src.lstrip("/")) as im:
+        return im.size
+
+
+def upfront(rent, years):
+    """Deposit, first month's rent with GST, and lease duty (rounded down to the dollar, as IRAS does)."""
+    deposit = rent * years
+    first = round(rent * (1 + GST_RATE), 2)
+    duty = int(round(rent * 12 * years * LEASE_DUTY, 2))
+    return deposit, first, duty, deposit + first + duty
+
+
+def costs_table(lang):
+    head = {"en": ["Unit and lease", "Deposit", "First month, with 9% GST", "Stamp duty", "Total"],
+            "zh": ["单位和租期", "押金", "首月租金（含 9% GST）", "印花税", "合计"]}[lang]
+    rows = []
+    for u in UNITS:
+        if u["rent"] is None or not u["gst"]:
+            continue
+        for y in (1, 2):
+            term = f"{y} 年" if lang == "zh" else f"{y} year{'s' if y > 1 else ''}"
+            cells = "".join(f"<td>S${round(v):,}</td>" for v in upfront(u["rent"], y))
+            rows.append(f'<tr><th scope="row">{e(tx(u, "short", lang))}{"，" if lang == "zh" else ", "}{term}</th>{cells}</tr>')
+    return ('<div class="table-wrap" tabindex="0"><table class="wide"><thead><tr>' + "".join(f'<th scope="col">{h}</th>' for h in head)
+            + "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>")
+
+
+def fill(text, lang):
+    """Fill the {{...}} placeholders; an unknown one stops the build."""
+    units = {u["slug"]: u for u in UNITS}
+
+    def sub(m):
+        kind, _, arg = m.group(1).partition(":")
+        if kind == "costs":
+            return costs_table(lang)
+        if kind == "rent":
+            return rent_text(units[arg], lang)
+        if kind == "unit":
+            return f'<a href="{url("/" + arg + "/", lang)}">{e(tx(units[arg], "name", lang))}</a>'
+        raise ValueError(f"unknown placeholder {m.group(0)}")
+    return re.sub(r"\{\{([^}]+)\}\}", sub, text)
+
+
+def post_card(p, lang):
+    m = p[lang]
+    w, h = image_size(p["image"])
+    return (f'<li><a href="{url(post_path(p), lang)}"><img src="{p["image"]}" alt="" width="{w}" height="{h}" loading="lazy">'
+            f'<span class="o-text"><span class="o-name">{e(m["title"])}</span><span class="o-meta">{e(m["desc"])}</span></span></a></li>')
+
+
+def blog_strip(lang, posts, title, more=False):
+    if not posts:
+        return ""
+    link = f'<p class="posts-all"><a href="{url("/blog/", lang)}">{T[lang]["blog_all"]}</a></p>' if more else ""
+    return f'<section class="others posts"><h2>{e(title)}</h2><ul>{"".join(post_card(p, lang) for p in posts)}</ul>{link}</section>'
+
+
+def build_blog_index(lang):
+    t = T[lang]
+    body = f"""<section class="others posts blog-index">
+  <h1>{e(t['blog_h1'])}</h1>
+  <p class="lede">{e(t['blog_intro'])}</p>
+  <ul>{''.join(post_card(p, lang) for p in POSTS)}</ul>
+</section>"""
+    ld = {"@context": "https://schema.org", "@type": "Blog", "name": f"{BRAND} {t['blog']}", "description": t["blog_desc"],
+          "url": SITE + url("/blog/", lang), "inLanguage": HREFLANG[lang],
+          "blogPost": [{"@type": "BlogPosting", "headline": p[lang]["title"], "url": SITE + url(post_path(p), lang), "datePublished": p["date"]} for p in POSTS]}
+    return page(lang, t["blog_title"], t["blog_desc"], "/blog/", body, ld=ld)
+
+
+def build_post(p, lang):
+    t, m = T[lang], p[lang]
+    path = post_path(p)
+    w, h = image_size(p["image"])
+    faq = "".join(f"<h3>{e(q)}</h3><p>{fill(e(a), lang)}</p>" for q, a in m["faq"])
+    sources = "".join(f'<li><a href="{e(link)}" target="_blank" rel="noopener">{e(name)}</a></li>' for name, link in m["sources"])
+    dates = t["blog_date"].format(date=f'<time datetime="{p["date"]}">{nice_date(p["date"], lang)}</time>')
+    if p["updated"] != p["date"]:
+        dates += " · " + t["blog_updated"].format(date=f'<time datetime="{p["updated"]}">{nice_date(p["updated"], lang)}</time>')
+    units = []
+    for u in UNITS:
+        if u["slug"] in p["units"]:
+            ph = photos(u)
+            iw, ih = img_size(u, ph[0])
+            units.append(f'<li><a href="{url("/" + u["slug"] + "/", lang)}"><img src="/images/{u["slug"]}/{ph[0]}" alt="" width="{iw}" height="{ih}" loading="lazy"><span class="o-text"><span class="o-name">{e(tx(u, "name", lang))}</span><span class="o-meta">{e(size(u, lang))} · {e(money(u, lang))} {per_month(u, lang)}</span></span></a></li>')
+    others = [o for o in POSTS if o is not p][:3]
+    body = f"""<nav class="crumb"><a href="{url('/blog/', lang)}">{t['blog']}</a></nav>
+<article class="prose post">
+  <h1>{e(m['title'])}</h1>
+  <p class="post-meta">{t['blog_by']} · {dates}</p>
+  <img class="post-img" src="{p['image']}" alt="{e(m['image_alt'])}" width="{w}" height="{h}">
+  <div class="post-short"><h2>{t['blog_short']}</h2><p>{fill(e(m['short']), lang)}</p></div>
+{fill(p['body'][lang], lang)}
+  <h2>{t['blog_faq']}</h2>
+  {faq}
+  <h2>{t['blog_sources']}</h2>
+  <ul class="post-sources">{sources}</ul>
+  <p class="post-note">{t['blog_note'].format(date=nice_date(p['updated'], lang))}</p>
+  <p class="cta-row"><a class="btn btn-wa big" href="{wa_link(lang)}">{WA_ICON}{t['wa_us']}</a></p>
+</article>
+<section class="others"><h2>{t['blog_units']}</h2><ul>{''.join(units)}</ul></section>
+{blog_strip(lang, others, t['blog_more'])}"""
+    org = {"@type": "Organization", "name": BRAND, "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + LOGO}}
+    canon = SITE + url(path, lang)
+    ld = [
+        {"@context": "https://schema.org", "@type": "BlogPosting", "headline": m["title"], "description": m["desc"], "image": SITE + p["image"],
+         "datePublished": p["date"], "dateModified": p["updated"], "author": org, "publisher": org, "mainEntityOfPage": canon,
+         "inLanguage": HREFLANG[lang], "citation": [link for _, link in m["sources"]]},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": t["all_units"], "item": SITE + url("/", lang)},
+            {"@type": "ListItem", "position": 2, "name": t["blog"], "item": SITE + url("/blog/", lang)},
+            {"@type": "ListItem", "position": 3, "name": m["title"], "item": canon}]},
+    ]
+    return page(lang, f"{m['seo_title']} | {BRAND}", m["desc"], path, body, p["image"], ld=ld, og_type="article")
 
 
 def build_privacy(lang):
@@ -1103,6 +1292,9 @@ def main():
         for u in UNITS:
             write(f"{d}{u['slug']}/index.html", build_unit(u, lang))
             (OUT / "images" / u["slug"]).mkdir(parents=True, exist_ok=True)
+        write(f"{d}blog/index.html", build_blog_index(lang))
+        for p in POSTS:
+            write(f"{d}blog/{p['slug']}/index.html", build_post(p, lang))
         write(f"{d}privacy/index.html", build_privacy(lang))
         write(f"{d}404.html", build_404(lang))  # Cloudflare serves the nearest 404.html, so /zh/ gets the Chinese one
     # lastmod changes only when a page's HTML actually changes, so Google can trust it.
@@ -1110,7 +1302,7 @@ def main():
     today = datetime.date.today().isoformat()
     state_file = Path(__file__).resolve().parent / "lastmod.json"
     state = json.loads(state_file.read_text()) if state_file.exists() else {}
-    paths = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/privacy/"]
+    paths = ["/"] + [f"/{u['slug']}/" for u in UNITS] + ["/blog/"] + [post_path(p) for p in POSTS] + ["/privacy/"]
     entries = []
     for p in paths:
         alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{url(p, l)}"/>\n' for l in LANGS)
@@ -1127,10 +1319,12 @@ def main():
     lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
     for u in UNITS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {rent_text(u, 'en') if u['rent'] else 'rent on request'}, {u['status'].lower()}. {u['summary']}")
+    lines += ["", "## Renting guides", ""] + [f"- [{p['en']['title']}]({SITE}{post_path(p)}): {p['en']['desc']}" for p in POSTS]
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
     lines += ["## 中文（简体）", "", f"> 新加坡出租空间，业主直租，免中介费、免佣金。咨询：WhatsApp +{WA}，或发邮件至 {EMAIL}。", ""]
     for u in UNITS:
         lines.append(f"- [{tx(u, 'name', 'zh')}]({SITE}/zh/{u['slug']}/)：{size(u, 'zh')}，{rent_text(u, 'zh')}，{tx(u, 'status', 'zh')}。{tx(u, 'summary', 'zh')}")
+    lines += [""] + [f"- [{p['zh']['title']}]({SITE}/zh{post_path(p)})：{p['zh']['desc']}" for p in POSTS]
     lines += ["", "- 租金按月计算。商业和工业单位租金不含 GST。面积为约数。", "- 最短租期 1 年。押金为每一年租期押一个月租金。", f"- {BRAND} 不是房地产中介。", ""]
     write("llms.txt", "\n".join(lines))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-26",
+ "order": 3,
+ "image": "/images/tanjong-pagar-plaza-walkway/showroom-walkway-crowd.jpg",
+ "units": [
+  "tanjong-pagar-plaza-shop",
+  "tanjong-pagar-plaza-office",
+  "enterprise-hub-warehouse"
+ ],
+ "en": {
+  "title": "How much cash do you need to rent a shop or warehouse in Singapore?",
+  "seo_title": "Upfront cost of renting a shop or warehouse in Singapore",
+  "desc": "Deposit, first month's rent, 9% GST and stamp duty, worked out on real units with real asking rents, plus the costs tenants often miss.",
+  "image_alt": "Lunchtime crowd on the covered walkway outside shops at Tanjong Pagar Plaza",
+  "short": "For a one-year lease with a one-month deposit, budget a little over two months' rent to get the keys: the deposit, the first month's rent plus 9% GST, and stamp duty of 0.4% of the total rent. Each extra month of deposit adds another month's rent. Fit-out, utilities and licences come on top.",
+  "faq": [
+   [
+    "Who pays stamp duty on a lease, the landlord or the tenant?",
+    "The tenant, unless the tenancy agreement says otherwise."
+   ],
+   [
+    "Do I pay GST on commercial rent?",
+    "Yes, if the landlord is GST-registered. The rate is 9%. GST is not charged on the rent of a home."
+   ],
+   [
+    "Is stamp duty worked out on the rent with GST?",
+    "No. GST is left out. The duty is 0.4% of the total rent for leases of four years or less."
+   ],
+   [
+    "When must the stamp duty be paid?",
+    "Within 14 days of signing if the agreement is signed in Singapore. Late payment brings a penalty."
+   ]
+  ],
+  "sources": [
+   [
+    "IRAS: renting a property (stamp duty)",
+    "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property"
+   ],
+   [
+    "IRAS: how lease duty is worked out",
+    "https://ask.gov.sg/iras/questions/cln4esmvl004c5v0xi836zhy0"
+   ],
+   [
+    "IRAS: current GST rate",
+    "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates"
+   ],
+   [
+    "99.co: stamp duty on tenancy agreements",
+    "https://www.99.co/singapore/insider/stamp-duty-tenancy-agreements/"
+   ],
+   [
+    "SFA: food shop licence",
+    "https://www.sfa.gov.sg/food-retail/licensing-permits/food-shop-licence"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "在新加坡租店面或仓库，签约时要准备多少钱？",
+  "seo_title": "新加坡租店面或仓库的前期费用",
+  "desc": "押金、首月租金、9% GST 和印花税怎么算？用真实单位和真实租金算给你看，并列出租客常漏掉的费用。",
+  "image_alt": "午餐时间 Tanjong Pagar Plaza 有盖走廊上的人流",
+  "short": "租约一年、押金一个月的话，拿钥匙前大约要准备两个多月的租金：押金、首月租金加 9% GST，以及总租金 0.4% 的印花税。押金每多一个月，就多准备一个月租金。装修、水电和执照费另计。",
+  "faq": [
+   [
+    "租约的印花税由谁付？",
+    "由租客付，除非租约另有规定。"
+   ],
+   [
+    "商业租金要付 GST 吗？",
+    "业主有注册 GST 就要付，税率 9%。住宅租金不收 GST。"
+   ],
+   [
+    "印花税是按含 GST 的租金算吗？",
+    "不是，GST 不计入。四年或以下的租约，印花税是总租金的 0.4%。"
+   ],
+   [
+    "印花税什么时候要付？",
+    "在新加坡签约的话，签约后 14 天内。逾期会有罚款。"
+   ]
+  ],
+  "sources": [
+   [
+    "IRAS：租赁房产的印花税（英文）",
+    "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property"
+   ],
+   [
+    "IRAS：租约印花税怎样计算（英文）",
+    "https://ask.gov.sg/iras/questions/cln4esmvl004c5v0xi836zhy0"
+   ],
+   [
+    "IRAS：现行 GST 税率（英文）",
+    "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates"
+   ],
+   [
+    "99.co：租约印花税说明（英文）",
+    "https://www.99.co/singapore/insider/stamp-duty-tenancy-agreements/"
+   ],
+   [
+    "SFA：食品店执照（英文）",
+    "https://www.sfa.gov.sg/food-retail/licensing-permits/food-shop-licence"
+   ]
+  ]
+ }
+}

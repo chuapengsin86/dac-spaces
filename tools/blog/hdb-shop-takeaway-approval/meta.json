@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-26",
+ "order": 4,
+ "image": "/images/tanjong-pagar-plaza-shop/1-glass-front.jpg",
+ "units": [
+  "tanjong-pagar-plaza-shop"
+ ],
+ "en": {
+  "title": "Can you run a takeaway from an HDB shop?",
+  "seo_title": "Can you run a takeaway from an HDB shop? Approval rules",
+  "desc": "What HDB allows for takeaway food in its shops, what it does not, the documents to prepare, and how to avoid paying rent before you are approved.",
+  "image_alt": "Empty HDB shop unit at Tanjong Pagar Plaza with a glass sliding front onto the walkway",
+  "short": "Often yes, if the cooking is light. HDB's conditions for takeaway food are no dining in, queues kept inside the shop, and no industrial cooking or food preparation that needs an exhaust duct. Approval is given to a particular operator and menu, so get it before you sign the lease, then apply for a Singapore Food Agency (SFA) food shop licence.",
+  "faq": [
+   [
+    "Is a new takeaway approved automatically if the last tenant sold food?",
+    "No. Treat it as a fresh request. HDB looks at the operator, the menu and the layout, so an earlier approval does not carry over to you."
+   ],
+   [
+    "Can customers sit down and eat?",
+    "Not under a takeaway use. Seating makes it a café or restaurant, which HDB assesses under different conditions."
+   ],
+   [
+    "How long does it take to open?",
+    "Allow about a month for HDB, sometimes longer. SFA reviews a complete licence application within 7 working days, and then you still have fit-out and an inspection."
+   ],
+   [
+    "How much is the food shop licence?",
+    "SFA lists the food shop licence at S$195 for one year."
+   ]
+  ],
+  "sources": [
+   [
+    "HDB: supporting documents and conditions for change of use or trade (PDF)",
+    "https://www.hdb.gov.sg/-/media/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/application-process/COU-supporting-documentsv1.pdf"
+   ],
+   [
+    "HDB: change of use",
+    "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use"
+   ],
+   [
+    "HDB: renovation guide for shop tenants and owners (PDF)",
+    "https://www.hdb.gov.sg/-/media/shops-and-offices/managing-an-hdb-shop-or-office/renovation/Renovation-Guide-for-shop-tenant-and-owner-Dec-2025R2.pdf"
+   ],
+   [
+    "SFA: food shop licence",
+    "https://www.sfa.gov.sg/food-retail/licensing-permits/food-shop-licence"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "HDB 店铺可以做外卖餐饮吗？",
+  "seo_title": "HDB 店铺可以做外卖餐饮吗？审批要求说明",
+  "desc": "HDB 对店铺经营外卖食品的要求、不允许的做法、需要准备的文件，以及怎样避免还没获批就开始付租金。",
+  "image_alt": "Tanjong Pagar Plaza 空置的 HDB 店铺，玻璃推拉门面向走廊",
+  "short": "只做简单加工的话，通常可以申请。HDB 对外卖食品的条件是：不设堂食、排队的顾客必须留在店内、不可进行工业式烹煮或需要排烟管道的食物制作。批准只针对特定的经营者和菜单，所以应先获批再签约，之后再向新加坡食品局（SFA）申请食品店执照。",
+  "faq": [
+   [
+    "上一位租户卖过食品，我是不是自动获批？",
+    "不是。请当作新的申请。HDB 会看经营者、菜单和店面布局，之前的批准不会转给你。"
+   ],
+   [
+    "顾客可以坐下来吃吗？",
+    "外卖用途不可以。设座位就属于咖啡馆或餐馆，HDB 有另一套条件。"
+   ],
+   [
+    "多久才能开业？",
+    "HDB 审批请预留大约一个月，有时更久。SFA 在收到完整申请后 7 个工作日内审核，之后还有装修和检查。"
+   ],
+   [
+    "食品店执照要多少钱？",
+    "SFA 列出的食品店执照费是每年 S$195。"
+   ]
+  ],
+  "sources": [
+   [
+    "HDB：更改用途或行业的所需文件与条件（PDF，英文）",
+    "https://www.hdb.gov.sg/-/media/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/application-process/COU-supporting-documentsv1.pdf"
+   ],
+   [
+    "HDB：更改用途（英文）",
+    "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use"
+   ],
+   [
+    "HDB：店铺装修指南（PDF，英文）",
+    "https://www.hdb.gov.sg/-/media/shops-and-offices/managing-an-hdb-shop-or-office/renovation/Renovation-Guide-for-shop-tenant-and-owner-Dec-2025R2.pdf"
+   ],
+   [
+    "SFA：食品店执照（英文）",
+    "https://www.sfa.gov.sg/food-retail/licensing-permits/food-shop-licence"
+   ]
+  ]
+ }
+}

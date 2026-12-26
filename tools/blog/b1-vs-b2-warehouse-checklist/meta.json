@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-26",
+ "order": 2,
+ "image": "/images/enterprise-hub-warehouse/2-racking-aisles.jpg",
+ "units": [
+  "enterprise-hub-warehouse"
+ ],
+ "en": {
+  "title": "B1 or B2? What to check before you rent a warehouse in Singapore",
+  "seo_title": "B1 vs B2 warehouse in Singapore: what to check before renting",
+  "desc": "The difference between B1 and B2 industrial space, the 60/40 rule, and the eight things to measure or ask at a warehouse viewing.",
+  "image_alt": "Rows of racking on several levels with mesh walkways inside a B2 warehouse unit at Enterprise Hub",
+  "short": "B1 is for clean, light industry. B2 also takes general and heavier industry. In both, at least 60% of the space must be used for industrial purposes, and offices and other supporting uses can take up to 40%. For storage, the zoning is usually the easy part: check vehicle access, ceiling height, floor loading and power before you compare rents.",
+  "faq": [
+   [
+    "Can I open a shop to the public in a B2 unit?",
+    "Not as an ordinary retail shop. The Urban Redevelopment Authority (URA) treats an ancillary display area as closed to the public, with no sales on site. A showroom needs its own approval."
+   ],
+   [
+    "Can I use a B2 unit only as an office?",
+    "No. Office space is a supporting use and cannot take more than 40% of the unit."
+   ],
+   [
+    "What does a floor loading of 15 kN/m² mean?",
+    "Roughly 1.5 tonnes spread evenly over each square metre. Racking puts its weight on small feet, so ask an engineer before storing heavy goods up high."
+   ],
+   [
+    "Do rents for warehouses include GST?",
+    "Often not. Check each listing, because GST adds 9%."
+   ]
+  ],
+  "sources": [
+   [
+    "URA: B2 allowable uses",
+    "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b2/allowable-uses/"
+   ],
+   [
+    "URA: B2 use quantum (the 60/40 rule)",
+    "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b2/use-quantum/"
+   ],
+   [
+    "URA: B1 allowable uses",
+    "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b1/allowable-uses/"
+   ],
+   [
+    "CapitaLand: B1 and B2 zoning explained",
+    "https://www.capitaland.com/sg/en/lease/businesspark-industrial-logistics/workspace-content-studio/b1-vs-b2-industrial-zoning-explained.html"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "B1 还是 B2？在新加坡租仓库前要检查什么",
+  "seo_title": "新加坡 B1 与 B2 仓库的分别，租前检查清单",
+  "desc": "B1 和 B2 工业空间有什么分别、什么是 60/40 规定，以及看仓库时要量、要问的八件事。",
+  "image_alt": "Enterprise Hub B2 仓库内的多层货架和网格走道",
+  "short": "B1 适合清洁的轻工业，B2 还可以做一般和较重的工业。两者都要求至少 60% 的面积作工业用途，办公室等附属用途最多 40%。如果是存货，分区通常不是难题；比租金之前，先看车辆进出、天花高度、楼板承重和电力。",
+  "faq": [
+   [
+    "B2 单位可以开门做零售吗？",
+    "不能当普通零售店。市区重建局（URA）规定，附属展示区不对公众开放，也不可现场销售。展示厅须另外申请批准。"
+   ],
+   [
+    "B2 单位可以全部当办公室吗？",
+    "不可以。办公室是附属用途，不能超过单位面积的 40%。"
+   ],
+   [
+    "楼板承重 15 kN/m² 是什么意思？",
+    "大约是每平方米平均承受 1.5 吨。货架的重量集中在脚座上，高处要放重物的话，请先问工程师。"
+   ],
+   [
+    "仓库租金含 GST 吗？",
+    "很多不含。请逐一核对，因为 GST 会多 9%。"
+   ]
+  ],
+  "sources": [
+   [
+    "URA：B2 允许用途（英文）",
+    "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b2/allowable-uses/"
+   ],
+   [
+    "URA：B2 用途比例，即 60/40 规定（英文）",
+    "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b2/use-quantum/"
+   ],
+   [
+    "URA：B1 允许用途（英文）",
+    "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b1/allowable-uses/"
+   ],
+   [
+    "CapitaLand：B1 与 B2 分区说明（英文）",
+    "https://www.capitaland.com/sg/en/lease/businesspark-industrial-logistics/workspace-content-studio/b1-vs-b2-industrial-zoning-explained.html"
+   ]
+  ]
+ }
+}
