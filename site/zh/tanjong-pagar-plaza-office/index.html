@@ -77,12 +77,14 @@ d.addEventListener('touchstart',function(ev){x=ev.touches.length===1?ev.touches[
 d.addEventListener('touchend',function(ev){if(x===null)return;var m=ev.changedTouches[0].clientX-x;x=null;if(Math.abs(m)>50)show(m<0?i+1:i-1);});
 })();</script>
 <section class="video">
+<div class="video-item">
   <h2>看看做成发廊的样子</h2>
   <a class="video-play" href="https://www.youtube.com/watch?v=4X22DGuGU3o" data-id="4X22DGuGU3o" aria-label="播放视频：Tanjong Pagar Plaza 302 平方尺单位出租：发廊虚拟布置">
     <img src="/images/videos/tanjong-pagar-plaza-office-hair-salon.jpg" alt="Tanjong Pagar Plaza 302 平方尺单位出租：发廊虚拟布置" loading="lazy" width="1280" height="720">
     <span class="play-icon" aria-hidden="true"></span>
   </a>
   <p class="video-caption">单位现在作为办公室的样子，以及用 AI 虚拟布置成发廊的效果。布置仅供参考：发廊家具、洗头盆、壁挂冷气和招牌都不包括在内，经营的行业须获批准。</p>
+</div>
 </section>
 <script>document.querySelectorAll('.video-play').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.className='video-frame';a.replaceWith(f);});});</script>
 <section class="faq"><h2>常见问题</h2><div class="faq-list">
