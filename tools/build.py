@@ -248,6 +248,13 @@ UNITS = [
             "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
             "The office photos show it with the current furniture and decor, which are not included.",
         ],
+        "plan": {
+            "file": "enterprise-hub-03-152.png",
+            "title": "Floor plan",
+            "alt": "Floor plan of Enterprise Hub #03-152 with dimensions in mm: factory unit about 18,000 long and 7,000 wide between wall centres, roller shutter about 4,350 wide, stair, toilet, A/C ledge, and lorry and car lots in front",
+            "note": "This plan shows the entrance level only. The mezzanine, racking and office are not drawn, so it does not show the full 4,026 sqft. Dimensions are in mm. Figures marked ≈ are scaled from the approved plan, accurate to about 2%, so please confirm them on site.",
+            "open": "Open full-size plan",
+        },
         "seo_title": "B2 warehouse for rent, Enterprise Hub, Toh Guan Road East, 4,026 sqft",
         "h1": "Enterprise Hub B2 warehouse for rent",
         "zh": {
@@ -279,6 +286,13 @@ UNITS = [
                 "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
                 "办公室照片里的家具和摆设是目前的布置，不包括在内。",
             ],
+            "plan": {
+                "file": "enterprise-hub-03-152.png",
+                "title": "平面图",
+                "alt": "Enterprise Hub #03-152 平面图，尺寸以毫米标示：厂房长约 18,000，墙中到墙中宽约 7,000，卷帘门宽约 4,350，另有楼梯、洗手间、冷气机平台，以及门前的货车位和汽车位",
+                "note": "平面图只显示入口这一层，没有画出夹层、货架和办公室，因此不代表全部 4,026 平方尺。尺寸单位为毫米。标有 ≈ 的数字按核准图纸比例量得，误差约 2%，请以现场测量为准。",
+                "open": "打开大图",
+            },
             "seo_title": "Enterprise Hub B2 仓库出租，Toh Guan Road East，4,026 平方尺",
             "h1": "Enterprise Hub B2 仓库出租",
         },
@@ -1121,6 +1135,20 @@ def unit_faq(u, lang):
     return f'<section class="faq"><h2>{T[lang]["faq"]}</h2><div class="faq-list">\n{items}\n</div></section>', [ld]
 
 
+def plan_section(u, lang):
+    """The unit's floor plan. Plans live outside the unit's photo folder so they stay out of the photo gallery."""
+    if not u.get("plan"):
+        return ""
+    p = tx(u, "plan", lang)
+    src = f"/images/floor-plans/{p['file']}"
+    w, h = image_size(src)
+    return f"""<section class="plan">
+        <h2>{e(p['title'])}</h2>
+        <p>{e(p['note'])}</p>
+        <a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{e(p['alt'])}" loading="lazy" width="{w}" height="{h}"><span>{e(p['open'])}</span></a>
+      </section>"""
+
+
 def build_unit(u, lang):
     t = T[lang]
     name = tx(u, "name", lang)
@@ -1173,7 +1201,7 @@ def build_unit(u, lang):
     </aside>
     <div class="detail-main">
       <div class="detail-copy">{paras}</div>
-      <table class="facts"><tbody>{facts}</tbody></table>
+      <table class="facts"><tbody>{facts}</tbody></table>{plan_section(u, lang)}
     </div>
   </div>
 </article>
