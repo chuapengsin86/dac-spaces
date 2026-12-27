@@ -46,7 +46,8 @@ UNITS = [
             "Suits a light takeaway, such as coffee, drinks, desserts, snacks or food that is heated up or finished on site, as well as a retail shop or a service business. Food use needs no exhaust or heavy cooking, and each operator is subject to HDB's approval. The previous tenant ran a pancake takeaway.",
             "For food use, send us your business name, menu, layout and opening hours. We submit them to HDB for approval before the lease is signed, which usually takes 2 to 4 weeks. For other trades, check [[HDB's examples of allowable trades]] and message us before you plan your fit-out.",
         ],
-        "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft, direct landlord",
+        "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft HDB shop, direct landlord",
+        "h1": "Tanjong Pagar Plaza shop for rent",
         "zh": {
             "name": "Tanjong Pagar Plaza 底层店面",
             "short": "Tanjong Pagar Plaza，店面",
@@ -73,6 +74,7 @@ UNITS = [
                 "如经营食品，请把公司名称、菜单、店面布局和营业时间发给我们，我们会在签约前提交给 HDB 审批，一般需要 2 到 4 个星期。其他行业请先对照 [[HDB 列出的可经营行业例子]]，再联系我们确认后才规划装修。",
             ],
             "seo_title": "Tanjong Pagar Plaza 店面出租，302 平方尺，业主直租",
+            "h1": "Tanjong Pagar Plaza 底层店面出租",
             "video": {
                 "title": "Tanjong Pagar Plaza 302 平方尺店面出租：咖啡馆虚拟布置",
                 "heading": "看看做成外卖咖啡店的样子",
@@ -115,9 +117,11 @@ UNITS = [
         "body": [
             "A showroom unit with the glass frontage and lighting already installed, used as an office at the moment. There is no built-in air-conditioning: the unit is cooled by portable units at the moment, and these can be left behind for you if you want them. If you prefer fixed air-con, it would need to be installed as part of your fit-out, subject to the usual approvals.",
             "The first photos show the unit empty; the last two show it furnished as an office. Ask what is included at handover.",
+            "Comparing office space in Tanjong Pagar? This is a showroom unit, so it suits a business that shows products or meets clients in person, such as interior design, renovation materials or furnishings. The use must be approved for the unit: see [[HDB's examples of allowable trades]] and tell us your trade before you plan your fit-out.",
             "You can take over the unit within a month. It is in use at the moment, so viewings are by appointment.",
         ],
         "seo_title": "Tanjong Pagar Plaza showroom for rent, 302 sqft fitted, direct landlord",
+        "h1": "Tanjong Pagar Plaza showroom for rent",
         "zh": {
             "name": "Tanjong Pagar Plaza 展示厅",
             "short": "Tanjong Pagar Plaza，展示厅",
@@ -137,9 +141,11 @@ UNITS = [
             "body": [
                 "展示厅单位，玻璃门面和照明都已装好，目前用作办公室。单位没有内置冷气：目前用的是移动式冷气，如果你需要可以留下。如果想装固定冷气，需要在装修时自行安装，并按一般规定申请批准。",
                 "前几张照片是单位空置时的样子，最后两张是布置成办公室的样子。交付时包括哪些物品，欢迎询问。",
+                "正在比较丹戎巴葛（Tanjong Pagar）的办公空间？这是展示厅单位，适合需要展示产品或当面接待客户的生意，例如室内设计、装修材料或家居布置。用途须获批准：请先参考 [[HDB 列出的可经营行业例子]]，规划装修前告诉我们你的行业。",
                 "一个月内即可接手。单位目前仍在使用，看房需要预约。",
             ],
             "seo_title": "Tanjong Pagar Plaza 展示厅出租，302 平方尺，已装修，业主直租",
+            "h1": "Tanjong Pagar Plaza 展示厅出租",
             "video": {
                 "title": "Tanjong Pagar Plaza 302 平方尺单位出租：发廊虚拟布置",
                 "heading": "看看做成发廊的样子",
@@ -168,7 +174,7 @@ UNITS = [
         "rent": 8600, "gst": True,
         "status": "Available now", "now": True,
         "location": "48 Toh Guan Road East, #03-152",
-        "summary": "B2 industrial unit with three levels of racking, a mezzanine, an air-conditioned office and a 100A three-phase power supply.",
+        "summary": "B2 industrial unit at 48 Toh Guan Road East, Jurong East, with three levels of racking, a mezzanine, an air-conditioned office and a 100A three-phase power supply.",
         "facts": [
             ("Type", "B2 industrial unit"),
             ("Floor area", "4,026 sqft, approximate"),
@@ -187,18 +193,19 @@ UNITS = [
         "body": [
             "Suits online sellers, distributors and importers who store and pick goods in cartons. Three levels of racking, with walkways and stairs between them, are already installed and included in the rent.",
             "Need an open floor for a workshop or production? Tell us your trade and we can discuss the racking.",
-            "This is a large B2 unit at Enterprise Hub in Jurong East. It is on a low floor of a ramp-up building, so vehicles can drive up.",
+            "This is a large B2 unit at Enterprise Hub, 48 Toh Guan Road East, in Jurong East. It is on a low floor of a ramp-up building, so vehicles can drive up.",
             "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
             "The office photos show it with the current furniture and decor, which are not included.",
         ],
-        "seo_title": "Enterprise Hub B2 warehouse for rent, 4,026 sqft, direct landlord",
+        "seo_title": "B2 warehouse for rent, Enterprise Hub, Toh Guan Road East, 4,026 sqft",
+        "h1": "Enterprise Hub B2 warehouse for rent",
         "zh": {
             "name": "Enterprise Hub B2 仓库",
             "short": "Enterprise Hub，仓库",
             "kind": "仓库",
             "status": "现在可租",
             "location": "48 Toh Guan Road East, #03-152",
-            "summary": "B2 工业单位，配有三层货架、夹层、有冷气的办公室和 100A 三相电。",
+            "summary": "位于裕廊东 48 Toh Guan Road East 的 B2 工业单位，配有三层货架、夹层、有冷气的办公室和 100A 三相电。",
             "facts": [
                 ("类型", "B2 工业单位"),
                 ("面积", "约 4,026 平方尺"),
@@ -221,7 +228,8 @@ UNITS = [
                 "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
                 "办公室照片里的家具和摆设是目前的布置，不包括在内。",
             ],
-            "seo_title": "Enterprise Hub B2 仓库出租，4,026 平方尺，业主直租",
+            "seo_title": "Enterprise Hub B2 仓库出租，Toh Guan Road East，4,026 平方尺",
+            "h1": "Enterprise Hub B2 仓库出租",
         },
     },
     {
@@ -247,11 +255,12 @@ UNITS = [
             ("Furnishing", "Partly furnished: curtains, fridge, TV and air-conditioning included"),
         ],
         "body": [
-            "A ground-floor family apartment with four bedrooms and its own large enclosed outdoor space, including a shaded cabana.",
+            "A ground-floor family apartment at The Lakefront Residences on Lakeside Drive, near Lakeside MRT, with four bedrooms and its own large enclosed outdoor space, including a shaded cabana.",
             "The living room opens through full-height sliding doors onto the terrace, and the open kitchen has an island facing the living area. Bedrooms have wood flooring and curtains, and the master bathroom has a double vanity and glass shower.",
             "Good for families who want a garden-like space without a landed home.",
         ],
-        "seo_title": "Lakefront Residences 4-bedroom ground floor, 1,936 sqft, for rent direct from owner",
+        "seo_title": "Lakefront Residences for rent, 4-bedroom ground floor, 1,936 sqft",
+        "h1": "Lakefront Residences 4-bedroom for rent",
         "zh": {
             "name": "Lakefront Residences，四房",
             "short": "Lakefront Residences",
@@ -271,11 +280,12 @@ UNITS = [
                 ("家具", "部分家具：包括窗帘、冰箱、电视和冷气"),
             ],
             "body": [
-                "底楼家庭公寓，四间卧室，自带一大片围合的户外空间，还有遮阳凉亭。",
+                "The Lakefront Residences 底楼家庭公寓，位于 Lakeside Drive，靠近 Lakeside 地铁站，四间卧室，自带一大片围合的户外空间，还有遮阳凉亭。",
                 "客厅通过落地推拉门直通露台，开放式厨房的中岛面向客厅。卧室铺木地板、配窗帘，主浴室有双洗手台和玻璃淋浴间。",
                 "适合想要花园般的空间、又不必住有地住宅的家庭。",
             ],
             "seo_title": "Lakefront Residences 底楼四房出租，1,936 平方尺，业主直租",
+            "h1": "Lakefront Residences 四房出租",
         },
     },
 ]
@@ -446,7 +456,7 @@ T = {
         "mail_unit": "Enquiry: {name}",
         "mail_gen": "Enquiry from dac.com.sg",
         "play": "Play video: ",
-        "h1": "Four spaces to lease in Singapore.",
+        "h1": "Four spaces for rent in Singapore.",
         "tagline_label": "DAC: Direct from the owner. Available to view. Commission-free.",
         "tagline": [("D", "irect from the owner"), ("A", "vailable to view"), ("C", "ommission-free")],
         "lede": "A shop and a showroom at Tanjong Pagar Plaza, a B2 warehouse at Enterprise Hub and a ground-floor home at Lakefront Residences.",
@@ -463,7 +473,7 @@ T = {
             ("Agree the terms.", "Minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease."),
             ("Sign with the landlord.", "The tenancy agreement is signed with the owner of the unit, with no agent in between."),
         ],
-        "home_title": "Shop, showroom, warehouse and home for rent, direct from landlord | DAC Spaces",
+        "home_title": "Shop, showroom, warehouse and condo for rent in Singapore | DAC Spaces",
         "home_desc": "Tanjong Pagar Plaza shop and showroom, Enterprise Hub B2 warehouse and Lakefront Residences 4-bedroom for rent directly from the landlord. No agent fees.",
         "list_name": "Spaces for lease, direct from the landlord",
         "blog": "Blog",
@@ -568,7 +578,7 @@ T = {
             ("商定条款。", "最短租期 1 年，押金为每一年租期押一个月租金。"),
             ("与业主签约。", "租约直接与单位业主签订，中间没有中介。"),
         ],
-        "home_title": "店面、展示厅、仓库和住宅出租，业主直租 | DAC Spaces",
+        "home_title": "新加坡店面、展示厅、仓库和公寓出租，业主直租 | DAC Spaces",
         "home_desc": "Tanjong Pagar Plaza 店面和展示厅、Enterprise Hub B2 仓库、Lakefront Residences 底楼四房出租，业主直租，免中介费。",
         "list_name": "业主直租的出租空间",
         "blog": "租赁指南",
@@ -1075,7 +1085,7 @@ def build_unit(u, lang):
 <article class="detail">
   <header class="detail-head">
     <p class="unit-kind">{e(tx(u, 'kind', lang))} · {e(size(u, lang))}</p>
-    <h1>{e(name)}</h1>
+    <h1>{e(tx(u, 'h1', lang))}</h1>
     <p class="detail-sub">{e(tx(u, 'location', lang))} · <a href="{e(map_link(u))}" target="_blank" rel="noopener">{t['map']}</a></p>
   </header>
   <div class="detail-body">
