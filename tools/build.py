@@ -235,6 +235,7 @@ UNITS = [
             ("Floor level", "Level 3, a low floor in a ramp-up building"),
             ("Vehicle access", "Ramp-up, with 40-foot container access to the building"),
             ("Loading", "Roller shutter into the unit"),
+            ("Parking", "Own lorry lot (9 m x 3 m) and car lot (4.8 m x 2.4 m) in front of the shutter, included in the rent"),
             ("Toilet", "Own toilet"),
             ("Ceiling height", "7.7 m"),
             ("Floor loading", "15 kN/m²"),
@@ -243,6 +244,7 @@ UNITS = [
         ],
         "body": [
             "Suits online sellers, distributors and importers who store and pick goods in cartons. Three levels of racking, with walkways and stairs between them, are already installed and included in the rent.",
+            "The unit has its own lorry lot and car lot right in front of the roller shutter. Both are included in the rent, so you can park and load at your own door.",
             "Need an open floor for a workshop or production? Tell us your trade and we can discuss the racking.",
             "This is a large B2 unit at Enterprise Hub, 48 Toh Guan Road East, in Jurong East. It is on a low floor of a ramp-up building, so vehicles can drive up.",
             "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
@@ -273,6 +275,7 @@ UNITS = [
                 ("楼层", "3 楼，低楼层，车辆坡道可上楼"),
                 ("车辆进出", "坡道直上，40 尺货柜车可进入大楼"),
                 ("装卸", "单位设有卷帘门"),
+                ("停车", "卷帘门前有单位专属的货车位（9 米 x 3 米）和汽车位（4.8 米 x 2.4 米），包含在租金内"),
                 ("洗手间", "单位自带洗手间"),
                 ("天花高度", "7.7 米"),
                 ("楼板承重", "15 kN/m²"),
@@ -281,6 +284,7 @@ UNITS = [
             ],
             "body": [
                 "适合网店卖家、分销商和进口商存放和拣取箱装货物。三层货架连走道和楼梯已经装好，包含在租金内。",
+                "卷帘门前就有单位专属的货车位和汽车位，两个车位都包含在租金内，停车和装卸货都在自己门口。",
                 "需要空旷的场地做车间或生产？告诉我们你的行业，货架可以商量。",
                 "位于裕廊东（Jurong East）Enterprise Hub 的大面积 B2 单位。位于低楼层，车辆可沿坡道直接上楼。",
                 "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
