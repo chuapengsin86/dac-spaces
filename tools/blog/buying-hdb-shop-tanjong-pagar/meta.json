@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-27",
+ "order": 6,
+ "image": "/images/tanjong-pagar-plaza-walkway/atrium.jpg",
+ "units": [
+  "tanjong-pagar-plaza-shop",
+  "tanjong-pagar-plaza-office"
+ ],
+ "en": {
+  "title": "Buying an HDB shop in Tanjong Pagar: what to check first",
+  "seo_title": "Buying an HDB shop in Tanjong Pagar: checklist and costs",
+  "desc": "Who can buy an HDB shop, stamp duty and GST, how to read a tenanted sale, and the checks to make on the lease, the trade and the location.",
+  "image_alt": "Garden courtyard in the middle of Tanjong Pagar Plaza with shops on two levels",
+  "short": "An HDB shop that has already been sold by HDB can be bought from its owner on the open market. Check four things before you offer: how many years are left on the lease, what trade is approved, whether there is a tenant and on what terms, and whether GST is added to the price. Buyer's stamp duty on a S$2 million shop is S$69,600.",
+  "faq": [
+   [
+    "Do I pay Additional Buyer's Stamp Duty on a shop?",
+    "Additional Buyer's Stamp Duty is a tax on residential property, so a shop with no living quarters is not normally affected. HDB warns that living quarters attached to a shop may count as residential."
+   ],
+   [
+    "Is GST added when you buy a shop?",
+    "Yes if the seller is GST-registered, at 9% of the price. Ask before you compare two asking prices."
+   ],
+   [
+    "Can I buy a shop if I own an HDB flat?",
+    "Often, but there are limits while your flat is within its minimum occupation period. In that period you cannot own a shop with living quarters, or more than one shop without them, if your flat is subsidised."
+   ],
+   [
+    "How long does HDB take?",
+    "At least four weeks after it has all the documents and the payment."
+   ]
+  ],
+  "sources": [
+   [
+    "HDB: buying a shop from the open market",
+    "https://www.hdb.gov.sg/business/commercial/buying-from-the-open-market"
+   ],
+   [
+    "HDB: allowable trades",
+    "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/permissible-trades"
+   ],
+   [
+    "IRAS: stamp duty rates",
+    "https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty"
+   ],
+   [
+    "SLA: foreign ownership of property",
+    "https://www.sla.gov.sg/regulatory/foreign-ownership-of-property/"
+   ],
+   [
+    "IRAS: GST guide for property owners (PDF)",
+    "https://www.iras.gov.sg/media/docs/default-source/e-tax/property-owner-guide-(6th-edition).pdf?sfvrsn=c94b3b07_43"
+   ],
+   [
+    "LTA: Circle Line Stage 6 opening",
+    "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/5/news-releases/circle-line-stage-6-to-open-for-public-preview-on-4-july-2026.html"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "在丹戎巴葛购买 HDB 店铺，先检查什么",
+  "seo_title": "丹戎巴葛 HDB 店铺购买清单和费用",
+  "desc": "谁可以买 HDB 店铺、印花税和 GST 怎么算、连租约出售要看什么，以及地契年限、行业和位置的检查要点。",
+  "image_alt": "Tanjong Pagar Plaza 中央的花园中庭，上下两层都有商店",
+  "short": "HDB 已经卖出的店铺，可以在公开市场向业主购买。出价前先查四件事：地契还剩多少年、获批经营什么行业、有没有租户以及租约条件、价格是否另加 GST。S$200 万的店铺，买方印花税是 S$69,600。",
+  "faq": [
+   [
+    "买店铺要付额外买方印花税（ABSD）吗？",
+    "ABSD 是针对住宅房产的税，没有居住部分的店铺一般不受影响。HDB 提醒，店铺附带的居住部分可能算作住宅。"
+   ],
+   [
+    "买店铺要加 GST 吗？",
+    "卖方有注册 GST 就要，税率是价格的 9%。比较两个叫价之前先问清楚。"
+   ],
+   [
+    "我有组屋，可以买店铺吗？",
+    "多数可以，但组屋还在最低居住年限内会有限制。这段期间不可同时拥有带居住部分的店铺；如果是津贴组屋，也不可拥有超过一间不带居住部分的店铺。"
+   ],
+   [
+    "HDB 审批要多久？",
+    "收齐文件和付款后至少四个星期。"
+   ]
+  ],
+  "sources": [
+   [
+    "HDB：在公开市场购买店铺（英文）",
+    "https://www.hdb.gov.sg/business/commercial/buying-from-the-open-market"
+   ],
+   [
+    "HDB：可经营行业（英文）",
+    "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/permissible-trades"
+   ],
+   [
+    "IRAS：印花税税率（英文）",
+    "https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty"
+   ],
+   [
+    "SLA：外国人拥有房产（英文）",
+    "https://www.sla.gov.sg/regulatory/foreign-ownership-of-property/"
+   ],
+   [
+    "IRAS：业主 GST 指南（PDF，英文）",
+    "https://www.iras.gov.sg/media/docs/default-source/e-tax/property-owner-guide-(6th-edition).pdf?sfvrsn=c94b3b07_43"
+   ],
+   [
+    "LTA：环线第六阶段通车（英文）",
+    "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/5/news-releases/circle-line-stage-6-to-open-for-public-preview-on-4-july-2026.html"
+   ]
+  ]
+ }
+}
