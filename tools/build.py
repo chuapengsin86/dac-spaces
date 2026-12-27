@@ -27,7 +27,7 @@ UNITS = [
         "rent": 4113, "gst": True,
         "status": "Available now", "now": True,
         "location": "Tanjong Pagar Plaza, ground floor",
-        "summary": "Refurbished half shopfront on the ground floor with a glass frontage, white walls, wood-look flooring and track lighting. Handed over empty, ready for viewing.",
+        "summary": "Small refurbished half shop on the ground floor, a short walk from Tanjong Pagar MRT, with a glass frontage, white walls, wood-look flooring and track lighting. Handed over empty, ready for viewing.",
         "facts": [
             ("Type", "Shop unit (HDB commercial)"),
             ("Floor area", "302 sqft, approximate"),
@@ -48,13 +48,20 @@ UNITS = [
         ],
         "seo_title": "Tanjong Pagar Plaza shop for rent, 302 sqft HDB shop, direct landlord",
         "h1": "Tanjong Pagar Plaza shop for rent",
+        "faqs": [
+            ("How much does it cost to rent this shop?", "The rent is {{rent:tanjong-pagar-plaza-shop}}. The minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease. You pay no agent fee."),
+            ("Is it an HDB shop, and do I need to tender for it?", "It is an HDB commercial unit that is privately owned, so you rent it directly from the owner and there is no HDB tender. Your trade still needs to be one that HDB allows for the unit."),
+            ("Can I run a takeaway or café here?", "Light takeaway is possible, such as coffee, drinks, desserts or snacks, subject to HDB's approval of each operator. There can be no exhaust or heavy cooking, and takeaway approval does not cover dining in."),
+            ("Can I open a hair, nail or beauty salon?", "Hairdressing and beauty salons are among [[HDB's examples of allowable trades]]. Tell us your plan first so the use can be confirmed for this unit, and check the water points at the viewing."),
+            ("How is it different from the showroom?", "Both are 302 sqft. This shop is empty and available now, with a toilet at the rear. The {{unit:tanjong-pagar-plaza-office}} is {{rent:tanjong-pagar-plaza-office}} and available within 1 month."),
+        ],
         "zh": {
             "name": "Tanjong Pagar Plaza 底层店面",
             "short": "Tanjong Pagar Plaza，店面",
             "kind": "店面",
             "status": "现在可租",
             "location": "Tanjong Pagar Plaza，底层",
-            "summary": "位于底层的半间店面，已翻新：玻璃门面、白墙、木纹地板和轨道灯。空铺交付，随时可以预约看铺。",
+            "summary": "靠近丹戎巴葛（Tanjong Pagar）地铁站的底层半间小店面，已翻新：玻璃门面、白墙、木纹地板和轨道灯。空铺交付，随时可以预约看铺。",
             "facts": [
                 ("类型", "店铺单位（HDB 商业单位）"),
                 ("面积", "约 302 平方尺"),
@@ -75,6 +82,13 @@ UNITS = [
             ],
             "seo_title": "Tanjong Pagar Plaza 店面出租，302 平方尺，业主直租",
             "h1": "Tanjong Pagar Plaza 底层店面出租",
+            "faqs": [
+                ("租这间店面要多少钱？", "租金是{{rent:tanjong-pagar-plaza-shop}}。最短租期 1 年，每一年租期押一个月租金，不收中介费。"),
+                ("这是 HDB 店铺吗？需要投标吗？", "这是私人拥有的 HDB 商业单位，直接向业主租，不需要参加 HDB 投标。经营的行业仍须是 HDB 允许该单位经营的。"),
+                ("可以做外卖或咖啡店吗？", "可以考虑轻食外卖，例如咖啡、饮料、甜品或小吃，每个经营者都须获 HDB 批准。不可安装排烟设备或重度烹煮，外卖用途的批准也不包括堂食。"),
+                ("可以开发廊、美甲或美容店吗？", "发廊和美容院都在 [[HDB 列出的可经营行业例子]] 之中。请先告诉我们你的计划，以便确认这个单位能否作此用途，看铺时也请留意水点位置。"),
+                ("和展示厅有什么分别？", "两个单位都是 302 平方尺。这间店面空置，现在可租，后面有洗手间。{{unit:tanjong-pagar-plaza-office}} {{rent:tanjong-pagar-plaza-office}}，一个月内可租。"),
+            ],
             "video": {
                 "title": "Tanjong Pagar Plaza 302 平方尺店面出租：咖啡馆虚拟布置",
                 "heading": "看看做成外卖咖啡店的样子",
@@ -104,7 +118,7 @@ UNITS = [
         "rent": 4994, "gst": True,
         "status": "Available within 1 month", "now": False,
         "location": "Tanjong Pagar Plaza",
-        "summary": "Showroom unit with glass frontage and lighting installed, set up as an office at the moment. No built-in air-conditioning; the portable units in use now can be left for you.",
+        "summary": "Showroom unit a short walk from Tanjong Pagar MRT, with glass frontage and lighting installed, set up as an office at the moment. No built-in air-conditioning; the portable units in use now can be left for you.",
         "facts": [
             ("Type", "Showroom unit"),
             ("Floor area", "302 sqft, approximate"),
@@ -120,15 +134,22 @@ UNITS = [
             "Comparing office space in Tanjong Pagar? This is a showroom unit, so it suits a business that shows products or meets clients in person, such as interior design, renovation materials or furnishings. The use must be approved for the unit: see [[HDB's examples of allowable trades]] and tell us your trade before you plan your fit-out.",
             "You can take over the unit within a month. It is in use at the moment, so viewings are by appointment.",
         ],
-        "seo_title": "Tanjong Pagar Plaza showroom for rent, 302 sqft fitted, direct landlord",
+        "seo_title": "Tanjong Pagar Plaza showroom for rent, 302 sqft shop space, glass front",
         "h1": "Tanjong Pagar Plaza showroom for rent",
+        "faqs": [
+            ("How much does it cost to rent this showroom?", "The rent is {{rent:tanjong-pagar-plaza-office}}. The minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease. You pay no agent fee."),
+            ("What kind of business suits it?", "Businesses that show products or meet clients in person. [[HDB's examples of allowable trades]] include showrooms for interior design, renovation materials and furnishings, as well as retail trades, beauty salons and tuition centres. The use must be approved for this unit, so tell us your trade first."),
+            ("Do I need to renovate before moving in?", "The glass frontage and lighting are already installed. There is no built-in air-conditioning, but the portable units in use now can be left for you."),
+            ("When can I view it and move in?", "Viewings are by appointment because the unit is in use. You can take over within a month."),
+            ("How is it different from the shop?", "Both are 302 sqft. This showroom has its glass front and lighting in place. The {{unit:tanjong-pagar-plaza-shop}} is {{rent:tanjong-pagar-plaza-shop}}, handed over empty and available now, with a toilet at the rear."),
+        ],
         "zh": {
             "name": "Tanjong Pagar Plaza 展示厅",
             "short": "Tanjong Pagar Plaza，展示厅",
             "kind": "展示厅",
             "status": "一个月内可租",
             "location": "Tanjong Pagar Plaza",
-            "summary": "展示厅单位，已装好玻璃门面和照明，目前用作办公室。没有内置冷气；目前使用的移动式冷气可以留给你。",
+            "summary": "靠近丹戎巴葛（Tanjong Pagar）地铁站的展示厅单位，已装好玻璃门面和照明，目前用作办公室。没有内置冷气；目前使用的移动式冷气可以留给你。",
             "facts": [
                 ("类型", "展示厅单位"),
                 ("面积", "约 302 平方尺"),
@@ -146,6 +167,13 @@ UNITS = [
             ],
             "seo_title": "Tanjong Pagar Plaza 展示厅出租，302 平方尺，已装修，业主直租",
             "h1": "Tanjong Pagar Plaza 展示厅出租",
+            "faqs": [
+                ("租这个展示厅要多少钱？", "租金是{{rent:tanjong-pagar-plaza-office}}。最短租期 1 年，每一年租期押一个月租金，不收中介费。"),
+                ("适合什么生意？", "适合需要展示产品或当面接待客户的生意。[[HDB 列出的可经营行业例子]] 包括室内设计、装修材料和家居布置展示厅，也包括零售、美容院和补习中心。用途须获批准，请先告诉我们你的行业。"),
+                ("入驻前需要装修吗？", "玻璃门面和照明已经装好。单位没有内置冷气，但目前使用的移动式冷气可以留给你。"),
+                ("什么时候可以看房和入驻？", "单位目前仍在使用，看房需要预约。一个月内即可接手。"),
+                ("和店面有什么分别？", "两个单位都是 302 平方尺。展示厅的玻璃门面和照明已经装好。{{unit:tanjong-pagar-plaza-shop}} {{rent:tanjong-pagar-plaza-shop}}，空铺交付，现在可租，后面有洗手间。"),
+            ],
             "video": {
                 "title": "Tanjong Pagar Plaza 302 平方尺单位出租：发廊虚拟布置",
                 "heading": "看看做成发廊的样子",
@@ -1049,6 +1077,17 @@ d.addEventListener('touchend',function(ev){if(x===null)return;var m=ev.changedTo
 })();</script>"""
 
 
+def unit_faq(u, lang):
+    """Questions about one unit, and the same text as FAQPage data. Empty for units without "faqs"."""
+    if not u.get("faqs"):
+        return "", []
+    qa = [(q, fill(rich(a), lang)) for q, a in tx(u, "faqs", lang)]
+    items = "\n".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in qa)
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}} for q, a in qa]}
+    return f'<section class="faq"><h2>{T[lang]["faq"]}</h2><div class="faq-list">\n{items}\n</div></section>', [ld]
+
+
 def build_unit(u, lang):
     t = T[lang]
     name = tx(u, "name", lang)
@@ -1081,6 +1120,7 @@ def build_unit(u, lang):
         oimg = f'<img src="/images/{o["slug"]}/{oph[0]}" alt="" width="{img_size(o, oph[0])[0]}" height="{img_size(o, oph[0])[1]}" loading="lazy">' if oph else '<div class="ph" aria-hidden="true"></div>'
         others.append(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{oimg}<span class="o-text"><span class="o-name">{e(tx(o, "name", lang))}</span><span class="o-meta">{e(size(o, lang))} · {e(money(o, lang))} {per_month(o, lang)}</span></span></a></li>')
     points = "".join(f"<li>{CHECK}{e(x)}</li>" for x in t["enq_points"])
+    faq, faq_ld = unit_faq(u, lang)
     body = f"""<nav class="crumb"><a href="{url('/', lang)}">{t['all_units']}</a></nav>
 <article class="detail">
   <header class="detail-head">
@@ -1106,11 +1146,12 @@ def build_unit(u, lang):
 </article>
 {lightbox(lang) if ph else ""}
 {video_section(u, lang)}
+{faq}
 {area}
 {blog_strip(lang, [p for p in POSTS if u["slug"] in p["units"]][:3], t["blog_related"])}
 <section class="others"><h2>{t['others']}</h2><ul>{''.join(others)}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
-    ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else [])
+    ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else []) + faq_ld
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
                 t["unit_desc"].format(summary=tx(u, "summary", lang), money=rent_text(u, lang)),
                 f"/{u['slug']}/", body, og, ld=ld, unit=u)
