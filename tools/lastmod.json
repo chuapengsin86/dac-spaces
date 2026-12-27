@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-26",
-  "hash": "73d73fab74bfabe1e0f82c0e57c717db4ecd886c815af6896057fe273f214fdd"
+  "date": "2026-12-27",
+  "hash": "508487897791810a8daa5458cf724d053698b1b02c5ca82e8af8aac66a83931d"
  },
  "/blog/": {
   "date": "2026-12-26",
@@ -24,28 +24,28 @@
   "hash": "c5e420ede91d47c10679865bef21e1ed13805979fb478e575d4b45356fda1acf"
  },
  "/enterprise-hub-warehouse/": {
-  "date": "2026-12-26",
-  "hash": "5c046d9dd9ecb44f455ffaa4e569aa8f0878d4b93a64421c4ec187bbb3de4b7f"
+  "date": "2026-12-27",
+  "hash": "0ae974e838fbfa101a6ee63f4437f288208fa98dfefaf9964e547b3551a7713a"
  },
  "/lakefront-residences/": {
-  "date": "2026-12-26",
-  "hash": "8619ad57478e4b49106a05b759a270a6e0f491295201a64885be9a871f19766e"
+  "date": "2026-12-27",
+  "hash": "4e860d5d6aec3effce0bfaf926900dce691bcc98427ddc881d4d38e905d4f164"
  },
  "/privacy/": {
   "date": "2026-12-26",
   "hash": "934ea9783e85361834c87195566b962fd0913d097ed02f3bcfb0eb449785169f"
  },
  "/tanjong-pagar-plaza-office/": {
-  "date": "2026-12-26",
-  "hash": "17bde4faee8b1014776bf1508f8613fba71a0073fe47a1b365e52aaad4d966f6"
+  "date": "2026-12-27",
+  "hash": "0edfd9a6de7374c846d51051acc268ecac246ccfceec19fd8a90eabe687a187a"
  },
  "/tanjong-pagar-plaza-shop/": {
-  "date": "2026-12-26",
-  "hash": "7ff5ced4f4f7f34b49c50f0885344fe614aea41a8e383a1cc023d685e6778d88"
+  "date": "2026-12-27",
+  "hash": "c1746a389f2427ab34f0c89eb0b904c884a2f70a0be03efad197102188754392"
  },
  "/zh/": {
-  "date": "2026-12-26",
-  "hash": "ea5e179b4c9b92e0cee1a242045b9a4970ef55c3a9dc29b9f01c293817a87cac"
+  "date": "2026-12-27",
+  "hash": "cd12dff8bfd0f69ddd4246d2add6fb98339a7a8ec6000388d142a96fefb6c4d4"
  },
  "/zh/blog/": {
   "date": "2026-12-26",
@@ -68,23 +68,23 @@
   "hash": "469296b14281ca081ffb9af57c9d88f7ba9747ba19e08062decf692ca561a179"
  },
  "/zh/enterprise-hub-warehouse/": {
-  "date": "2026-12-26",
-  "hash": "82acbe055acfb237c142171886b9a6ad46be5f0999c1e58070cf761df94b1097"
+  "date": "2026-12-27",
+  "hash": "40ec35d52062a03353d003cf7156710ac5dad68ca58255a3f23d70cdd5f8df6a"
  },
  "/zh/lakefront-residences/": {
-  "date": "2026-12-26",
-  "hash": "f3920db75434099ef9d2028239714a699d94bf0ef8e59ee26cd8acfc20e26cde"
+  "date": "2026-12-27",
+  "hash": "68784e2267bd6cbaaacd54668426077b7824d50294aaf5c3cbeac9daa985969e"
  },
  "/zh/privacy/": {
   "date": "2026-12-26",
   "hash": "dab3a96f370f9c6eac0ebe472b0416951fdda904415ab810f208c6de4f4298bf"
  },
  "/zh/tanjong-pagar-plaza-office/": {
-  "date": "2026-12-26",
-  "hash": "34ddde6951c58262aad4e998bbb8267f927eeae6ef78958ce1139348a4b21cf9"
+  "date": "2026-12-27",
+  "hash": "0fdde04c2be4e322b59cf9598313a51cc544015f5bedd19426d5179759719a7f"
  },
  "/zh/tanjong-pagar-plaza-shop/": {
-  "date": "2026-12-26",
-  "hash": "42ef554f9a1ae7b34d3eb02d527fae61e7d4fdee719d9f10765ae77e453f3843"
+  "date": "2026-12-27",
+  "hash": "482b4a155a9a1e2ddf713f21b207ff5362874d100573badacc9eb9c16a32e8e8"
  }
 }
