@@ -505,11 +505,11 @@ T = {
         "home_desc": "Tanjong Pagar Plaza shop and showroom, Enterprise Hub B2 warehouse and Lakefront Residences 4-bedroom for rent directly from the landlord. No agent fees.",
         "list_name": "Spaces for lease, direct from the landlord",
         "blog": "Blog",
-        "blog_h1": "Renting guides, from the owner's side",
-        "blog_intro": "Plain answers to the questions tenants ask us about renting shops, warehouses and homes in Singapore, with the official rules linked so you can check them.",
+        "blog_h1": "Property guides, from the owner's side",
+        "blog_intro": "Plain answers to the questions we are asked about renting or buying shops, warehouses and homes in Singapore, with the official rules linked so you can check them.",
         "blog_title": "Blog: guides to renting shops, warehouses and homes in Singapore | DAC Spaces",
         "blog_desc": "Practical guides from a Singapore landlord: HDB shop approvals, B2 warehouse checks, upfront costs and how to rent safely without an agent.",
-        "blog_home": "Renting guides",
+        "blog_home": "Property guides",
         "blog_all": "See all guides",
         "blog_related": "Guides for this unit",
         "blog_more": "More guides",
@@ -609,12 +609,12 @@ T = {
         "home_title": "新加坡店面、展示厅、仓库和公寓出租，业主直租 | DAC Spaces",
         "home_desc": "Tanjong Pagar Plaza 店面和展示厅、Enterprise Hub B2 仓库、Lakefront Residences 底楼四房出租，业主直租，免中介费。",
         "list_name": "业主直租的出租空间",
-        "blog": "租赁指南",
-        "blog_h1": "业主写的租赁指南",
-        "blog_intro": "租客常问我们的问题：在新加坡租店面、仓库和住宅要注意什么。答案写得直接，并附上官方规定的链接，方便你自己核对。",
+        "blog": "房产指南",
+        "blog_h1": "业主写的房产指南",
+        "blog_intro": "大家常问我们的问题：在新加坡租或买店面、仓库和住宅要注意什么。答案写得直接，并附上官方规定的链接，方便你自己核对。",
         "blog_title": "租赁指南：在新加坡租店面、仓库和住宅 | DAC Spaces",
         "blog_desc": "新加坡业主写的实用指南：HDB 店铺用途审批、B2 仓库看房要点、签约前要准备多少钱，以及不经中介怎样安全租房。",
-        "blog_home": "租赁指南",
+        "blog_home": "房产指南",
         "blog_all": "查看全部指南",
         "blog_related": "与这个单位有关的指南",
         "blog_more": "更多指南",
@@ -1370,7 +1370,7 @@ def main():
     lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
     for u in UNITS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {rent_text(u, 'en') if u['rent'] else 'rent on request'}, {u['status'].lower()}. {u['summary']}")
-    lines += ["", "## Renting guides", ""] + [f"- [{p['en']['title']}]({SITE}{post_path(p)}): {p['en']['desc']}" for p in POSTS]
+    lines += ["", "## Property guides", ""] + [f"- [{p['en']['title']}]({SITE}{post_path(p)}): {p['en']['desc']}" for p in POSTS]
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
     lines += ["## 中文（简体）", "", f"> 新加坡出租空间，业主直租，免中介费、免佣金。咨询：WhatsApp +{WA}，或发邮件至 {EMAIL}。", ""]
     for u in UNITS:

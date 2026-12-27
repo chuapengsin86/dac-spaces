@@ -1,27 +1,35 @@
 {
  "/": {
   "date": "2026-12-27",
-  "hash": "b749fdef45e6ce064df0f0041b2570e6ce43db87fd8bc1be8a47169fb16886d3"
+  "hash": "a06939d87e43f6843e5c185b62034e80b81b50bb73bdf4cb7044b8da987ef526"
  },
  "/blog/": {
-  "date": "2026-12-26",
-  "hash": "47aee590972f184f087ec210ef4ba4997e1bc9ab49d9899231fad8d152545ad6"
+  "date": "2026-12-27",
+  "hash": "1fe932498d330cdd0329c8c8670507b44f4b9e2e4eee5f6677a3bfe7ca25154f"
  },
  "/blog/b1-vs-b2-warehouse-checklist/": {
-  "date": "2026-12-26",
-  "hash": "6ccc53cf7dbfa0651e109c59c3bf7d43bce147b8513202baaccc4d0320ecd7bd"
+  "date": "2026-12-27",
+  "hash": "42c546fea6cdaa05a9b373868c44161b97f296fffb957a220c1253ef497e0981"
+ },
+ "/blog/buying-hdb-shop-tanjong-pagar/": {
+  "date": "2026-12-27",
+  "hash": "442d9b546953693e7806feb44126a23160be126a726500e1b5512a1295f17e32"
  },
  "/blog/hdb-shop-takeaway-approval/": {
-  "date": "2026-12-26",
-  "hash": "1be4decf892497d252d1e289e6838f130ac564eea965aec509e65f39730f45b1"
+  "date": "2026-12-27",
+  "hash": "25a011e92340702605e77e50fdbd1618e9a3fb0f226ba9e6c35675834d6ae513"
  },
  "/blog/rent-direct-from-owner-singapore/": {
-  "date": "2026-12-26",
-  "hash": "e77a0d3a4075e87c7daf1d33cbd493e6d394f298fe7c2d47eecaf8bd51021985"
+  "date": "2026-12-27",
+  "hash": "de0e7ceca0aef78529d5b78bf73ef0fcb6cd1dfc55b07de792e18fb527a82055"
+ },
+ "/blog/tanjong-pagar-development-plans/": {
+  "date": "2026-12-27",
+  "hash": "eb777e64af3d4cae261a7f98dd2de11b4565c594b4c29dc19c91408067883593"
  },
  "/blog/upfront-cost-renting-shop-warehouse-singapore/": {
-  "date": "2026-12-26",
-  "hash": "c5e420ede91d47c10679865bef21e1ed13805979fb478e575d4b45356fda1acf"
+  "date": "2026-12-27",
+  "hash": "3c38741f264e6f1b115399b091bc86be3a7dfce028cf69b3756a4f0bcd0f9dfb"
  },
  "/enterprise-hub-warehouse/": {
   "date": "2026-12-27",
@@ -37,54 +45,62 @@
  },
  "/tanjong-pagar-plaza-office/": {
   "date": "2026-12-27",
-  "hash": "b96b9bd5eae141e97b775d6459df8b37a7e2d89ad356e2fa47c950d5600e699c"
+  "hash": "16a5b3f84cc7a45615e3764aa0d53e4d0808f09e47e901efa7c6add4c69cf796"
  },
  "/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-27",
-  "hash": "ff54e6cf190a916571015707552f5d02113e572a6cb0e42cb421f2c2649bab78"
+  "hash": "cb463d6acc81875594ee762be8aaf9a13a6a428c3307d24bddf01b7c9ca743d2"
  },
  "/zh/": {
   "date": "2026-12-27",
-  "hash": "b53fb5429fb3b808fdabe6c150c45937dd04bb431036a1f2dfc3cfae3c9a25a8"
+  "hash": "a22dd25c7c28cf5344b5ba216c92fc3484a8a7271cb4b2d0cc87a953f1e8c255"
  },
  "/zh/blog/": {
-  "date": "2026-12-26",
-  "hash": "4e3198d9f23bdc93eeb65772200b4a752f9f3a6ea4e78a3b00d998da0ec0ea7d"
+  "date": "2026-12-27",
+  "hash": "fdadfe96a13ecf1d7b014bb351f5d639614ee7e804b1cccf941104b8290087c5"
  },
  "/zh/blog/b1-vs-b2-warehouse-checklist/": {
-  "date": "2026-12-26",
-  "hash": "27f318d142450d1d63a12b4bda5fdaca847399c2626ce4db13eea42f2fd00bed"
+  "date": "2026-12-27",
+  "hash": "283d10747f78aa33c959056ba649d8da5b10fe4e63b2986690f56921dff9cd19"
+ },
+ "/zh/blog/buying-hdb-shop-tanjong-pagar/": {
+  "date": "2026-12-27",
+  "hash": "e90b2de93dc564dd5b9c4a03091e4ccdebd4be7df76df0b6777f856abd4b808d"
  },
  "/zh/blog/hdb-shop-takeaway-approval/": {
-  "date": "2026-12-26",
-  "hash": "6d9fd49ee96fb3cb4586bc3020277a46c5e8a116b0f7bd3af8be5bb0eb676c70"
+  "date": "2026-12-27",
+  "hash": "fba3029a352e275094c232560cff9bdd3b66fb712add11273ea4bfd4868ba550"
  },
  "/zh/blog/rent-direct-from-owner-singapore/": {
-  "date": "2026-12-26",
-  "hash": "b85232b875ace55b306a8578249c597ee54bc67e7949502960f6c43f5577e7e5"
+  "date": "2026-12-27",
+  "hash": "349bac83e49c722904035b3b5f38fa488aca915ec7db31d4c54b3f960f3f9739"
+ },
+ "/zh/blog/tanjong-pagar-development-plans/": {
+  "date": "2026-12-27",
+  "hash": "3c8f4a004663b2674bc611ca8a71f5ac3f4041414900fe0fde4fac906150875f"
  },
  "/zh/blog/upfront-cost-renting-shop-warehouse-singapore/": {
-  "date": "2026-12-26",
-  "hash": "469296b14281ca081ffb9af57c9d88f7ba9747ba19e08062decf692ca561a179"
+  "date": "2026-12-27",
+  "hash": "5d987565c00d728a5ab8f2d03ba7cdefc3de280975d01d910b3df60902ba9a7e"
  },
  "/zh/enterprise-hub-warehouse/": {
   "date": "2026-12-27",
-  "hash": "69f8ad79bba7e844535c731171c65cd764e2de3eb2c8d15b46bc4c784e06cba3"
+  "hash": "b26c6c5a27f3a38c0f4112b5c3457442f5cfc42549a622122913877a538ea85d"
  },
  "/zh/lakefront-residences/": {
   "date": "2026-12-27",
-  "hash": "9e9683c48d78cb0f1806b6a5edc590a3a688a721f9126e3b032d90e396b4bf0f"
+  "hash": "364bdbfb077c0e80439961c89cd256265f70836d01cf809d7c76db1b7fc3b9e2"
  },
  "/zh/privacy/": {
-  "date": "2026-12-26",
-  "hash": "dab3a96f370f9c6eac0ebe472b0416951fdda904415ab810f208c6de4f4298bf"
+  "date": "2026-12-27",
+  "hash": "97fee0210ee117981cd49a97e0b828ac3b8d9e0c1fb139442462cc320c8cc2af"
  },
  "/zh/tanjong-pagar-plaza-office/": {
   "date": "2026-12-27",
-  "hash": "48153484ee4d7e68478ff8fbdf4d949924f238fd8f829ced81a9798353f9d8b8"
+  "hash": "7987f20bc4d2f22cb3dc7573d8c0f25c0af053f98b9ac050158f7254c6678b96"
  },
  "/zh/tanjong-pagar-plaza-shop/": {
   "date": "2026-12-27",
-  "hash": "0e7a025d286bc3ea614ee3550d589517e249d20b2c13b32074f6d735cd629190"
+  "hash": "852b46aac4fa162b54306c9c90165771b647d5b4078d50983eb11f7cd5733499"
  }
 }
