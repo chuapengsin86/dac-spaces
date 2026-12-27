@@ -77,12 +77,14 @@ d.addEventListener('touchstart',function(ev){x=ev.touches.length===1?ev.touches[
 d.addEventListener('touchend',function(ev){if(x===null)return;var m=ev.changedTouches[0].clientX-x;x=null;if(Math.abs(m)>50)show(m<0?i+1:i-1);});
 })();</script>
 <section class="video">
+<div class="video-item">
   <h2>See it as a hair salon</h2>
   <a class="video-play" href="https://www.youtube.com/watch?v=4X22DGuGU3o" data-id="4X22DGuGU3o" aria-label="Play video: Tanjong Pagar Plaza 302 sqft unit for rent: hair salon virtual staging">
     <img src="/images/videos/tanjong-pagar-plaza-office-hair-salon.jpg" alt="Tanjong Pagar Plaza 302 sqft unit for rent: hair salon virtual staging" loading="lazy" width="1280" height="720">
     <span class="play-icon" aria-hidden="true"></span>
   </a>
   <p class="video-caption">The unit as an office today, then virtually staged as a hair salon. The staging is for illustration only: salon furniture, wash basins, wall-mounted air-con and signage are not included, and the trade must be approved for the unit.</p>
+</div>
 </section>
 <script>document.querySelectorAll('.video-play').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.className='video-frame';a.replaceWith(f);});});</script>
 <section class="faq"><h2>Common questions</h2><div class="faq-list">

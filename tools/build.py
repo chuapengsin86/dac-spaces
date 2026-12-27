@@ -32,7 +32,7 @@ UNITS = [
             ("Type", "Shop unit (HDB commercial)"),
             ("Floor area", "302 sqft, approximate"),
             ("Rent", "S$4,113 + GST a month"),
-            ("Available", "Now, unit is vacant"),
+            ("Available", "Now, handed over empty"),
             ("Handover", "Empty unit, ready for your own fit-out"),
             ("Condition", "Refurbished: white walls, wood-look flooring, track lighting"),
             ("Frontage", "Glass sliding front onto the walkway"),
@@ -66,7 +66,7 @@ UNITS = [
                 ("类型", "店铺单位（HDB 商业单位）"),
                 ("面积", "约 302 平方尺"),
                 ("租金", "每月 S$4,113 + GST"),
-                ("可租日期", "现在，单位空置"),
+                ("可租日期", "现在，空铺交付"),
                 ("交付", "空铺交付，可按自己的需要装修"),
                 ("状况", "已翻新：白墙、木纹地板、轨道灯"),
                 ("门面", "面向走廊的玻璃推拉门"),
@@ -89,18 +89,35 @@ UNITS = [
                 ("可以开发廊、美甲或美容店吗？", "发廊和美容院都在 [[HDB 列出的可经营行业例子]] 之中。请先告诉我们你的计划，以便确认这个单位能否作此用途，看铺时也请留意水点位置。"),
                 ("和展示厅有什么分别？", "两个单位都是 302 平方尺。这间店面空置，现在可租，后面有洗手间。{{unit:tanjong-pagar-plaza-office}} {{rent:tanjong-pagar-plaza-office}}，一个月内可租。"),
             ],
+            "tour": {
+                "title": "Tanjong Pagar Plaza 302 平方尺店面出租：实拍视频",
+                "heading": "看看店面实拍",
+                "caption": "店面实拍，16 秒，无声，中英文字幕。片中家具会清走，空铺交付。",
+                "description": "新加坡 Tanjong Pagar Plaza 底层 302 平方尺店面出租，每月 S$4,113 + GST，现在可租，业主直租，免佣金。实拍玻璃门面、后区和门外走廊。片中家具会清走，空铺交付。",
+            },
             "video": {
                 "title": "Tanjong Pagar Plaza 302 平方尺店面出租：咖啡馆虚拟布置",
                 "heading": "看看做成外卖咖啡店的样子",
-                "caption": "店面现在的样子（空铺、已翻新），以及用 AI 虚拟布置成外卖咖啡店的效果。布置仅供参考：柜台、咖啡设备、家具、招牌和菜单都不包括在内，用途须为 HDB 批准该单位经营的行业。",
+                "caption": "店面空置、已翻新的样子，以及用 AI 虚拟布置成外卖咖啡店的效果。布置仅供参考：柜台、咖啡设备、家具、招牌和菜单都不包括在内，用途须为 HDB 批准该单位经营的行业。",
                 "description": "新加坡 Tanjong Pagar Plaza 底层 302 平方尺店面出租，每月 S$4,113 + GST，现在可租，业主直租，免佣金。视频展示翻新后的空铺，以及用 AI 虚拟布置成咖啡馆的效果。布置仅供参考。",
             },
+        },
+        "tour": {
+            "id": "i8XtTyXqnSQ",
+            "title": "Tanjong Pagar Plaza shop for rent, 302 sqft: video of the shop",
+            "heading": "Watch a video of the shop",
+            "caption": "The real shop in 16 seconds, with no sound and captions in English and Chinese. The furniture shown will be cleared, and the shop is handed over empty.",
+            "description": "A 302 sqft ground-floor shop at Tanjong Pagar Plaza, Singapore, for rent at S$4,113 + GST a month, available now and direct from the owner with no commission. The video shows the glass front, the rear room and the view onto the walkway. The furniture shown will be cleared and the shop is handed over empty.",
+            "upload_date": "2026-12-27T17:35:00+08:00",
+            "duration": "PT16S",
+            "thumb": "/images/videos/tanjong-pagar-plaza-shop-tour.jpg",
+            "vertical": True,
         },
         "video": {
             "id": "2sbl3O-3VJ4",
             "title": "Tanjong Pagar Plaza 302 sqft shop for rent: café virtual staging",
             "heading": "See it as a takeaway coffee counter",
-            "caption": "The shop as it is today, empty and refurbished, then virtually staged as a takeaway coffee counter. The staging is for illustration only: the counter, coffee equipment, furniture, signs and menu are not included, and the use must be an HDB-approved trade for the unit.",
+            "caption": "The shop empty and refurbished, then virtually staged as a takeaway coffee counter. The staging is for illustration only: the counter, coffee equipment, furniture, signs and menu are not included, and the use must be an HDB-approved trade for the unit.",
             "description": "A 302 sqft ground-floor shop at Tanjong Pagar Plaza, Singapore, for rent at S$4,113 + GST a month, available now and direct from the owner with no commission. The video shows the empty, refurbished shop, then an AI virtual staging of it as a café. Staging is for illustration only.",
             "upload_date": "2026-12-14T15:00:00+08:00",
             "duration": "PT10S",
@@ -714,11 +731,16 @@ def tx(u, key, lang):
     return u[key]
 
 
-def video(u, lang):
-    v = dict(u["video"])
-    if lang != "en":
-        v.update(u.get(lang, {}).get("video", {}))
-    return v
+def videos(u, lang):
+    """The unit's videos in page order: "tour" is real footage, "video" is the staged one."""
+    out = []
+    for key in ("tour", "video"):
+        if u.get(key):
+            v = dict(u[key])
+            if lang != "en":
+                v.update(u.get(lang, {}).get(key, {}))
+            out.append(v)
+    return out
 
 
 def size(u, lang):
@@ -943,8 +965,7 @@ def breadcrumb_ld(u, lang):
     }
 
 
-def video_ld(u, lang):
-    v = video(u, lang)
+def video_ld(v):
     return {
         "@context": "https://schema.org",
         "@type": "VideoObject",
@@ -961,18 +982,24 @@ def video_ld(u, lang):
 
 
 def video_section(u, lang):
-    if not u.get("video"):
+    vs = videos(u, lang)
+    if not vs:
         return ""
-    v = video(u, lang)
-    # Click-to-play: nothing loads from YouTube until the visitor presses play.
-    return f"""<section class="video">
+    items = ""
+    for v in vs:
+        cls, w, h = (" is-vertical", 720, 1280) if v.get("vertical") else ("", 1280, 720)
+        items += f"""<div class="video-item{cls}">
   <h2>{e(v['heading'])}</h2>
   <a class="video-play" href="https://www.youtube.com/watch?v={v['id']}" data-id="{v['id']}" aria-label="{e(T[lang]['play'] + v['title'])}">
-    <img src="{v['thumb']}" alt="{e(v['title'])}" loading="lazy" width="1280" height="720">
+    <img src="{v['thumb']}" alt="{e(v['title'])}" loading="lazy" width="{w}" height="{h}">
     <span class="play-icon" aria-hidden="true"></span>
   </a>
   <p class="video-caption">{e(v['caption'])}</p>
-</section>
+</div>
+"""
+    # Click-to-play: nothing loads from YouTube until the visitor presses play.
+    return f"""<section class="video">
+{items}</section>
 <script>document.querySelectorAll('.video-play').forEach(function(a){{a.addEventListener('click',function(ev){{ev.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.className='video-frame';a.replaceWith(f);}});}});</script>"""
 
 
@@ -1157,7 +1184,7 @@ def build_unit(u, lang):
 {blog_strip(lang, [p for p in POSTS if u["slug"] in p["units"]][:3], t["blog_related"])}
 <section class="others"><h2>{t['others']}</h2><ul>{''.join(others)}</ul></section>"""
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
-    ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + ([video_ld(u, lang)] if u.get("video") else []) + faq_ld
+    ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + [video_ld(v) for v in videos(u, lang)] + faq_ld
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
                 t["unit_desc"].format(summary=tx(u, "summary", lang), money=rent_text(u, lang)),
                 f"/{u['slug']}/", body, og, ld=ld, unit=u)

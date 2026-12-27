@@ -201,6 +201,13 @@ html:lang(zh) .hero h1{font-size:clamp(2rem,4vw,3rem)}
 .video-play .play-icon::after{content:"";position:absolute;left:1.85rem;top:.95rem;border-style:solid;border-width:.65rem 0 .65rem 1.1rem;border-color:transparent transparent transparent #fff}
 .video-play:hover .play-icon,.video-play:focus-visible .play-icon{background:#c00}
 .video-frame{display:block;width:100%;max-width:48rem;aspect-ratio:16/9;border:0;border-radius:var(--r)}
+.video-item+.video-item{margin-top:2.5rem}
+.is-vertical .video-play,.is-vertical .video-frame{max-width:19rem;aspect-ratio:9/16}
+@media(min-width:60rem){
+  .video:has(.is-vertical){display:flex;gap:3rem;align-items:flex-start}
+  .video:has(.is-vertical) .video-item+.video-item{margin-top:0;flex:1}
+  .is-vertical{flex:0 0 19rem}
+}
 .video-caption{max-width:48rem;color:var(--muted);font-size:.95rem}
 
 /* footer */
