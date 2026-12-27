@@ -249,9 +249,9 @@ UNITS = [
             "The office photos show it with the current furniture and decor, which are not included.",
         ],
         "plan": {
-            "file": "enterprise-hub-03-152.png",
+            "file": "enterprise-hub-warehouse.png",
             "title": "Floor plan",
-            "alt": "Floor plan of Enterprise Hub #03-152 with dimensions in mm: factory unit about 18,000 long and 7,000 wide between wall centres, roller shutter about 4,350 wide, stair, toilet, A/C ledge, and lorry and car lots in front",
+            "alt": "Floor plan of the Enterprise Hub warehouse with dimensions in mm: factory unit about 18,000 long and 7,000 wide between wall centres, roller shutter about 4,350 wide, stair, toilet, A/C ledge, and lorry and car lots in front",
             "note": "This plan shows the entrance level only. The mezzanine, racking and office are not drawn, so it does not show the full 4,026 sqft. Dimensions are in mm. Figures marked ≈ are scaled from the approved plan, accurate to about 2%, so please confirm them on site.",
             "open": "Open full-size plan",
         },
@@ -287,9 +287,9 @@ UNITS = [
                 "办公室照片里的家具和摆设是目前的布置，不包括在内。",
             ],
             "plan": {
-                "file": "enterprise-hub-03-152.png",
+                "file": "enterprise-hub-warehouse.png",
                 "title": "平面图",
-                "alt": "Enterprise Hub #03-152 平面图，尺寸以毫米标示：厂房长约 18,000，墙中到墙中宽约 7,000，卷帘门宽约 4,350，另有楼梯、洗手间、冷气机平台，以及门前的货车位和汽车位",
+                "alt": "Enterprise Hub 仓库平面图，尺寸以毫米标示：厂房长约 18,000，墙中到墙中宽约 7,000，卷帘门宽约 4,350，另有楼梯、洗手间、冷气机平台，以及门前的货车位和汽车位",
                 "note": "平面图只显示入口这一层，没有画出夹层、货架和办公室，因此不代表全部 4,026 平方尺。尺寸单位为毫米。标有 ≈ 的数字按核准图纸比例量得，误差约 2%，请以现场测量为准。",
                 "open": "打开大图",
             },
