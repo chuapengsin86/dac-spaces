@@ -1168,6 +1168,7 @@ def build_unit(u, lang):
 # short answer, questions, sources) and en.html / zh.html for the body. Bodies may use:
 #   {{rent:<unit-slug>}}   the unit's rent from UNITS, so an article never shows an old rent
 #   {{unit:<unit-slug>}}   a link to the unit's page, with its name
+#   {{sale}}               the note about the shop for sale
 #   {{costs}}              the upfront cost table, worked out from UNITS
 BLOG = Path(__file__).resolve().parent / "blog"
 GST_RATE = 0.09
@@ -1226,12 +1227,29 @@ def costs_table(lang):
             + "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>")
 
 
+# Approved wording (27 Dec 2026). Don't change it without asking PS.
+SALE_NOTE = {
+    "en": ("For sale by the owner", "A ground-floor shop at Tanjong Pagar Plaza, 603 sqft, facing the central atrium. Price on request, no GST. Sold with the existing tenant, details on request.",
+           "Ask about this shop on WhatsApp", "Hi, I read your guide on dac.com.sg and would like to ask about the Tanjong Pagar Plaza shop for sale (603 sqft)."),
+    "zh": ("业主直售", "Tanjong Pagar Plaza 底层店铺，603 平方尺，面向中央中庭。价格请询问，免 GST。连现有租约出售，详情请询问。",
+           "在 WhatsApp 询问这间店铺", "你好，我在 dac.com.sg 看到你们的指南，想询问 Tanjong Pagar Plaza 出售的店铺（603 平方尺）。"),
+}
+
+
+def sale_note(lang):
+    head, text, label, msg = SALE_NOTE[lang]
+    return (f'<aside class="post-sale"><h2>{e(head)}</h2><p>{e(text)}</p><p><a class="btn btn-wa" href="https://wa.me/{WA}?text={urllib.parse.quote(msg)}">'
+            f'{WA_ICON}{e(label)}</a></p></aside>')
+
+
 def fill(text, lang):
     """Fill the {{...}} placeholders; an unknown one stops the build."""
     units = {u["slug"]: u for u in UNITS}
 
     def sub(m):
         kind, _, arg = m.group(1).partition(":")
+        if kind == "sale":
+            return sale_note(lang)
         if kind == "costs":
             return costs_table(lang)
         if kind == "rent":
