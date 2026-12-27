@@ -235,7 +235,7 @@ UNITS = [
             ("Floor level", "Level 3, a low floor in a ramp-up building"),
             ("Vehicle access", "Ramp-up, with 40-foot container access to the building"),
             ("Loading", "Roller shutter into the unit"),
-            ("Parking", "Own lorry lot (9 m x 3 m) and car lot (4.8 m x 2.4 m) in front of the shutter, included in the rent"),
+            ("Parking", "2 car park lots included"),
             ("Toilet", "Own toilet"),
             ("Ceiling height", "7.7 m"),
             ("Floor loading", "15 kN/m²"),
@@ -244,7 +244,6 @@ UNITS = [
         ],
         "body": [
             "Suits online sellers, distributors and importers who store and pick goods in cartons. Three levels of racking, with walkways and stairs between them, are already installed and included in the rent.",
-            "The unit has its own lorry lot and car lot right in front of the roller shutter. Both are included in the rent, so you can park and load at your own door.",
             "Need an open floor for a workshop or production? Tell us your trade and we can discuss the racking.",
             "This is a large B2 unit at Enterprise Hub, 48 Toh Guan Road East, in Jurong East. It is on a low floor of a ramp-up building, so vehicles can drive up.",
             "The mezzanine and air-conditioned office mean your admin team can sit with the stock. The 100A three-phase supply can run heavier machinery and equipment.",
@@ -253,7 +252,7 @@ UNITS = [
         "plan": {
             "file": "enterprise-hub-warehouse.png",
             "title": "Floor plan",
-            "alt": "Floor plan of the Enterprise Hub warehouse with dimensions in mm: factory unit about 18,000 long and 7,000 wide between wall centres, roller shutter about 4,350 wide, stair, toilet, A/C ledge, and lorry and car lots in front",
+            "alt": "Floor plan of the Enterprise Hub warehouse with dimensions in mm: factory unit about 18,000 long and 7,000 wide between wall centres, roller shutter about 4,350 wide, stair, toilet, A/C ledge, and car park lots in front",
             "note": "This plan shows the entrance level only. The mezzanine, racking and office are not drawn, so it does not show the full 4,026 sqft. Dimensions are in mm. Figures marked ≈ are scaled from the approved plan, accurate to about 2%, so please confirm them on site.",
             "open": "Open full-size plan",
         },
@@ -275,7 +274,7 @@ UNITS = [
                 ("楼层", "3 楼，低楼层，车辆坡道可上楼"),
                 ("车辆进出", "坡道直上，40 尺货柜车可进入大楼"),
                 ("装卸", "单位设有卷帘门"),
-                ("停车", "卷帘门前有单位专属的货车位（9 米 x 3 米）和汽车位（4.8 米 x 2.4 米），包含在租金内"),
+                ("停车", "包含 2 个停车位"),
                 ("洗手间", "单位自带洗手间"),
                 ("天花高度", "7.7 米"),
                 ("楼板承重", "15 kN/m²"),
@@ -284,7 +283,6 @@ UNITS = [
             ],
             "body": [
                 "适合网店卖家、分销商和进口商存放和拣取箱装货物。三层货架连走道和楼梯已经装好，包含在租金内。",
-                "卷帘门前就有单位专属的货车位和汽车位，两个车位都包含在租金内，停车和装卸货都在自己门口。",
                 "需要空旷的场地做车间或生产？告诉我们你的行业，货架可以商量。",
                 "位于裕廊东（Jurong East）Enterprise Hub 的大面积 B2 单位。位于低楼层，车辆可沿坡道直接上楼。",
                 "有夹层和有冷气的办公室，行政人员可以和货物在同一个地方办公。100A 三相电可以带动较重的机器和设备。",
@@ -293,7 +291,7 @@ UNITS = [
             "plan": {
                 "file": "enterprise-hub-warehouse.png",
                 "title": "平面图",
-                "alt": "Enterprise Hub 仓库平面图，尺寸以毫米标示：厂房长约 18,000，墙中到墙中宽约 7,000，卷帘门宽约 4,350，另有楼梯、洗手间、冷气机平台，以及门前的货车位和汽车位",
+                "alt": "Enterprise Hub 仓库平面图，尺寸以毫米标示：厂房长约 18,000，墙中到墙中宽约 7,000，卷帘门宽约 4,350，另有楼梯、洗手间、冷气机平台，以及门前的停车位",
                 "note": "平面图只显示入口这一层，没有画出夹层、货架和办公室，因此不代表全部 4,026 平方尺。尺寸单位为毫米。标有 ≈ 的数字按核准图纸比例量得，误差约 2%，请以现场测量为准。",
                 "open": "打开大图",
             },
