@@ -2,7 +2,7 @@
  "date": "2026-12-27",
  "order": 5,
  "image": "/images/tanjong-pagar-area/pinnacle-duxton.jpg",
- "units": [
+ "units": ["tanjong-pagar-plaza-shop-for-sale", 
   "tanjong-pagar-plaza-shop",
   "tanjong-pagar-plaza-office"
  ],

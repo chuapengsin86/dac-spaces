@@ -355,10 +355,90 @@ UNITS = [
             "h1": "Lakefront Residences 四房出租",
         },
     },
+    # For sale, not for rent: "sale" switches off the rental wording (lease terms, deposit, rent) on its page.
+    # The owner wants the price on request, and the unit number and yield left off the site.
+    {
+        "slug": "tanjong-pagar-plaza-shop-for-sale",
+        "sale": True,
+        "map": "Tanjong Pagar Plaza, Singapore",
+        "area": "TP",
+        "name": "Tanjong Pagar Plaza shop for sale",
+        "short": "Tanjong Pagar Plaza, tenanted shop",
+        "kind": "Shop",
+        "size": "603 sqft",
+        "rent": None, "gst": False,
+        "status": "For sale", "now": True,
+        "location": "Tanjong Pagar Plaza, ground floor",
+        "summary": "Ground-floor HDB shop facing the central atrium, about 7 minutes' walk from Tanjong Pagar MRT. Sold with the existing tenant, at a rent of around S$9,500 a month.",
+        "facts": [
+            ("Type", "Shop unit (HDB commercial)"),
+            ("Floor area", "603 sqft, approximate"),
+            ("Price", "On request, no GST"),
+            ("Tenancy", "Sold with the existing tenant"),
+            ("Current rent", "Around S$9,500 a month"),
+            ("Position", "Ground floor, facing the central atrium"),
+            ("Frontage", "Glass front onto the walkway"),
+            ("MRT", "About 7 minutes' walk to Tanjong Pagar"),
+            ("Use", "See [[HDB's examples of allowable trades]]"),
+            ("Approval", "The sale is subject to HDB's approval of the buyer"),
+            ("Viewing", "By appointment, so the tenant is not disturbed"),
+        ],
+        "body": [
+            "A ground-floor shop at Tanjong Pagar Plaza, facing the central atrium, with a glass front onto the walkway.",
+            "The shop is sold with the tenant in place, so it suits an investor who wants rental income from day one. The current rent is around S$9,500 a month. Tenancy details are available on request.",
+            "You deal directly with the owner and pay no agent fee. Message us for the price and to arrange a viewing.",
+        ],
+        "seo_title": "Tanjong Pagar Plaza shop for sale, 603 sqft HDB shop, tenanted",
+        "h1": "Tanjong Pagar Plaza shop for sale",
+        "faqs": [
+            ("What is the asking price?", "The price is on request. Message us on WhatsApp and the owner will reply to you directly."),
+            ("Is GST added to the price?", "No. There is no GST on this sale."),
+            ("Is the shop empty?", "No. It is sold with the existing tenant, who pays around S$9,500 a month. Tenancy details are available on request."),
+            ("Does HDB need to approve the sale?", "Yes. The sale is subject to HDB's approval of the buyer, and the shop can only be used for a trade HDB allows. See [[HDB's examples of allowable trades]]."),
+            ("Is this one of the units for rent?", "No. The {{unit:tanjong-pagar-plaza-shop}} and the {{unit:tanjong-pagar-plaza-office}} are separate 302 sqft units for rent."),
+        ],
+        "zh": {
+            "name": "Tanjong Pagar Plaza 店铺出售",
+            "short": "Tanjong Pagar Plaza，连租约店铺",
+            "kind": "店铺",
+            "status": "出售",
+            "location": "Tanjong Pagar Plaza，底层",
+            "summary": "底层 HDB 店铺，面向中央中庭，步行约 7 分钟到丹戎巴葛（Tanjong Pagar）地铁站。连现有租约出售，目前月租约 S$9,500。",
+            "facts": [
+                ("类型", "店铺单位（HDB 商业单位）"),
+                ("面积", "约 603 平方尺"),
+                ("售价", "请询问，免 GST"),
+                ("租约", "连现有租约出售"),
+                ("目前租金", "每月约 S$9,500"),
+                ("位置", "底层，面向中央中庭"),
+                ("门面", "面向走廊的玻璃门面"),
+                ("地铁", "步行约 7 分钟到丹戎巴葛（Tanjong Pagar）站"),
+                ("用途", "可参考 [[HDB 列出的可经营行业例子]]"),
+                ("审批", "买家须获 HDB 批准"),
+                ("看铺", "需预约，以免打扰租户"),
+            ],
+            "body": [
+                "Tanjong Pagar Plaza 底层店铺，面向中央中庭，玻璃门面朝向走廊。",
+                "店铺连现有租约出售，适合希望一接手就有租金收入的投资者。目前月租约 S$9,500，租约详情请询问。",
+                "直接与业主洽谈，不收中介费。欢迎联系我们询问价格和预约看铺。",
+            ],
+            "seo_title": "Tanjong Pagar Plaza 店铺出售，603 平方尺，连租约，业主直售",
+            "h1": "Tanjong Pagar Plaza 底层店铺出售",
+            "faqs": [
+                ("售价是多少？", "价格请询问。请用 WhatsApp 联系，业主会直接回复你。"),
+                ("售价要另加 GST 吗？", "不用，这次出售不收 GST。"),
+                ("店铺是空置的吗？", "不是。店铺连现有租约出售，租户目前每月付约 S$9,500。租约详情请询问。"),
+                ("出售需要 HDB 批准吗？", "需要。买家须获 HDB 批准，店铺也只能经营 HDB 允许的行业。可参考 [[HDB 列出的可经营行业例子]]。"),
+                ("这是出租的单位之一吗？", "不是。{{unit:tanjong-pagar-plaza-shop}}和{{unit:tanjong-pagar-plaza-office}}是另外两个 302 平方尺的出租单位。"),
+            ],
+        },
+    },
 ]
 
 
 LANGS = ("en", "zh")
+RENTALS = [u for u in UNITS if not u.get("sale")]
+SALES = [u for u in UNITS if u.get("sale")]
 PREFIX = {"en": "", "zh": "/zh"}
 HTML_LANG = {"en": "en-SG", "zh": "zh-Hans-SG"}
 HREFLANG = {"en": "en", "zh": "zh-Hans"}
@@ -425,6 +505,9 @@ PLAZA_TP = {
     },
 }
 
+# Plaza photos taken at the showroom for rent, left off the page of the shop for sale.
+PLAZA_SHOWROOM = {"showroom-walkway-crowd", "walkway-to-lobby"}
+
 PHOTO_ALT = {
     "en": {
         "lakefront-residences": {
@@ -461,6 +544,9 @@ PHOTO_ALT = {
             "2-rear-room-empty": "Empty rear area of the shop with wood-look flooring and back door",
             "3-inside-lighting": "Inside the shop: white walls, wood-look flooring, track lighting and wall light",
         },
+        "tanjong-pagar-plaza-shop-for-sale": {
+            "1-shopfront-walkway": "Glass-fronted ground-floor shop for sale on the covered walkway at Tanjong Pagar Plaza, with shop signs blurred",
+        },
     },
     "zh": {
         "lakefront-residences": {
@@ -496,6 +582,9 @@ PHOTO_ALT = {
             "1-glass-front": "Tanjong Pagar Plaza 店面，玻璃推拉门面向走廊",
             "2-rear-room-empty": "店面后区（空置），木纹地板和后门",
             "3-inside-lighting": "店内：白墙、木纹地板、轨道灯和壁灯",
+        },
+        "tanjong-pagar-plaza-shop-for-sale": {
+            "1-shopfront-walkway": "Tanjong Pagar Plaza 底层有盖走廊旁出售的玻璃门面店铺，招牌已模糊处理",
         },
     },
 }
@@ -611,12 +700,19 @@ T = {
         "foot_tag": "Direct from the owner. Available to view. Commission-free.",
         "foot_contact": "Contact",
         "foot_units": "Units",
+        "price_ask": "Price on request",
+        "sale_board": "Shop for sale",
+        "sale_head": "For sale by the owner",
+        "sale_home_desc": " Also for sale: a tenanted shop at Tanjong Pagar Plaza.",
+        "wa_sale": "Hi, I'm interested in the Tanjong Pagar Plaza shop for sale ({size}), which I saw on dac.com.sg. Please send me the price and details.",
+        "sale_desc": "{summary} Price on request, no GST. Direct from the owner, no agent fee.",
+        "sale_points": ["Direct from the owner, no agent fee", "Price on request, no GST", "Sold with the existing tenant", "Viewing by appointment"],
     },
     "zh": {
         "skip": "跳到正文",
         "lang_nav": "语言",
         "wa_head": f"WhatsApp {PHONE_DISPLAY}",
-        "foot1": f"本网站所列物业均由业主直接出租。{BRAND} 不是房地产中介，不收取任何中介费或佣金。",
+        "foot1": f"本网站所列物业均由业主直接出租或出售。{BRAND} 不是房地产中介，不收取任何中介费或佣金。",
         "foot2": "租金按月计算。商业和工业单位租金不含 GST。面积为约数。",
         "privacy": "隐私",
         "contact": "联系",
@@ -716,6 +812,13 @@ T = {
         "foot_tag": "业主直租 · 可预约看房 · 免佣金",
         "foot_contact": "联系",
         "foot_units": "单位",
+        "price_ask": "价格请询问",
+        "sale_board": "出售店铺",
+        "sale_head": "业主直售",
+        "sale_home_desc": "另有 Tanjong Pagar Plaza 连租约店铺出售。",
+        "wa_sale": "你好，我在 dac.com.sg 看到 Tanjong Pagar Plaza 出售的店铺（{size}），想了解价格和详情。",
+        "sale_desc": "{summary}价格请询问，免 GST。业主直售，免中介费。",
+        "sale_points": ["业主直售，免中介费", "价格请询问，免 GST", "连现有租约出售", "看铺需预约"],
     },
 }
 
@@ -768,6 +871,8 @@ def url(path, lang):
 
 
 def money(u, lang="en"):
+    if u.get("sale"):
+        return T[lang]["price_ask"]
     if u["rent"] is None:
         return T[lang]["rent_ask"]
     s = f"S${u['rent']:,}"
@@ -788,6 +893,8 @@ def rent_text(u, lang):
 
 def wa_link(lang, u=None):
     t = T[lang]
+    if u and u.get("sale"):
+        return f"https://wa.me/{WA}?text=" + urllib.parse.quote(t["wa_sale"].format(size=size(u, lang)))
     msg = t["wa_unit" if u["rent"] is not None else "wa_unit_ask"].format(name=tx(u, "name", lang), money=money(u)) if u else t["wa_gen"]
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(msg)
 
@@ -965,6 +1072,8 @@ def unit_ld(u, lang):
     }
     if u["rent"] is None:
         del ld["offers"]["price"], ld["offers"]["priceCurrency"], ld["offers"]["priceSpecification"]
+    if u.get("sale"):
+        ld["offers"]["businessFunction"] = "http://purl.org/goodrelations/v1#Sell"
     if ph:
         ld["image"] = [f"{SITE}/images/{u['slug']}/{p}" for p in ph]
     return ld
@@ -1019,9 +1128,9 @@ def video_section(u, lang):
 <script>document.querySelectorAll('.video-play').forEach(function(a){{a.addEventListener('click',function(ev){{ev.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.className='video-frame';a.replaceWith(f);}});}});</script>"""
 
 
-def board_rows(lang):
+def board_rows(lang, units):
     rows = []
-    for u in UNITS:
+    for u in units:
         cls = "row now" if u["now"] else "row"
         rows.append(f"""<li><a class="{cls}" href="{url('/' + u['slug'] + '/', lang)}">
   <span class="r-name">{e(tx(u, 'short', lang))}</span>
@@ -1033,21 +1142,21 @@ def board_rows(lang):
 
 
 def badge(u, lang):
-    cls = "badge now" if u["now"] else "badge later"
+    cls = "badge sale" if u.get("sale") else "badge now" if u["now"] else "badge later"
     return f'<span class="{cls}">{e(tx(u, "status", lang))}</span>'
 
 
 def build_home(lang):
     t = T[lang]
-    cards = []
+    cards = {"rent": [], "sale": []}
     for u in UNITS:
         ph = photos(u)
         href = url("/" + u["slug"] + "/", lang)
         name = tx(u, "name", lang)
         img = (f'<img src="/images/{u["slug"]}/{ph[0]}" alt="{e(name)}" width="{img_size(u, ph[0])[0]}" height="{img_size(u, ph[0])[1]}" loading="lazy">' if ph
                else f'<div class="ph" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span></div>')
-        count = f'<span class="count">{t["photos_n"].format(n=len(ph))}</span>' if ph else ""
-        cards.append(f"""<article class="unit">
+        count = f'<span class="count">{t["photos_n"].format(n=len(ph))}</span>' if len(ph) > 1 else ""
+        cards["sale" if u.get("sale") else "rent"].append(f"""<article class="unit">
   <a class="unit-img" href="{href}" tabindex="-1">{img}{badge(u, lang)}{count}</a>
   <div class="unit-text">
     <p class="unit-kind">{e(tx(u, 'kind', lang))} · {e(size(u, lang))}</p>
@@ -1071,13 +1180,21 @@ def build_home(lang):
   <div class="board" role="region" aria-label="{t['board']}">
     <p class="board-title">{t['board']}</p>
     <ul>
-{board_rows(lang)}
+{board_rows(lang, RENTALS)}
+    </ul>
+    <p class="board-title board-sale">{t['sale_board']}</p>
+    <ul>
+{board_rows(lang, SALES)}
     </ul>
   </div>
 </section>
 <section class="trust" aria-label="{e(t['trust_label'])}"><ul>{trust}</ul></section>
 <section class="units" aria-label="{t['details']}">
-{''.join(cards)}
+{''.join(cards['rent'])}
+</section>
+<section class="units units-sale" aria-label="{t['sale_board']}">
+<h2>{t['sale_head']}</h2>
+{''.join(cards['sale'])}
 </section>
 {blog_strip(lang, POSTS[:3], t['blog_home'], more=True)}
 <section class="how">
@@ -1094,8 +1211,8 @@ def build_home(lang):
 </section>"""
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(ans)}} for q, ans in t["faqs"]]}
-    list_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["list_name"], "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u, lang)} for i, u in enumerate(UNITS)]}
-    return page(lang, t["home_title"], t["home_desc"], "/", body, ld=[list_ld, faq_ld])
+    list_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["list_name"], "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": unit_ld(u, lang)} for i, u in enumerate(RENTALS)]}
+    return page(lang, t["home_title"], t["home_desc"] + t["sale_home_desc"], "/", body, ld=[list_ld] + [unit_ld(u, lang) for u in SALES] + [faq_ld])
 
 
 def lightbox(lang):
@@ -1164,7 +1281,7 @@ def build_unit(u, lang):
             gallery += f'<p class="swipe-hint" aria-hidden="true">{t["swipe"].format(n=len(ph))}</p>'
     else:
         gallery = f'<div class="gallery"><div class="ph big" aria-hidden="true"><span>{e(tx(u, "kind", lang))}</span><small>{t["soon"]}</small></div></div>'
-    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{rich(v)}</td></tr>" for k, v in list(tx(u, "facts", lang)) + LEASE_TERMS[lang])
+    facts = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{rich(v)}</td></tr>" for k, v in list(tx(u, "facts", lang)) + ([] if u.get("sale") else LEASE_TERMS[lang]))
     paras = "".join(f"<p>{rich(p)}</p>" for p in tx(u, "body", lang))
     area = ""
     if u.get("area") == "TP":
@@ -1173,7 +1290,7 @@ def build_unit(u, lang):
         area = f'<section class="area"><h2>{e(a["title"])}</h2><p>{e(a["intro"])}</p><div class="area-grid">{figs}</div></section>'
         pz = PLAZA_TP[lang]
         pfigs = "".join(f'<figure><img src="/images/{PLAZA_TP["folder"]}/{f}.jpg" alt="{e(c)}" loading="lazy" width="{w}" height="{h}"><figcaption>{e(c)}</figcaption></figure>'
-                        for f, c in pz["photos"] for w, h in [plaza_size(f)])
+                        for f, c in pz["photos"] if not (u.get("sale") and f in PLAZA_SHOWROOM) for w, h in [plaza_size(f)])
         area = f'<section class="area plaza"><h2>{e(pz["title"])}</h2><p>{e(pz["intro"])}</p><div class="area-grid">{pfigs}</div></section>' + area
     others = []
     for o in UNITS:
@@ -1182,7 +1299,7 @@ def build_unit(u, lang):
         oph = photos(o)
         oimg = f'<img src="/images/{o["slug"]}/{oph[0]}" alt="" width="{img_size(o, oph[0])[0]}" height="{img_size(o, oph[0])[1]}" loading="lazy">' if oph else '<div class="ph" aria-hidden="true"></div>'
         others.append(f'<li><a href="{url("/" + o["slug"] + "/", lang)}">{oimg}<span class="o-text"><span class="o-name">{e(tx(o, "name", lang))}</span><span class="o-meta">{e(size(o, lang))} · {e(money(o, lang))} {per_month(o, lang)}</span></span></a></li>')
-    points = "".join(f"<li>{CHECK}{e(x)}</li>" for x in t["enq_points"])
+    points = "".join(f"<li>{CHECK}{e(x)}</li>" for x in t["sale_points" if u.get("sale") else "enq_points"])
     faq, faq_ld = unit_faq(u, lang)
     body = f"""<nav class="crumb"><a href="{url('/', lang)}">{t['all_units']}</a></nav>
 <article class="detail">
@@ -1216,7 +1333,7 @@ def build_unit(u, lang):
     og = f"/images/{u['slug']}/{ph[0]}" if ph else None
     ld = [unit_ld(u, lang), breadcrumb_ld(u, lang)] + [video_ld(v) for v in videos(u, lang)] + faq_ld
     return page(lang, f"{tx(u, 'seo_title', lang)} | DAC Spaces",
-                t["unit_desc"].format(summary=tx(u, "summary", lang), money=rent_text(u, lang)),
+                t["sale_desc" if u.get("sale") else "unit_desc"].format(summary=tx(u, "summary", lang), money=rent_text(u, lang)),
                 f"/{u['slug']}/", body, og, ld=ld, unit=u)
 
 
@@ -1448,14 +1565,16 @@ def main():
     state_file.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "".join(entries) + "</urlset>\n")
-    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, offered directly by their landlords. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
-    for u in UNITS:
+    lines = [f"# {BRAND}", "", "> Spaces for lease in Singapore, and one shop for sale, offered directly by their owners. No agent fees or commission. " + f"Enquiries: WhatsApp +{WA}, or email {EMAIL}. The site is in English and Simplified Chinese (under {SITE}/zh/).", "", "## Units for lease", ""]
+    for u in RENTALS:
         lines.append(f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, {rent_text(u, 'en') if u['rent'] else 'rent on request'}, {u['status'].lower()}. {u['summary']}")
+    lines += ["", "## Shop for sale", ""] + [f"- [{u['name']}]({SITE}/{u['slug']}/): {u['size']}, price on request, no GST. {u['summary']}" for u in SALES]
     lines += ["", "## Property guides", ""] + [f"- [{p['en']['title']}]({SITE}{post_path(p)}): {p['en']['desc']}" for p in POSTS]
     lines += ["", "## Notes", "", "- Rents are monthly. Commercial and industrial rents exclude GST. Floor areas are approximate.", "- Minimum lease is 1 year. Deposit is 1 month's rent for each year of the lease.", f"- {BRAND} is not a property agency.", ""]
-    lines += ["## 中文（简体）", "", f"> 新加坡出租空间，业主直租，免中介费、免佣金。咨询：WhatsApp +{WA}，或发邮件至 {EMAIL}。", ""]
-    for u in UNITS:
+    lines += ["## 中文（简体）", "", f"> 新加坡出租空间，业主直租，另有一间店铺业主直售，免中介费、免佣金。咨询：WhatsApp +{WA}，或发邮件至 {EMAIL}。", ""]
+    for u in RENTALS:
         lines.append(f"- [{tx(u, 'name', 'zh')}]({SITE}/zh/{u['slug']}/)：{size(u, 'zh')}，{rent_text(u, 'zh')}，{tx(u, 'status', 'zh')}。{tx(u, 'summary', 'zh')}")
+    lines += [""] + [f"- [{tx(u, 'name', 'zh')}]({SITE}/zh/{u['slug']}/)：{size(u, 'zh')}，价格请询问，免 GST。{tx(u, 'summary', 'zh')}" for u in SALES]
     lines += [""] + [f"- [{p['zh']['title']}]({SITE}/zh{post_path(p)})：{p['zh']['desc']}" for p in POSTS]
     lines += ["", "- 租金按月计算。商业和工业单位租金不含 GST。面积为约数。", "- 最短租期 1 年。押金为每一年租期押一个月租金。", f"- {BRAND} 不是房地产中介。", ""]
     write("llms.txt", "\n".join(lines))
