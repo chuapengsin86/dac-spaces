@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-29",
+ "order": 7,
+ "image": "/images/tanjong-pagar-plaza-office/2-empty-from-door.jpg",
+ "units": [
+  "tanjong-pagar-plaza-office",
+  "tanjong-pagar-plaza-shop"
+ ],
+ "en": {
+  "title": "Office, showroom or shop in Tanjong Pagar: which suits a small business?",
+  "seo_title": "Office, showroom or shop space in Tanjong Pagar: how to choose",
+  "desc": "How an office, a showroom and a shop differ for a small business in Tanjong Pagar, what each is good for, and how to check the approved use before you sign.",
+  "image_alt": "Empty 302 sqft showroom at Tanjong Pagar Plaza seen from the door",
+  "short": "Choose by how customers reach you. If they rarely visit, rent an office. If they need to see products or meet you in person, a showroom fits. If you depend on people walking past, take a shop. In an HDB building, check that your trade is approved for the unit before you sign, whatever the advertisement calls it.",
+  "faq": [
+   [
+    "Is a showroom the same as an office?",
+    "No. An office is for administrative work. A showroom is for displaying products and meeting clients, so it needs a visible front and good lighting. Our 302 sqft unit at Tanjong Pagar Plaza is rented out as a showroom."
+   ],
+   [
+    "What kinds of showroom does HDB list for its shops?",
+    "HDB's examples of allowable trades include showrooms for interior design, renovation materials and furnishings. The list gives examples only, and the use must be approved for the unit you are renting."
+   ],
+   [
+    "Is a beauty salon a shop or an office?",
+    "A shop. URA names beauty salons among its examples of shops, and HDB lists them among its examples of allowable trades. Check the water points before you choose a unit."
+   ],
+   [
+    "How much is a small shop or showroom in Tanjong Pagar Plaza?",
+    "Our two units are 302 sqft each. The shop is {{rent:tanjong-pagar-plaza-shop}} and the showroom is {{rent:tanjong-pagar-plaza-office}}, direct from the owner with no agent fee."
+   ]
+  ],
+  "sources": [
+   [
+    "URA: considerations for property use",
+    "https://www.ura.gov.sg/Corporate/Property/Business/Change-Use-of-Property-for-Business/Assessment-Criteria"
+   ],
+   [
+    "URA: change of use in HDB commercial premises (circular, 2011)",
+    "https://www.ura.gov.sg/guidelines/archived-circulars/dc11-05/"
+   ],
+   [
+    "HDB: allowable trades",
+    "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/permissible-trades"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "丹戎巴葛的办公室、展示厅还是店面：小生意该选哪一种？",
+  "seo_title": "丹戎巴葛办公室、展示厅、店面出租：怎么选",
+  "desc": "在丹戎巴葛做小生意，办公室、展示厅和店面有什么分别，各适合什么行业，以及签约前怎么确认获批用途。",
+  "image_alt": "从门口看 Tanjong Pagar Plaza 302 平方尺的空置展示厅",
+  "short": "看顾客怎么找到你。顾客很少上门，租办公室；客户需要看产品或当面谈，选展示厅；靠路过的人做生意，选店面。在 HDB 建筑里，不论广告怎么称呼，签约前都要确认你的行业获批在该单位经营。",
+  "faq": [
+   [
+    "展示厅和办公室一样吗？",
+    "不一样。办公室用来处理行政工作，展示厅用来展示产品和接待客户，所以需要看得见的门面和好的照明。我们在 Tanjong Pagar Plaza 有一个 302 平方尺的单位，以展示厅出租。"
+   ],
+   [
+    "HDB 列出哪些展示厅？",
+    "HDB 的可经营行业例子包括室内设计、装修材料和家居布置展示厅。这份名单只是例子，用途仍须获批准在你租的单位经营。"
+   ],
+   [
+    "美容院算店铺还是办公室？",
+    "算店铺。URA 的店铺例子里有美容院，HDB 的可经营行业例子里也有。选单位前请先看水点位置。"
+   ],
+   [
+    "Tanjong Pagar Plaza 的小店面或展示厅租金多少？",
+    "我们的两个单位都是 302 平方尺。店面{{rent:tanjong-pagar-plaza-shop}}，展示厅{{rent:tanjong-pagar-plaza-office}}，业主直租，不收中介费。"
+   ]
+  ],
+  "sources": [
+   [
+    "URA：房产用途的考量（英文）",
+    "https://www.ura.gov.sg/Corporate/Property/Business/Change-Use-of-Property-for-Business/Assessment-Criteria"
+   ],
+   [
+    "URA：HDB 商业单位更改用途（2011 年通告，英文）",
+    "https://www.ura.gov.sg/guidelines/archived-circulars/dc11-05/"
+   ],
+   [
+    "HDB：可经营行业（英文）",
+    "https://www.hdb.gov.sg/shops-and-offices/managing-an-hdb-shop-or-office/change-of-use/permissible-trades"
+   ]
+  ]
+ }
+}
