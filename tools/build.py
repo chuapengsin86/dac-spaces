@@ -32,6 +32,7 @@ UNITS = [
             ("Type", "Shop unit (HDB commercial)"),
             ("Floor area", "302 sqft, approximate"),
             ("Rent", "S$4,113 + GST a month"),
+            ("Rent starts", "When HDB approves your trade, or 1 month after the lease starts, whichever is earlier"),
             ("Available", "Now, handed over empty"),
             ("Handover", "Empty unit, ready for your own fit-out"),
             ("Condition", "Refurbished: white walls, wood-look flooring, track lighting"),
@@ -41,6 +42,7 @@ UNITS = [
             ("Use", "Light takeaway, retail or services. Food use is subject to HDB's approval of each operator; no exhaust or heavy cooking. See [[HDB's examples of allowable trades]]"),
         ],
         "body": [
+            "Rent starts only after HDB approves your trade, for up to 1 month. If HDB is still deciding 1 month after the lease starts, rent starts then. Approval is HDB's decision and is not guaranteed.",
             "A half shopfront facing the walkway at Tanjong Pagar Plaza, with the CBD office crowd and the estate's residents passing every day.",
             "The unit has been refreshed with white walls, wood-look flooring, track lighting and a glass sliding frontage, with a rear area, toilet and back door. It is handed over empty, ready for your own fit-out.",
             "Suits a light takeaway, such as coffee, drinks, desserts, snacks or food that is heated up or finished on site, as well as a retail shop or a service business. Food use needs no exhaust or heavy cooking, and each operator is subject to HDB's approval. The previous tenant ran a pancake takeaway.",
@@ -50,6 +52,7 @@ UNITS = [
         "h1": "Tanjong Pagar Plaza shop for rent",
         "faqs": [
             ("How much does it cost to rent this shop?", "The rent is {{rent:tanjong-pagar-plaza-shop}}. The minimum lease is 1 year, with a deposit of 1 month's rent for each year of the lease. You pay no agent fee."),
+            ("Do I pay rent while waiting for HDB's approval?", "Not for the first month of the lease. Rent starts when HDB approves your trade or 1 month after the lease starts, whichever is earlier. HDB decides each case, so approval is not guaranteed."),
             ("Is it an HDB shop, and do I need to tender for it?", "It is an HDB commercial unit that is privately owned, so you rent it directly from the owner and there is no HDB tender. Your trade still needs to be one that HDB allows for the unit."),
             ("Can I run a takeaway or café here?", "Light takeaway is possible, such as coffee, drinks, desserts or snacks, subject to HDB's approval of each operator. There can be no exhaust or heavy cooking, and takeaway approval does not cover dining in."),
             ("Can I open a hair, nail or beauty salon?", "Hairdressing and beauty salons are among [[HDB's examples of allowable trades]]. Tell us your plan first so the use can be confirmed for this unit, and check the water points at the viewing."),
@@ -66,6 +69,7 @@ UNITS = [
                 ("类型", "店铺单位（HDB 商业单位）"),
                 ("面积", "约 302 平方尺"),
                 ("租金", "每月 S$4,113 + GST"),
+                ("起租金日", "HDB 批准你的行业当天，或租约开始满 1 个月，以较早者为准"),
                 ("可租日期", "现在，空铺交付"),
                 ("交付", "空铺交付，可按自己的需要装修"),
                 ("状况", "已翻新：白墙、木纹地板、轨道灯"),
@@ -75,6 +79,7 @@ UNITS = [
                 ("用途", "轻食外卖、零售或服务业。经营食品须由 HDB 逐一批准经营者；不可安装排烟设备或重度烹煮。可参考 [[HDB 列出的可经营行业例子]]"),
             ],
             "body": [
+                "HDB 批准你的行业后才开始算租金，最多免租 1 个月。如果租约开始满 1 个月 HDB 仍未批复，租金就从那时起算。是否批准由 HDB 决定，我们不能保证。",
                 "Tanjong Pagar Plaza 面向走廊的半间店面，每天都有 CBD 上班族和附近居民经过。",
                 "单位已重新翻新：白墙、木纹地板、轨道灯和玻璃推拉门面，后面还有后区、洗手间和后门。空铺交付，可按你自己的品牌装修。",
                 "适合轻食外卖，例如咖啡、饮料、甜品、小吃或现场加热、简单加工的食物，也适合零售店或服务业。经营食品不可安装排烟设备或重度烹煮，每个经营者都须获 HDB 批准。上一位租户经营煎饼（pancake）外卖。",
@@ -84,6 +89,7 @@ UNITS = [
             "h1": "Tanjong Pagar Plaza 底层店面出租",
             "faqs": [
                 ("租这间店面要多少钱？", "租金是{{rent:tanjong-pagar-plaza-shop}}。最短租期 1 年，每一年租期押一个月租金，不收中介费。"),
+                ("等 HDB 批准期间要付租金吗？", "租约的第一个月内不用。租金从 HDB 批准你的行业当天，或租约开始满 1 个月起算，以较早者为准。每宗申请由 HDB 决定，不保证获批。"),
                 ("这是 HDB 店铺吗？需要投标吗？", "这是私人拥有的 HDB 商业单位，直接向业主租，不需要参加 HDB 投标。经营的行业仍须是 HDB 允许该单位经营的。"),
                 ("可以做外卖或咖啡店吗？", "可以考虑轻食外卖，例如咖啡、饮料、甜品或小吃，每个经营者都须获 HDB 批准。不可安装排烟设备或重度烹煮，外卖用途的批准也不包括堂食。"),
                 ("可以开发廊、美甲或美容店吗？", "发廊和美容院都在 [[HDB 列出的可经营行业例子]] 之中。请先告诉我们你的计划，以便确认这个单位能否作此用途，看铺时也请留意水点位置。"),
