@@ -1,0 +1,111 @@
+{
+ "date": "2027-01-01",
+ "order": 8,
+ "image": "/images/tanjong-pagar-area/100am.jpg",
+ "units": [
+  "tanjong-pagar-plaza-shop",
+  "tanjong-pagar-plaza-office"
+ ],
+ "en": {
+  "title": "Who is around Tanjong Pagar by day, evening and weekend? A guide for shop owners",
+  "seo_title": "Tanjong Pagar foot traffic by day, evening and weekend",
+  "desc": "Who walks past a shop in Tanjong Pagar on weekdays, evenings and weekends, with official worker and resident figures and a simple way to test a location.",
+  "image_alt": "100AM mall on Tanjong Pagar Road with office towers behind",
+  "short": "Weekdays belong to office workers: 332,600 residents of Singapore work in the Downtown Core, and only about 6,230 people live there. Evenings bring diners, and weekends depend on nearby residents and visitors. Before you rent a shop, count passers-by at its door on a weekday lunchtime, a weekday evening and a Saturday.",
+  "faq": [
+   [
+    "Is Tanjong Pagar busy at weekends?",
+    "It is a different crowd, not the weekday one. Many food stalls that serve office workers close on Sundays, while some restaurants serve longer hours on Saturdays and Sundays. Count at the door of the shop you are considering."
+   ],
+   [
+    "How many people work in the CBD?",
+    "The General Household Survey 2025 counted 332,600 residents of Singapore working in the Downtown Core, the planning area that covers most of the business district. Foreign workers are not included, so the real total is higher."
+   ],
+   [
+    "Which MRT stations serve Tanjong Pagar Plaza?",
+    "Tanjong Pagar station is about 5 minutes away, according to HDB. Maxwell station is also nearby."
+   ],
+   [
+    "Should a shop here open seven days a week?",
+    "It depends on the trade. A lunch takeaway may earn most of its money in five days, while a salon or café can use weekends to spread the rent over more days. Test a Saturday before you commit to staff."
+   ]
+  ],
+  "sources": [
+   [
+    "Singapore Department of Statistics: General Household Survey 2025 (PDF)",
+    "https://www.singstat.gov.sg/files/1559c94a-efc1-4262-84fd-042c9bd96e68.pdf"
+   ],
+   [
+    "eGuide: Downtown Core residents, June 2026, from Department of Statistics data",
+    "https://eguide.com.sg/neighbourhoods/downtown-core/"
+   ],
+   [
+    "City Population: residents by subzone, June 2025, from Department of Statistics data",
+    "https://www.citypopulation.de/en/singapore/admin/"
+   ],
+   [
+    "Analysis of LTA train passenger data, October 2025",
+    "https://medium.com/@simpletan/deep-dive-of-singapores-rail-network-passenger-loads-e331d3b9626b"
+   ],
+   [
+    "Centre for Liveable Cities: Tanjong Pagar case study, 2018 (PDF)",
+    "https://isomer-user-content.by.gov.sg/50/e6de0fda-8a3a-42df-bcc6-aa0cba4e6d52/case_study-sg-tanjong-pagar.pdf"
+   ],
+   [
+    "HDB: Tanjong Pagar Plaza",
+    "https://www.hdb.gov.sg/residential/where2shop/explore/central-area/tanjong-pagar-plaza"
+   ]
+  ]
+ },
+ "zh": {
+  "title": "丹戎巴葛白天、晚上和周末都有什么人？给店主的指南",
+  "seo_title": "丹戎巴葛人流：白天、晚上和周末",
+  "desc": "平日、晚上和周末，什么人会经过丹戎巴葛的店铺？附官方的上班人数和居民人数，以及测试店铺位置的简单方法。",
+  "image_alt": "Tanjong Pagar Road 上的 100AM 商场，后面是办公楼",
+  "short": "平日以上班族为主：有 332,600 名新加坡居民在市中心（Downtown Core）工作，住在那里的只有大约 6,230 人。晚上有来吃饭的人，周末则靠附近居民和访客。租店前，请在平日午餐、平日傍晚和星期六到店门口数一数人流。",
+  "faq": [
+   [
+    "丹戎巴葛周末热闹吗？",
+    "周末是另一批人，和平日不同。不少做上班族生意的熟食摊位星期天休息，也有餐馆在星期六和星期天营业更久。请在你考虑的店铺门口实际数一数。"
+   ],
+   [
+    "有多少人在 CBD 上班？",
+    "2025 年住户统计调查显示，有 332,600 名新加坡居民在市中心（Downtown Core）规划区工作，这个区涵盖大部分商业区。数字不包括外籍员工，所以实际人数更多。"
+   ],
+   [
+    "Tanjong Pagar Plaza 靠近哪些地铁站？",
+    "根据 HDB 的资料，丹戎巴葛站约 5 分钟路程。麦士威（Maxwell）站也在附近。"
+   ],
+   [
+    "这里的店铺应该一周开七天吗？",
+    "要看行业。午餐外卖可能五天就赚到大部分收入，发廊或咖啡馆则可以利用周末，把租金分摊到更多天。请人之前，先试一个星期六。"
+   ]
+  ],
+  "sources": [
+   [
+    "新加坡统计局：2025 年住户统计调查（PDF，英文）",
+    "https://www.singstat.gov.sg/files/1559c94a-efc1-4262-84fd-042c9bd96e68.pdf"
+   ],
+   [
+    "eGuide：市中心居民人数，2026 年 6 月，引用统计局数据（英文）",
+    "https://eguide.com.sg/neighbourhoods/downtown-core/"
+   ],
+   [
+    "City Population：各分区居民人数，2025 年 6 月，引用统计局数据（英文）",
+    "https://www.citypopulation.de/en/singapore/admin/"
+   ],
+   [
+    "LTA 地铁乘客数据分析，2025 年 10 月（英文）",
+    "https://medium.com/@simpletan/deep-dive-of-singapores-rail-network-passenger-loads-e331d3b9626b"
+   ],
+   [
+    "宜居城市中心：丹戎巴葛个案研究，2018 年（PDF，英文）",
+    "https://isomer-user-content.by.gov.sg/50/e6de0fda-8a3a-42df-bcc6-aa0cba4e6d52/case_study-sg-tanjong-pagar.pdf"
+   ],
+   [
+    "HDB：Tanjong Pagar Plaza（英文）",
+    "https://www.hdb.gov.sg/residential/where2shop/explore/central-area/tanjong-pagar-plaza"
+   ]
+  ]
+ }
+}
